@@ -66,3 +66,8 @@ Robots: https://agents-ia.pro/robots.txt
 - https://agents-ia.pro/it/
 - https://agents-ia.pro/pt/
 
+
+## Machine-readable versions for AI assistants
+
+- [llms-full.txt](https://agents-ia.pro/llms-full.txt): every public page with a short summary and a link to its Markdown version.
+- [Markdown mirror](https://agents-ia.pro/md/index.md): any public page is available as plain Markdown at `https://agents-ia.pro/md/<page-path>.md` (home page: `/md/index.md`).
