@@ -35,3 +35,6 @@ blog/mesurer-agent-ia-support-qualite.html
 blog/piloter-pilote-agent-ia-pme.html
 stripe-payment-links-chf.json
 stripe-payment-links.json
+images/article-covers/photo-*.png
+scripts/
+.gitignore
