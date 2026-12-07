@@ -27,3 +27,11 @@ build-ga4-next
 # GEO: keep the Markdown mirror (md/*.md) despite the *.md rule above
 !md/
 !md/**
+# sync 2026-12-07: in git but not live (kept unpublished / redirected)
+blog/agent-ia-crm-permissions-journaux.html
+blog/agent-ia-emails-trier-proposer-escalader.html
+blog/ia-agentique-donnees-personnelles-pme.html
+blog/mesurer-agent-ia-support-qualite.html
+blog/piloter-pilote-agent-ia-pme.html
+stripe-payment-links-chf.json
+stripe-payment-links.json
