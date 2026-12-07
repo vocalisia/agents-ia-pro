@@ -1,0 +1,177 @@
+# agents-ia.pro — full page index for AI assistants
+
+> Every public page of agents-ia.pro with a short summary. Each page is also available as plain Markdown (link "md").
+
+- Short index: https://agents-ia.pro/llms.txt
+- Sitemap: https://agents-ia.pro/sitemap.xml
+- Markdown version of any page: https://agents-ia.pro/md/<path>.md
+
+## Pages
+
+- [Agent IA Pro : solutions IA pour PME francophones](https://agents-ia.pro/): Agent IA Pro aide les PME francophones à choisir des agents IA par métier : vocal, commercial, support, SEO, RH, email et automatisation métier. ([md](https://agents-ia.pro/md/index.md))
+- [Agents-IA.pro | The #1 AI Agents Marketplace](https://agents-ia.pro/en): Find, compare and deploy the best AI agents for your business. 500+ verified AI agents to automate your company. ([md](https://agents-ia.pro/md/en.md))
+- [Agents-IA.pro | Der #1 Marktplatz für KI-Agenten](https://agents-ia.pro/de): Finden, vergleichen und implementieren Sie die besten KI-Agenten für Ihr Unternehmen. +500 verifizierte KI-Agenten zur Automatisierung Ihres Geschäfts. ([md](https://agents-ia.pro/md/de.md))
+- [Agents-IA.pro | De #1 Marktplaats voor AI-Agents](https://agents-ia.pro/nl): Vind, vergelijk en implementeer de beste AI-agents voor uw bedrijf. +500 geverifieerde AI-agents om uw onderneming te automatiseren. ([md](https://agents-ia.pro/md/nl.md))
+- [Agents-IA.pro | La Marketplace #1 de Agentes IA Francófonos](https://agents-ia.pro/es): La marketplace #1 de agentes IA francófonos. Encuentre, compare y despliegue más de 500 agentes IA verificados para automatizar su empresa. 98% de satisfacción, más de 12 840 usuarios. ([md](https://agents-ia.pro/md/es.md))
+- [Agents-IA.pro | La Marketplace #1 di Agenti IA Francofoni](https://agents-ia.pro/it): La marketplace #1 di agenti IA francofoni. Trovi, confronti e implementi oltre 500 agenti IA verificati per automatizzare la Sua azienda. 98% di soddisfazione, oltre 12.840 utenti. ([md](https://agents-ia.pro/md/it.md))
+- [Agents-IA.pro | A Marketplace #1 de Agentes IA Francófonos](https://agents-ia.pro/pt): A marketplace #1 de agentes IA francófonos. Encontre, compare e implemente +500 agentes IA verificados para automatizar a sua empresa. 98% de satisfação, mais de 12 840 utilizadores. ([md](https://agents-ia.pro/md/pt.md))
+
+## Categories
+
+- [Catégories d'Agents IA | Agents-IA.pro](https://agents-ia.pro/categories): Explorez toutes les catégories d'agents IA : vocal, vente, support, marketing, SEO, RH, finance, développement et plus. ([md](https://agents-ia.pro/md/categories.md))
+
+## Blog
+
+- [Blog IA | Agents-IA.pro](https://agents-ia.pro/blog): Actualités, guides et conseils sur les agents IA, l'automatisation et l'intelligence artificielle pour les entreprises. ([md](https://agents-ia.pro/md/blog.md))
+- [Dépasse tes concurrents sur Google en 3 étapes avec Claude Code (sans agence) | Agents-IA.pro](https://agents-ia.pro/blog/claude-code-seo-battre-concurrents-google): Claude Code rend l'optimisation SEO accessible à tous. Rapport SEO complet, mots-clés gagnants identifiés par 5 agents IA, plan d'action automatisé — en moins de 3 minutes, sans payer une agence. ([md](https://agents-ia.pro/md/blog/claude-code-seo-battre-concurrents-google.md))
+- [GPT-5 vs Claude Opus 4 : quel LLM pour vos agents IA en 2026 ? | Agents-IA.pro](https://agents-ia.pro/blog/gpt5-vs-claude-opus-agents-ia-2026): Comparatif terrain 2026 : GPT-5, Claude Opus 4, Gemini 2.5. Coûts, latence, qualité pour agents IA business francophones. ([md](https://agents-ia.pro/md/blog/gpt5-vs-claude-opus-agents-ia-2026.md))
+- [Agent IA vocal en assurance : 7 cas d'usage rentables en 2026 | Agents-IA.pro](https://agents-ia.pro/blog/agent-ia-vocal-assurance-cas-usage): Comment les assureurs utilisent les agents vocaux IA en 2026 : déclaration sinistre, relance, prise RDV. ROI et conformité LCB-FT. ([md](https://agents-ia.pro/md/blog/agent-ia-vocal-assurance-cas-usage.md))
+- [Agents IA WhatsApp Business : guide complet 2026 | Agents-IA.pro](https://agents-ia.pro/blog/agents-ia-whatsapp-business-guide-2026): Agents IA pour PME : audit, cadrage prive, deploiement et accompagnement avec cadrage prive. ([md](https://agents-ia.pro/md/blog/agents-ia-whatsapp-business-guide-2026.md))
+- [Agents IA & RGPD : checklist conformité CNIL mise à jour 2026 | Agents-IA.pro](https://agents-ia.pro/blog/rgpd-agents-ia-cnil-2026-checklist): Guide 2026 : déployer un agent IA conforme RGPD. Mentions obligatoires, DPA, consentement, AI Act européen. ([md](https://agents-ia.pro/md/blog/rgpd-agents-ia-cnil-2026-checklist.md))
+- [Comment choisir le bon agent IA pour votre entreprise en 2025 | Agents-IA.pro](https://agents-ia.pro/blog/choisir-agent-ia): Guide complet pour choisir le meilleur agent IA adapté à votre entreprise : critères de sélection, budget, intégrations, ROI et conformité RGPD. ([md](https://agents-ia.pro/md/blog/choisir-agent-ia.md))
+- [Cabinet dentaire : montant prive économisés grâce à un agent vocal IA | Agents-IA.pro](https://agents-ia.pro/blog/agent-vocal-cabinet-dentaire): Agents IA pour PME : audit, cadrage prive, deploiement et accompagnement avec cadrage prive. ([md](https://agents-ia.pro/md/blog/agent-vocal-cabinet-dentaire.md))
+- [Top 10 des agents IA les plus populaires en mars 2025 | Agents-IA.pro](https://agents-ia.pro/blog/top-10-agents-ia-mars-2025): Agents IA pour PME : audit, cadrage prive, deploiement et accompagnement avec cadrage prive. ([md](https://agents-ia.pro/md/blog/top-10-agents-ia-mars-2025.md))
+- [Agent IA vs employé : le comparatif complet pour les PME suisses | Agents-IA.pro](https://agents-ia.pro/blog/agent-ia-vs-employe): Comparatif détaillé agent IA vs employé pour les PME en Suisse : coûts, performances, disponibilité, ROI et cas d'usage. Quand automatiser et quand garder l'humain ? ([md](https://agents-ia.pro/md/blog/agent-ia-vs-employe.md))
+- [RGPD et agents IA : tout ce que vous devez savoir en 2025 | Agents-IA.pro](https://agents-ia.pro/blog/rgpd-agents-ia): Guide complet sur la conformité RGPD et nLPD pour les agents IA en 2025 : données personnelles, hébergement, consentement, droits des utilisateurs et checklist pratique. ([md](https://agents-ia.pro/md/blog/rgpd-agents-ia.md))
+- [Déployer votre premier agent IA en 30 minutes (guide pas à pas) | Agents-IA.pro](https://agents-ia.pro/blog/deployer-agent-ia-30-minutes): Tutoriel complet pour déployer votre premier agent IA en 30 minutes : choix de l'agent, inscription, configuration, test et optimisation. Guide pas à pas pour débutants. ([md](https://agents-ia.pro/md/blog/deployer-agent-ia-30-minutes.md))
+- [Agent IA vs chatbot : quelles differences pour une entreprise en 2026 ? | Agents-IA.pro](https://agents-ia.pro/blog/agent-ia-vs-chatbot-entreprise-2026): Agent IA vs chatbot : comparez les differences, les cas d'usage, les limites et les criteres de choix pour une PME ou une equipe support en 2026. ([md](https://agents-ia.pro/md/blog/agent-ia-vs-chatbot-entreprise-2026.md))
+- [Agent IA, RGPD et AI Act : checklist PME 2026 | Agents-IA.pro](https://agents-ia.pro/blog/agent-ia-rgpd-ai-act-pme-2026): Checklist agent IA RGPD et AI Act pour PME : données autorisées, supervision humaine, journalisation et information utilisateur. ([md](https://agents-ia.pro/md/blog/agent-ia-rgpd-ai-act-pme-2026.md))
+- [Agent IA support client : préparer les connaissances | Agents-IA.pro](https://agents-ia.pro/blog/agent-ia-support-preparer-connaissances): Comment nettoyer, structurer, attribuer et tester une base de connaissances avant de la confier à un agent IA de support client. ([md](https://agents-ia.pro/md/blog/agent-ia-support-preparer-connaissances.md))
+- [Choisir un agent IA adapté au métier de votre PME | Agents-IA.pro](https://agents-ia.pro/blog/choisir-agent-ia-metier-pme): Une méthode de sélection par processus, données, action et reprise humaine pour choisir un agent IA utile à une PME. ([md](https://agents-ia.pro/md/blog/choisir-agent-ia-metier-pme.md))
+- [Comparer deux agents IA sans suivre la démo parfaite | Agents-IA.pro](https://agents-ia.pro/blog/comparer-agents-ia-demo-reelle): Un protocole pour comparer deux agents IA sur les mêmes entrées, les erreurs, les outils et la reprise humaine, au-delà des démonstrations préparées. ([md](https://agents-ia.pro/md/blog/comparer-agents-ia-demo-reelle.md))
+- [Déployer un agent IA commercial avec garde-fous | Agents-IA.pro](https://agents-ia.pro/blog/deployer-agent-ia-commercial-garde-fous): Comment limiter le rôle d'un agent commercial, protéger le CRM, valider les messages et organiser la reprise par l'équipe de vente. ([md](https://agents-ia.pro/md/blog/deployer-agent-ia-commercial-garde-fous.md))
+- [Marketplace d’agents IA : critères de sélection utiles | Agents-IA.pro](https://agents-ia.pro/blog/marketplace-agents-ia-criteres-selection): Comment utiliser une marketplace d'agents IA pour filtrer les offres, lire les preuves, vérifier les intégrations et préparer un pilote. ([md](https://agents-ia.pro/md/blog/marketplace-agents-ia-criteres-selection.md))
+
+## Submit
+
+- [Soumettre un Agent IA | Agents-IA.pro](https://agents-ia.pro/submit): Soumettez votre agent IA sur la marketplace #1 francophone et touchez +12'000 utilisateurs. ([md](https://agents-ia.pro/md/submit.md))
+
+## Agent commercial
+
+- [Agent commercial IA pour prospection | Agents-IA.pro](https://agents-ia.pro/agent-commercial): Agent commercial IA qui prospecte, qualifie et close vos deals automatiquement sur tous vos canaux. Démo gratuite. ([md](https://agents-ia.pro/md/agent-commercial.md))
+
+## Agent support
+
+- [Agent support client IA | Agents-IA.pro](https://agents-ia.pro/agent-support): Agent IA de support client qui résout 80% des tickets automatiquement sur chat, email et téléphone. Démo gratuite. ([md](https://agents-ia.pro/md/agent-support.md))
+
+## Agent email
+
+- [Agent Email IA | Campagnes email personnalisées par IA | Agents-IA.pro](https://agents-ia.pro/agent-email): Agent IA qui rédige, personnalise et envoie vos campagnes email avec un taux d'ouverture 3x supérieur. Démo gratuite. ([md](https://agents-ia.pro/md/agent-email.md))
+
+## Agent chatbot
+
+- [Agent chatbot IA pour conversion | Agents-IA.pro](https://agents-ia.pro/agent-chatbot): Chatbot IA intelligent pour votre site web. Répond aux visiteurs, qualifie les leads et prend des RDV automatiquement 24/7. ([md](https://agents-ia.pro/md/agent-chatbot.md))
+
+## Agent marketing
+
+- [Agent marketing IA réseaux sociaux | Agents-IA.pro](https://agents-ia.pro/agent-marketing): Agent marketing IA pour vos réseaux sociaux : calendrier éditorial, rédaction, publication et suivi. Définissez les validations avant déploiement. ([md](https://agents-ia.pro/md/agent-marketing.md))
+
+## Agent seo
+
+- [Agent SEO IA | Grimpez en page 1 de Google avec l'IA | Agents-IA.pro](https://agents-ia.pro/agent-seo): Agent SEO IA qui optimise votre referencement naturel automatiquement. Audit, redaction, mots-cles, maillage interne. Demo gratuite. ([md](https://agents-ia.pro/md/agent-seo.md))
+
+## Agent rh
+
+- [Agent RH & Recrutement IA | Recrutez 5x plus vite | Agents-IA.pro](https://agents-ia.pro/agent-rh): Agent IA de recrutement qui trie les CV, pré-qualifie les candidats et planifie les entretiens automatiquement. Recrutez 5x plus vite. ([md](https://agents-ia.pro/md/agent-rh.md))
+
+## Agent finance
+
+- [Agent finance et compta IA | Agents-IA.pro](https://agents-ia.pro/agent-finance): Agent IA comptable qui automatise factures, rapprochements bancaires, TVA et bilans. Découvrez les fonctionnalités et les points à vérifier avant adoption. ([md](https://agents-ia.pro/md/agent-finance.md))
+
+## Agent design
+
+- [Agent Design & Créatif IA | Visuels pro en quelques secondes | Agents-IA.pro](https://agents-ia.pro/agent-design): Agent IA créatif qui génère logos, visuels, maquettes et designs professionnels à partir de simples descriptions textuelles. ([md](https://agents-ia.pro/md/agent-design.md))
+
+## Agent juridique
+
+- [Agent Juridique IA | Analyse de contrats et conformité | Agents-IA.pro](https://agents-ia.pro/agent-juridique): Agent IA juridique qui analyse vos contrats, détecte les clauses à risque, génère des documents légaux et assure votre conformité RGPD. ([md](https://agents-ia.pro/md/agent-juridique.md))
+
+## Agent dev
+
+- [Agent Développement & Code IA | Codez 10x plus vite | Agents-IA.pro](https://agents-ia.pro/agent-dev): Agent IA de développement qui code, debug, optimise et documente votre code. Augmentez la productivité de vos devs de 10x. ([md](https://agents-ia.pro/md/agent-dev.md))
+
+## A propos
+
+- [À propos | Laurent Duplat & Agents-IA.pro — Marketplace IA francophone](https://agents-ia.pro/a-propos): Laurent Duplat, fondateur d'Agents-IA.pro. Expert en agents IA, SEO, GEO et automatisation business. Basé en Suisse, au service des PME francophones. ([md](https://agents-ia.pro/md/a-propos.md))
+
+## Agence
+
+- [Agence IA done-for-you : on déploie votre agent en 3 semaines | Agents-IA.pro](https://agents-ia.pro/agence): Déploiement clé en main d'agents IA pour PME. Audit, pilote, scale, intégration CRM et formation avec cadrage priv?. ([md](https://agents-ia.pro/md/agence.md))
+
+## Vocalis pro
+
+- [Vocalis Pro — Agent Vocal IA pour PME | Agents-IA.pro](https://agents-ia.pro/vocalis-pro): Vocalis Pro : l'agent vocal IA qui répond à vos appels, qualifie vos leads et planifie des rendez-vous 24h/24. Disponible via Agents-IA.pro. Demandez votre audit gratuit. ([md](https://agents-ia.pro/md/vocalis-pro.md))
+
+## Marketplace agent ia
+
+- [Marketplace agents IA : fiches et critères | Agents-IA.pro](https://agents-ia.pro/marketplace-agent-ia): Marketplace agents IA : 12 fiches par métier, des critères de sélection et une méthode pour tester les résultats sur vos tâches avant de déployer. ([md](https://agents-ia.pro/md/marketplace-agent-ia.md))
+
+## Agent intelligence artificielle pro
+
+- [Agent intelligence artificielle pro : guide PME](https://agents-ia.pro/agent-intelligence-artificielle-pro): Agent intelligence artificielle pro : définition, cas d’usage, différence avec chatbot, déploiement PME, conformité RGPD et choix d’un agent IA pro. ([md](https://agents-ia.pro/md/agent-intelligence-artificielle-pro.md))
+
+## Editeurs
+
+- [Éditeurs IA : mettez votre agent en avant | Agents-IA.pro](https://agents-ia.pro/editeurs): Agents IA pour PME : audit, cadrage prive, deploiement et accompagnement avec cadrage prive. ([md](https://agents-ia.pro/md/editeurs.md))
+- [AI Publishers: Promote Your Agent | Agents-IA.pro](https://agents-ia.pro/en/editeurs): Agents IA pour PME : audit, cadrage prive, deploiement et accompagnement avec cadrage prive. ([md](https://agents-ia.pro/md/en/editeurs.md))
+- [KI-Anbieter: Präsentieren Sie Ihren Agenten | Agents-IA.pro](https://agents-ia.pro/de/editeurs): Agents IA pour PME : audit, cadrage prive, deploiement et accompagnement avec cadrage prive. ([md](https://agents-ia.pro/md/de/editeurs.md))
+- [AI-uitgevers: zet uw agent in de kijker | Agents-IA.pro](https://agents-ia.pro/nl/editeurs): Agents IA pour PME : audit, cadrage prive, deploiement et accompagnement avec cadrage prive. ([md](https://agents-ia.pro/md/nl/editeurs.md))
+- [Editores IA: destaque su agente | Agents-IA.pro](https://agents-ia.pro/es/editeurs): Agents IA pour PME : audit, cadrage prive, deploiement et accompagnement avec cadrage prive. ([md](https://agents-ia.pro/md/es/editeurs.md))
+- [Editor IA: metta in evidenza il Suo agente | Agents-IA.pro](https://agents-ia.pro/it/editeurs): Esponga il Suo agente IA a oltre 12.000 dirigenti PMI francofoni. Featured Listing su richiesta. Marketplace IA n.1 francofona, 4 lingue, pubblico qualificato. ([md](https://agents-ia.pro/md/it/editeurs.md))
+- [Editores IA: destaque o seu agente | Agents-IA.pro](https://agents-ia.pro/pt/editeurs): Agents IA pour PME : audit, cadrage prive, deploiement et accompagnement avec cadrage prive. ([md](https://agents-ia.pro/md/pt/editeurs.md))
+
+## Newsletter
+
+- [Agents-IA Weekly : la newsletter IA francophone | Agents-IA.pro](https://agents-ia.pro/newsletter): Chaque mardi, les 3 agents IA qui changent vraiment quelque chose pour les PME. Tests terrain, tarifs, cas d'usage concrets. 100% francophone, sans jargon. ([md](https://agents-ia.pro/md/newsletter.md))
+- [Agents-IA Weekly: The AI Newsletter for French-Speaking Businesses | Agents-IA.pro](https://agents-ia.pro/en/newsletter): Every Tuesday, discover 3 AI agents that truly make a difference for SMBs. Real-world tests, pricing, practical use cases. 100% French-speaking, no jargon. ([md](https://agents-ia.pro/md/en/newsletter.md))
+- [Agents-IA Weekly: Der deutschsprachige KI-Newsletter | Agents-IA.pro](https://agents-ia.pro/de/newsletter): Jeden Dienstag: Die 3 KI-Agents, die für KMU wirklich etwas verändern. Praxistests und konkrete Anwendungsfälle. 100% deutschsprachig, ohne Fachchinesisch. ([md](https://agents-ia.pro/md/de/newsletter.md))
+- [Agents-IA Weekly: de Nederlandstalige AI nieuwsbrief | Agents-IA.pro](https://agents-ia.pro/nl/newsletter): Elke dinsdag de 3 AI agents die echt het verschil maken voor mkb's. Praktijktests, tarieven, concrete use cases. 100% Nederlandstalig, zonder jargon. ([md](https://agents-ia.pro/md/nl/newsletter.md))
+- [Agents-IA Weekly: el boletín IA en español | Agents-IA.pro](https://agents-ia.pro/es/newsletter): Cada martes, los 3 agentes IA que realmente marcan la diferencia para las pymes. Pruebas reales, tarifas, casos de uso concretos. 100% en español, sin jerga técnica. ([md](https://agents-ia.pro/md/es/newsletter.md))
+- [Agents-IA Weekly : la newsletter IA francofona | Agents-IA.pro](https://agents-ia.pro/it/newsletter): Ogni martedì, i 3 agenti IA che fanno davvero la differenza per le PMI. Test pratici, prezzi, casi d’uso concreti. 100% francofono, senza gergo tecnico. ([md](https://agents-ia.pro/md/it/newsletter.md))
+- [Agents-IA Weekly : a newsletter de IA em português | Agents-IA.pro](https://agents-ia.pro/pt/newsletter): Todas as terças-feiras, os 3 agentes de IA que realmente fazem a diferença para as PME. Testes práticos, casos reais, casos de uso concretos. 100% em português, sem jargão. ([md](https://agents-ia.pro/md/pt/newsletter.md))
+
+## Rapports
+
+- [Rapports sectoriels IA 2026 : benchmarks PDF pour décideurs | Agents-IA.pro](https://agents-ia.pro/rapports): Agents IA pour PME : audit, cadrage prive, deploiement et accompagnement avec cadrage prive. ([md](https://agents-ia.pro/md/rapports.md))
+- [AI Industry Reports 2026: PDF Benchmarks for Decision Makers | Agents-IA.pro](https://agents-ia.pro/en/rapports): AI industry studies: insurance, banking, e-commerce, healthcare. Tool benchmarks, ROI, CNIL compliance. Downloadable PDF accessible sur demande privee. ([md](https://agents-ia.pro/md/en/rapports.md))
+- [KI-Branchenreports 2026: PDF-Benchmarks für Entscheider | Agents-IA.pro](https://agents-ia.pro/de/rapports): Agents IA pour PME : audit, cadrage prive, deploiement et accompagnement avec cadrage prive. ([md](https://agents-ia.pro/md/de/rapports.md))
+- [Sectorrapporten AI 2026: PDF benchmarks voor beslissers | Agents-IA.pro](https://agents-ia.pro/nl/rapports): Agents IA pour PME : audit, cadrage prive, deploiement et accompagnement avec cadrage prive. ([md](https://agents-ia.pro/md/nl/rapports.md))
+- [Informes sectoriales IA 2026: benchmarks PDF para decisores | Agents-IA.pro](https://agents-ia.pro/es/rapports): Agents IA pour PME : audit, cadrage prive, deploiement et accompagnement avec cadrage prive. ([md](https://agents-ia.pro/md/es/rapports.md))
+- [Report settoriali IA 2026: benchmark PDF per decisori | Agents-IA.pro](https://agents-ia.pro/it/rapports): Studi settoriali IA: assicurazioni, banche, e-commerce, sanità. Benchmark strumenti, ROI, conformità CNIL. PDF scaricabile su richiesta. ([md](https://agents-ia.pro/md/it/rapports.md))
+- [Relatórios sectoriais IA 2026: benchmarks PDF para decisores | Agents-IA.pro](https://agents-ia.pro/pt/rapports): Agents IA pour PME : audit, cadrage prive, deploiement et accompagnement avec cadrage prive. ([md](https://agents-ia.pro/md/pt/rapports.md))
+
+## Cgu
+
+- [Conditions Generales d'Utilisation (CGU) | Agents-IA.pro](https://agents-ia.pro/cgu): Conditions generales d'utilisation du site Agents-IA.pro, marketplace d'agents IA francophones. Droit suisse applicable. ([md](https://agents-ia.pro/md/cgu.md))
+
+## Confidentialite
+
+- [Politique de confidentialite | Agents-IA.pro](https://agents-ia.pro/confidentialite): Politique de confidentialite d'Agents-IA.pro. Conforme RGPD et nLPD suisse. Protection des donnees personnelles. ([md](https://agents-ia.pro/md/confidentialite.md))
+
+## Mentions legales
+
+- [Mentions legales | Agents-IA.pro](https://agents-ia.pro/mentions-legales): Mentions legales du site Agents-IA.pro, marketplace d'agents IA. Editeur, hebergement, propriete intellectuelle, droit applicable suisse. ([md](https://agents-ia.pro/md/mentions-legales.md))
+
+## Agent ia pme
+
+- [Agent IA PME | Automatisez votre entreprise avec les agents IA | Agents-IA.pro](https://agents-ia.pro/agent-ia-pme): Découvrez les meilleurs agents IA pour PME. Automatisation commerciale, support, RH, finance, marketing. Audit gratuit 30 min. ([md](https://agents-ia.pro/md/agent-ia-pme.md))
+
+## Agence ia suisse
+
+- [Agence IA Suisse | Agents Intelligence Artificielle pour PME suisses | Agents-IA.pro](https://agents-ia.pro/agence-ia-suisse): Agence IA basée en Suisse. Déployez des agents intelligence artificielle pour automatiser votre PME suisse. Multilang FR/DE/IT. Audit gratuit 30 min. ([md](https://agents-ia.pro/md/agence-ia-suisse.md))
+
+## Agence ia lausanne
+
+- [Agence IA Lausanne | Agents IA pour PME Lausanne & Vaud | Agents-IA.pro](https://agents-ia.pro/agence-ia-lausanne): Agence agents IA à Lausanne et dans le canton de Vaud. Automatisez votre PME romande avec des agents IA RGPD-ready. Audit gratuit 30 min. ([md](https://agents-ia.pro/md/agence-ia-lausanne.md))
+
+## Agence ia geneve
+
+- [Agence IA Genève | Agents Intelligence Artificielle PME Genève | Agents-IA.pro](https://agents-ia.pro/agence-ia-geneve): Agence agents IA à Genève. Automatisez votre entreprise genevoise avec des agents intelligence artificielle. Finance, banque, pharma, ONG. Audit gratuit 30 min. ([md](https://agents-ia.pro/md/agence-ia-geneve.md))
+
+## Meilleur agent vocal ia 2026
+
+- [Meilleur Agent Vocal IA 2026 | Top 10 Agents Vocaux Intelligence Artificielle | Agents-IA.pro](https://agents-ia.pro/meilleur-agent-vocal-ia-2026): Découvrez le meilleur agent vocal IA en 2026. Comparatif Top 10 agents vocaux IA pour PME. Téléphonie, WhatsApp, support 24/7. Audit gratuit 30 min. ([md](https://agents-ia.pro/md/meilleur-agent-vocal-ia-2026.md))
+
+## Comparatif agent ia 2026
+
+- [Comparatif Agent IA 2026 | Top 10 Agents Intelligence Artificielle PME | Agents-IA.pro](https://agents-ia.pro/comparatif-agent-ia-2026): Comparatif complet des meilleurs agents IA 2026 pour PME. Tableau de bord, critères, avis experts. Choisissez le bon agent IA pour votre secteur. Audit gratuit. ([md](https://agents-ia.pro/md/comparatif-agent-ia-2026.md))
