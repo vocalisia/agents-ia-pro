@@ -27,3 +27,23 @@ build-ga4-next
 # GEO: keep the Markdown mirror (md/*.md) despite the *.md rule above
 !md/
 !md/**
+
+# sync 2026-12-07: in git but not live (kept out of uploads so a repo deploy matches production)
+/.gitignore
+/blog/comparatif-hubspot-breeze-salesforce-agentforce-pme.html
+/blog/comparatif-n8n-make-zapier-agents-ia-pme.html
+/blog/comparatif-vapi-retell-elevenlabs-agent-vocal-ia.html
+/blog/guide-agent-ia-prise-rendez-vous-pas-a-pas.html
+/blog/guide-mcp-connecter-agent-ia-outils-pme.html
+/megadesign-v28/boot.js
+/megadesign-v28/design.css
+/megadesign-v28/enhancement.js
+/megadesign-v42.css
+/megadesign-v58.css
+/portfolio-design-v10.css
+/portfolio-design-v10.js
+/portfolio-design-v3.css
+/portfolio-design-v3.js
+/portfolio-motion.css
+/portfolio-motion.js
+/sitemap-portfolio-articles.xml
