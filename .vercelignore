@@ -36,5 +36,6 @@ blog/piloter-pilote-agent-ia-pme.html
 stripe-payment-links-chf.json
 stripe-payment-links.json
 images/article-covers/photo-*.png
-scripts/
+scripts/audit-portfolio-articles.mjs
+scripts/render-portfolio-articles.mjs
 .gitignore
