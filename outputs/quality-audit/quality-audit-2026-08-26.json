@@ -1,0 +1,25 @@
+{
+  "site": "agents-ia.pro",
+  "auditedAt": "2026-08-26",
+  "server": {"url": "http://localhost:18772", "http200Pages": 10, "http200Photos": 10, "cssHttp": 200},
+  "qualityCompletion": 0,
+  "verdict": "FAIL",
+  "blockingFindings": [
+    "All editorial word counts fall below 3000 when the FAQ is excluded.",
+    "Cross-portfolio photo uniqueness and rights provenance are not yet evidenced by a complete portfolio inventory.",
+    "A claim-by-claim source map has not yet been created; only source-page authority was sampled."
+  ],
+  "articles": [
+    {"slug":"agent-ia-crm-permissions-journaux","url":"http://localhost:18772/blog/agent-ia-crm-permissions-journaux.html","sourceWords":3070,"editorialWordsExcludingFaq":2815,"http":200,"status":"FAIL_EDITORIAL_LENGTH"},
+    {"slug":"agent-ia-emails-trier-proposer-escalader","url":"http://localhost:18772/blog/agent-ia-emails-trier-proposer-escalader.html","sourceWords":3012,"editorialWordsExcludingFaq":2784,"http":200,"status":"FAIL_EDITORIAL_LENGTH"},
+    {"slug":"agent-ia-support-preparer-connaissances","url":"http://localhost:18772/blog/agent-ia-support-preparer-connaissances.html","sourceWords":3016,"editorialWordsExcludingFaq":2722,"http":200,"status":"FAIL_EDITORIAL_LENGTH"},
+    {"slug":"choisir-agent-ia-metier-pme","url":"http://localhost:18772/blog/choisir-agent-ia-metier-pme.html","sourceWords":3103,"editorialWordsExcludingFaq":2816,"http":200,"status":"FAIL_EDITORIAL_LENGTH"},
+    {"slug":"comparer-agents-ia-demo-reelle","url":"http://localhost:18772/blog/comparer-agents-ia-demo-reelle.html","sourceWords":3053,"editorialWordsExcludingFaq":2768,"http":200,"status":"FAIL_EDITORIAL_LENGTH"},
+    {"slug":"deployer-agent-ia-commercial-garde-fous","url":"http://localhost:18772/blog/deployer-agent-ia-commercial-garde-fous.html","sourceWords":3024,"editorialWordsExcludingFaq":2732,"http":200,"status":"FAIL_EDITORIAL_LENGTH"},
+    {"slug":"ia-agentique-donnees-personnelles-pme","url":"http://localhost:18772/blog/ia-agentique-donnees-personnelles-pme.html","sourceWords":3017,"editorialWordsExcludingFaq":2730,"http":200,"status":"FAIL_EDITORIAL_LENGTH"},
+    {"slug":"marketplace-agents-ia-criteres-selection","url":"http://localhost:18772/blog/marketplace-agents-ia-criteres-selection.html","sourceWords":3013,"editorialWordsExcludingFaq":2719,"http":200,"status":"FAIL_EDITORIAL_LENGTH"},
+    {"slug":"mesurer-agent-ia-support-qualite","url":"http://localhost:18772/blog/mesurer-agent-ia-support-qualite.html","sourceWords":3009,"editorialWordsExcludingFaq":2744,"http":200,"status":"FAIL_EDITORIAL_LENGTH"},
+    {"slug":"piloter-pilote-agent-ia-pme","url":"http://localhost:18772/blog/piloter-pilote-agent-ia-pme.html","sourceWords":3003,"editorialWordsExcludingFaq":2713,"http":200,"status":"FAIL_EDITORIAL_LENGTH"}
+  ],
+  "photos": {"localBitmapCount":10,"uniqueHashesWithinBatch":10,"status":"PARTIAL"}
+}

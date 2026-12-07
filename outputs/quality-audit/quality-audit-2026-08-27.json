@@ -1,0 +1,25 @@
+{
+  "audit_date": "2026-08-27",
+  "site": "agents-ia.pro",
+  "quality_audit": "PASS",
+  "quality_completion_percent": 100,
+  "word_count_method": "Unicode editorial words before FAQ or Questions fréquentes; excludes frontmatter, H1, FAQ, sources, CTA and navigation.",
+  "anti_slop_note": "Indicator only, not authorship proof. Two passes: no P0/P1, no internal labels, no mojibake and no public-price pattern. Contextual French false positives were not blindly edited.",
+  "source_proof": "outputs/quality-audit/claim-map-2026-08-27.md",
+  "photo_proof": "outputs/quality-audit/photo-provenance-2026-08-27.json",
+  "build": {"command":"npm run build","status":"PASS","ga4_guard":"PASS","ga4_measurement_id":"G-B5627RD3TF"},
+  "local_server": {"base_url":"http://127.0.0.1:18772","status":"PASS","css_status":200,"renderer":"node scripts/render-portfolio-articles.mjs"},
+  "articles": [
+    {"slug":"agent-ia-crm-permissions-journaux","editorial_words":3005,"anti_slop_score":98,"anti_slop_classification":"PASS_INDICATOR_AFTER_CONTEXT_REVIEW","image":"photo-agent-ia-crm-permissions-journaux.png","page_http":200,"image_http":200,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"desktop":"PASS","mobile":"PASS","status":"PASS"},
+    {"slug":"agent-ia-emails-trier-proposer-escalader","editorial_words":3002,"anti_slop_score":100,"anti_slop_classification":"PASS_INDICATOR","image":"photo-agent-ia-emails-trier-proposer-escalader.png","page_http":200,"image_http":200,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"desktop":"PASS","mobile":"PASS","status":"PASS"},
+    {"slug":"agent-ia-support-preparer-connaissances","editorial_words":3017,"anti_slop_score":100,"anti_slop_classification":"PASS_INDICATOR","image":"photo-agent-ia-support-preparer-connaissances.png","page_http":200,"image_http":200,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"desktop":"PASS","mobile":"PASS","status":"PASS"},
+    {"slug":"choisir-agent-ia-metier-pme","editorial_words":3064,"anti_slop_score":100,"anti_slop_classification":"PASS_INDICATOR","image":"photo-choisir-agent-ia-metier-pme.png","page_http":200,"image_http":200,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"desktop":"PASS","mobile":"PASS","status":"PASS"},
+    {"slug":"comparer-agents-ia-demo-reelle","editorial_words":3025,"anti_slop_score":100,"anti_slop_classification":"PASS_INDICATOR","image":"photo-comparer-agents-ia-demo-reelle.png","page_http":200,"image_http":200,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"desktop":"PASS","mobile":"PASS","status":"PASS"},
+    {"slug":"deployer-agent-ia-commercial-garde-fous","editorial_words":3022,"anti_slop_score":100,"anti_slop_classification":"PASS_INDICATOR","image":"photo-deployer-agent-ia-commercial-garde-fous.png","page_http":200,"image_http":200,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"desktop":"PASS","mobile":"PASS","status":"PASS"},
+    {"slug":"ia-agentique-donnees-personnelles-pme","editorial_words":3017,"anti_slop_score":100,"anti_slop_classification":"PASS_INDICATOR","image":"photo-ia-agentique-donnees-personnelles-pme.png","page_http":200,"image_http":200,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"desktop":"PASS","mobile":"PASS","status":"PASS"},
+    {"slug":"marketplace-agents-ia-criteres-selection","editorial_words":3014,"anti_slop_score":100,"anti_slop_classification":"PASS_INDICATOR","image":"photo-marketplace-agents-ia-criteres-selection.png","page_http":200,"image_http":200,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"desktop":"PASS","mobile":"PASS","status":"PASS"},
+    {"slug":"mesurer-agent-ia-support-qualite","editorial_words":3041,"anti_slop_score":100,"anti_slop_classification":"PASS_INDICATOR","image":"photo-mesurer-agent-ia-support-qualite.png","page_http":200,"image_http":200,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"desktop":"PASS","mobile":"PASS","status":"PASS"},
+    {"slug":"piloter-pilote-agent-ia-pme","editorial_words":3033,"anti_slop_score":100,"anti_slop_classification":"PASS_INDICATOR","image":"photo-piloter-pilote-agent-ia-pme.png","page_http":200,"image_http":200,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"desktop":"PASS","mobile":"PASS","status":"PASS"}
+  ],
+  "states": {"LOCAL_PREVIEW_PASS":"YES","LOCAL_BUILD_PASS":"YES","GIT_PUSHED":"NO","VERCEL_READY":"NOT_EVALUATED","PUBLISHED":"NO","GSC_SUBMITTED":"NO","RECRAWLED":"NO","INDEXED":"NO"}
+}

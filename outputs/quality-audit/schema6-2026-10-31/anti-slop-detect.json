@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-10-31T16:52:10Z",
+  "mode": "detect only; French blog profile; no authorship inference or numeric authorship score",
+  "scan": {
+    "p0_patterns_checked": ["chatbot greetings", "meta narration", "formulaic AI opener", "generic conclusion", "hedge stack", "false contrast"],
+    "french_slop_terms_checked": ["en conclusion", "en résumé", "il est important de noter", "il convient de", "plongeons", "plonger dans", "paysage", "révolutionnaire", "incontournable", "sans couture", "véritablement", "game changer", "à l’ère de", "à l’heure où"],
+    "finding": "No match was found for the French slop-term list in article prose. Matches for em dashes were confined to front matter delimiters or named source labels and were not counted as prose defects."
+  },
+  "limitation": "The English-oriented avoid-ai-writing catalog is a writing-quality signal, not evidence of human or machine authorship. The full editorial read-through was not repeated because the current task forbids rewriting conforming articles."
+}

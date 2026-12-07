@@ -26,4 +26,10 @@ if (!found) {
   console.error(`GA4 guard failed: missing ${requiredId}`);
   process.exit(1);
 }
-console.log(`GA4 guard OK: ${requiredId}`);
+const layout = readFileSync("src/app/layout.tsx", "utf8");
+if (!layout.includes("analytics_storage: _c === 'rejected' ? 'denied' : 'granted'")) {
+  console.error("Consent guard failed: Agents IA must grant Analytics by default (opt-out rule).");
+  process.exit(1);
+}
+
+console.log(`GA4 and consent guard OK: ${requiredId}`);

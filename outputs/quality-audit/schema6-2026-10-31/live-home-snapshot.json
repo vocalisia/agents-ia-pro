@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-10-31T16:50:33Z",
+  "tool": "moli 1.1.16 fetch --dump json --wait-until done https://agents-ia.pro/",
+  "final_url": "https://agents-ia.pro/",
+  "status": 200,
+  "title": "Agent IA Pro : solutions IA pour PME francophones",
+  "server": "Vercel",
+  "robots": "index, follow",
+  "canonical": "https://agents-ia.pro/",
+  "ga4_measurement_id_observed": "G-B5627RD3TF",
+  "gsc_meta_observation": "The public HTML contains a commented google-site-verification placeholder, not an active verification token. This does not prove DNS ownership or lack of ownership."
+}

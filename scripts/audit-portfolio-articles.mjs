@@ -43,14 +43,14 @@ for (const file of files) {
   const articleHtml = renderedArticle(html)
   const wordCount = words(editorialMarkdown(body))
   const contextualLinks = allLinks(articleHtml).filter((link) => /^\/blog\/[^/?#]+$/.test(link))
-  const record = { file, slug: data.slug, editorialWords: wordCount, htmlWords: words(articleHtml.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, ' ')), htmlBytes: Buffer.byteLength(html), h1: (html.match(/<h1>/g) || []).length, canonical: (html.match(/<link rel="canonical"/g) || []).length, articleSchema: html.includes('"@type":"Article"'), faqSchema: html.includes('"@type":"FAQPage"'), indexable: html.includes('<meta name="robots" content="index,follow,max-image-preview:large">'), contextualArticleLinks: contextualLinks.length, images: data.image }
+  const record = { file, slug: data.slug, editorialWords: wordCount, htmlWords: words(articleHtml.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, ' ')), htmlBytes: Buffer.byteLength(html), h1: (html.match(/<h1>/g) || []).length, canonical: (html.match(/<link rel="canonical"/g) || []).length, articleSchema: html.includes('"@type":"Article"'), faqSchema: html.includes('"@type":"FAQPage"'), noindexPreview: html.includes('<meta name="robots" content="noindex,nofollow,noarchive">'), contextualArticleLinks: contextualLinks.length, images: data.image }
   records.push(record)
   if (!data.slug || !data.title || !data.description || !data.image) issues.push(`${file}: métadonnée obligatoire manquante`)
   if (wordCount < 3000) issues.push(`${file}: ${wordCount} mots utiles, seuil SEO3000 non atteint`)
   if (/[ÃÂ�]|\uFFFD/.test(body + articleHtml)) issues.push(`${file}: encodage suspect`)
   if (/(priceRange|lowPrice|highPrice|priceCurrency|"price"|€|CHF|\$|£|\bprix\b|\btarif\b|\bmontant\b|\bdevis\b|\bco[uû]t\b)/i.test(body + articleHtml)) issues.push(`${file}: règle portefeuille prix potentiellement violée`)
   if (/preview-|\.html(?:\)|")/.test(body)) issues.push(`${file}: lien de prévisualisation ou extension publique dans le maillage`)
-  if (!html || !articleHtml || record.h1 !== 1 || record.canonical !== 1 || !record.articleSchema || !record.faqSchema || !record.indexable) issues.push(`${file}: rendu HTML incomplet (fichier/H1/canonical/schema/robots indexables)`)
+  if (!html || !articleHtml || record.h1 !== 1 || record.canonical !== 1 || !record.articleSchema || !record.faqSchema || !record.noindexPreview) issues.push(`${file}: rendu HTML incomplet (fichier/H1/canonical/schema/robots preview)`)
   if (data.image?.startsWith('http') || !fs.existsSync(path.join(root, data.image.replace(/^\//, '')))) issues.push(`${file}: image locale manquante ou hotlink`)
   if (!html.includes("_c==='rejected'?'denied':'granted'")) issues.push(`${file}: GA4 consent opt-out attendu absent`)
   if (!articleHtml.includes('class="article-cta"')) issues.push(`${file}: CTA de contact absent`)

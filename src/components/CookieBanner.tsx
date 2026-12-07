@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
+import Link from 'next/link'
 
 const COOKIE_KEY = 'ai_cookies'
 
@@ -69,9 +70,9 @@ export default function CookieBanner() {
       >
         <p style={{ margin: 0, fontSize: 14, color: '#94a3b8', flex: '1 1 300px', lineHeight: 1.5 }}>
           Nous utilisons des cookies pour analyser le trafic et améliorer votre expérience.{' '}
-          <a href="/confidentialite" style={{ color: '#818cf8', textDecoration: 'underline' }}>
+          <Link href="/confidentialite" style={{ color: '#818cf8', textDecoration: 'underline' }}>
             En savoir plus
-          </a>
+          </Link>
         </p>
         <div style={{ display: 'flex', gap: 10, flexShrink: 0 }}>
           <button

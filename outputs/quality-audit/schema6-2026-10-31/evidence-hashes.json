@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-10-31T16:58:00Z",
+  "algorithm": "SHA-256",
+  "artifacts": [
+    {"path":"outputs/quality-audit/schema6-2026-10-31/agents-ia-pro-execution-record.json","sha256":"c6499e8771005f77e43ed47c6ca6374b178da19a9fe49687deca68f821586840"},
+    {"path":"outputs/quality-audit/schema6-2026-10-31/local-preview-check.json","sha256":"d23a90917a2fb5f9e7f6b06dce399340d97fe3e2037027f08a858284d0f7300c"},
+    {"path":"outputs/quality-audit/schema6-2026-10-31/article-audit.json","sha256":"a3ebc6da42e7da2daa9a7928d2ea2bb4d235c5d5287d728ec356951a9efdd30e"},
+    {"path":"outputs/quality-audit/schema6-2026-10-31/source-check.json","sha256":"218552761a9c2174674003abb50c5f0d46502a4267ead34c44286b102febad72"},
+    {"path":"outputs/quality-audit/schema6-2026-10-31/live-home-snapshot.json","sha256":"1dd2d03484cd5c1388c397296afafed3d8171ce6a01ae726c5da365082689edd"},
+    {"path":"outputs/quality-audit/schema6-2026-10-31/asset-check.json","sha256":"a896089ec2546dcde329bebd1d216965cd8f189bdf7bb8fbf50ebb60f1031943"},
+    {"path":"outputs/quality-audit/schema6-2026-10-31/anti-slop-detect.json","sha256":"f6f1508b0b0ef2c8824b0777f3b5dad4fcf4443989cdd55477993f9ad13134dc"},
+    {"path":"outputs/quality-audit/claim-map-2026-08-27.md","sha256":"d395d5b06c6fafd6ddf248e404f62b46dd7e3cfba645c63f001dc5d1081c4d94"},
+    {"path":"outputs/quality-audit/photo-provenance-2026-08-27.json","sha256":"daf7f4f3027dd459a05cd1838a80be2d6eff7f15d61c2dff5e4d773b3bdf3ea2"}
+  ]
+}

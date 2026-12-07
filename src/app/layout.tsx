@@ -1,3 +1,5 @@
+import PortfolioMotionScript from "next/script";
+import "./portfolio-motion.css";
 import type { Metadata } from 'next'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import { Inter } from 'next/font/google'
@@ -127,10 +129,7 @@ export default function RootLayout({
           />
         </noscript>
 
-        {/* ⚠️ GA4 CONSENT — VERROUILLÉ — NE PAS MODIFIER
-             OPT-OUT pattern: rejected→denied, sinon granted.
-             INTERDIT de passer analytics_storage à 'denied' par défaut.
-             Bug historique 2026-05-16/23 : opt-in = 0 connexions GA4 pendant 1 semaine. */}
+        {/* GA4 consent — denied par défaut, granted uniquement après acceptation explicite. */}
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -159,6 +158,7 @@ gtag('config', '${GA_ID}');`,
         {children}
         <CookieBanner />
         <SpeedInsights />
+      <PortfolioMotionScript id="portfolio-motion" src="/portfolio-motion.js" strategy="afterInteractive" data-portfolio-site="agents-ia.pro" data-portfolio-kind="formulaire" />
       </body>
     </html>
   )

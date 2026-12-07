@@ -1,0 +1,80 @@
+{
+  "generatedAt": "2026-08-29",
+  "checkout": "C:\\Users\\cohen.000\\agents-ia-pro",
+  "scope": "Local re-audit and local preview only; no publication action",
+  "status": {
+    "DRAFT_READY": "YES",
+    "LOCAL_BUILD_PASS": "YES",
+    "LOCAL_PREVIEW_PASS": "YES",
+    "MOBILE_ARTICLE_CONTENT_PASS": "YES",
+    "MOBILE_SITE_SHELL": "NEEDS_WORK",
+    "C2PA_SIGNATURE_VERIFIED": "NOT_PROVEN",
+    "SOURCE_REACHABILITY_FULL": "NOT_PROVEN",
+    "GIT_PUSHED": "NO",
+    "VERCEL_READY": "NOT_REQUESTED",
+    "PUBLISHED": "NO",
+    "GSC_SUBMITTED": "NO",
+    "RECRAWLED": "NO",
+    "INDEXED": "NO"
+  },
+  "checks": {
+    "articles": 10,
+    "articlesAtLeast3000EditorialWords": 10,
+    "wordRange": [3002, 3063],
+    "structuralAuditIssues": 0,
+    "desktopMobileArticleChecks": 20,
+    "desktopMobileArticleFailures": 0,
+    "canonical": "10/10",
+    "articleSchema": "10/10",
+    "faqVisibleAndFAQPage": "10/10",
+    "contextualInternalLinks": "2-4 per article",
+    "noindexPreview": "10/10",
+    "localImages": "10/10",
+    "uniqueImageHashesWithinLot": true,
+    "c2paContainerChunk": "caBX on 10/10 PNG files",
+    "utf8": "PASS",
+    "pricingScan": "PASS",
+    "ga4Guard": "G-B5627RD3TF",
+    "buildId": "QcWrCWXgAYWF4QkzXM3Ni"
+  },
+  "antiCannibalization": {
+    "titlesAndDescriptionsDistinct": true,
+    "maxThreeGramJaccard": 0.0222,
+    "maxPair": ["agent-ia-support-preparer-connaissances", "mesurer-agent-ia-support-qualite"],
+    "pairsAtOrAbove0_05": []
+  },
+  "avoidAiWriting": {
+    "p0": 0,
+    "p1": 0,
+    "scores": {
+      "agent-ia-crm-permissions-journaux": 0,
+      "agent-ia-emails-trier-proposer-escalader": 0,
+      "agent-ia-support-preparer-connaissances": 0,
+      "choisir-agent-ia-metier-pme": 0,
+      "comparer-agents-ia-demo-reelle": 0,
+      "deployer-agent-ia-commercial-garde-fous": 0,
+      "ia-agentique-donnees-personnelles-pme": 1,
+      "marketplace-agents-ia-criteres-selection": 0,
+      "mesurer-agent-ia-support-qualite": 1,
+      "piloter-pilote-agent-ia-pme": 1
+    },
+    "note": "A style signal only, never proof of human authorship. Residual score 1 is official-source punctuation and low vocabulary-diversity detection."
+  },
+  "sources": {
+    "distinctPrimaryUrls": 9,
+    "direct2xx": 8,
+    "temporarilyUnverified": ["https://digital-strategy.ec.europa.eu/fr/policies/regulatory-framework-ai"],
+    "reason": "Local fetch failure followed by browser HTTP 429 rate limit; source kept intact.",
+    "claimMap": "outputs/quality-audit/claim-map-2026-08-27.md"
+  },
+  "visualEvidence": {
+    "desktop": "outputs/quality-audit/screenshots-2026-08-29/article-desktop.png",
+    "mobile": "outputs/quality-audit/screenshots-2026-08-29/article-mobile.png",
+    "existingShellIssue": "outputs/quality-audit/screenshots-2026-08-29/home-mobile-shell.png"
+  },
+  "changesThisRun": [
+    "Static local preview robots changed to noindex,nofollow,noarchive.",
+    "Audit now verifies noindex preview instead of indexable robots.",
+    "No editorial article text or compliant image was regenerated."
+  ]
+}

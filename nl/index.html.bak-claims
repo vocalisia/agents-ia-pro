@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agents-IA.pro | De #1 Marktplaats voor AI-Agents</title>
+    <meta name="description" content="Vind, vergelijk en implementeer de beste AI-agents voor uw bedrijf. +500 geverifieerde AI-agents om uw onderneming te automatiseren.">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://agents-ia.pro/nl/">
+    <meta property="og:title" content="Agents-IA.pro | De #1 Marktplaats voor AI-Agents">
+    <meta property="og:description" content="Vind, vergelijk en implementeer de beste AI-agents voor uw bedrijf. +500 geverifieerde AI-agents.">
+    <meta property="og:image" content="https://agents-ia.pro/images/og-image.svg">
+    <meta property="og:locale" content="nl_NL">
+    <meta property="og:site_name" content="Agents-IA.pro">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Agents-IA.pro | Marktplaats voor AI-Agents">
+    <meta name="twitter:description" content="Vind, vergelijk en implementeer de beste AI-agents voor uw bedrijf.">
+    <meta name="twitter:image" content="https://agents-ia.pro/images/og-image.svg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Agents-IA.pro","alternateName":"Agents IA Pro","url":"https://agents-ia.pro","logo":"https://agents-ia.pro/favicon.svg","description":"De #1 marktplaats voor AI-agents. Vind, vergelijk en implementeer de beste AI-agents om uw onderneming te automatiseren.","foundingDate":"2024","address":{"@type":"PostalAddress","addressCountry":"CH"},"contactPoint":{"@type":"ContactPoint","contactType":"sales","url":"https://agents-ia.pro/nl/#contact","availableLanguage":["fr","en","de","nl"]},"knowsAbout":["Kunstmatige intelligentie","AI-agents","Bedrijfsautomatisering","Chatbots","AI-spraakagenten","AI-klantenservice","Geautomatiseerde prospectie"]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Agents-IA.pro","url":"https://agents-ia.pro","description":"De #1 marktplaats voor AI-agents. +500 geverifieerde AI-agents.","inLanguage":"nl","publisher":{"@type":"Organization","name":"Agents-IA.pro","url":"https://agents-ia.pro"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://agents-ia.pro/nl/categories?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://agents-ia.pro/nl">
+    <meta name="robots" content="index, follow">
+    <link rel="alternate" hreflang="fr" href="/" />
+    <link rel="alternate" hreflang="en" href="/en" />
+    <link rel="alternate" hreflang="de" href="/de" />
+    <link rel="alternate" hreflang="nl" href="/nl" />
+    <link rel="alternate" hreflang="x-default" href="/" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+
+    <!-- Google Analytics 4 (consent mode v2) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.gtag = gtag;
+  var _c = (typeof localStorage !== 'undefined') ? localStorage.getItem('ai_cookies') : null;
+  gtag('consent', 'default', { analytics_storage: _c === 'rejected' ? 'denied' : 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  (function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B5627RD3TF';document.head.appendChild(s);})();
+  gtag('js', new Date());
+  gtag('config', 'G-B5627RD3TF');
+</script>
+
+    <!-- Meta Pixel desactive - ajouter votre Pixel ID ici quand disponible -->
+
+<style id="brand-logo-patch">
+.nav-logo { text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
+.nav-logo .logo-icon { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; }
+.nav-logo .logo-icon svg { width: 32px; height: 32px; }
+.footer-brand .logo-icon { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; }
+.footer-brand .logo-icon svg { width: 32px; height: 32px; }
+.logo-text { font-weight: 800; letter-spacing: -0.3px; font-size: 18px; }
+.logo-accent { background: linear-gradient(90deg, #6366f1, #ec4899); -webkit-background-clip: text; background-clip: text; color: transparent; }
+</style>
+<style id="hero-v2-style">
+.hero-v2 { position:relative; padding: 140px 0 80px; overflow: hidden; }
+.hero-v2::before { content:""; position:absolute; inset:0; background:
+    radial-gradient(800px 400px at 20% 30%, rgba(99,102,241,0.18), transparent 60%),
+    radial-gradient(600px 400px at 85% 60%, rgba(236,72,153,0.15), transparent 60%),
+    radial-gradient(500px 300px at 50% 100%, rgba(168,85,247,0.12), transparent 60%);
+    z-index:-1; }
+.hero-v2::after { content:""; position:absolute; inset:0; background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: 48px 48px; mask: radial-gradient(ellipse at center, black 30%, transparent 70%);
+    -webkit-mask: radial-gradient(ellipse at center, black 30%, transparent 70%);
+    z-index:-1; opacity: 0.6; }
+.hero-v2 .hv2-grid { display:grid; grid-template-columns:1.1fr 1fr; gap:60px; align-items:center; max-width:1200px; margin:0 auto; padding:0 24px; }
+@media (max-width: 960px) { .hero-v2 .hv2-grid { grid-template-columns:1fr; gap:40px; } }
+.hero-v2 .pill { display:inline-flex; align-items:center; gap:8px; padding:7px 14px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1); border-radius:999px; font-size:13px; color:#e0e7ff; margin-bottom:24px; }
+.hero-v2 .pill .dot { width:8px; height:8px; border-radius:50%; background:#10b981; box-shadow:0 0 0 4px rgba(16,185,129,0.2); animation:hv2pulse 2s infinite; }
+@keyframes hv2pulse { 50% { box-shadow:0 0 0 8px rgba(16,185,129,0); } }
+.hero-v2 h1 { font-size:clamp(36px, 5vw, 64px); font-weight:900; line-height:1.05; letter-spacing:-1.5px; margin:0 0 24px; color:white; }
+.hero-v2 h1 em { font-style:normal; background:linear-gradient(90deg,#818cf8,#c084fc,#f472b6); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.hero-v2 p.lead { font-size:18px; color:#cbd5e1; line-height:1.6; margin-bottom:32px; max-width:560px; }
+.hero-v2 .cta-row { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:32px; }
+.hero-v2 .cta-primary { display:inline-flex; align-items:center; gap:8px; padding:15px 28px; background:linear-gradient(90deg,#6366f1,#a855f7); color:white; font-weight:600; border-radius:12px; text-decoration:none; font-size:15px; box-shadow:0 10px 30px rgba(99,102,241,0.3); transition:transform .2s, box-shadow .2s; }
+.hero-v2 .cta-primary:hover { transform:translateY(-2px); box-shadow:0 14px 40px rgba(99,102,241,0.45); }
+.hero-v2 .cta-secondary { display:inline-flex; align-items:center; gap:8px; padding:15px 24px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.15); color:white; font-weight:600; border-radius:12px; text-decoration:none; font-size:15px; }
+.hero-v2 .cta-secondary:hover { background:rgba(255,255,255,0.1); }
+.hero-v2 .trust-row { display:flex; gap:28px; flex-wrap:wrap; padding-top:24px; border-top:1px solid rgba(255,255,255,0.08); }
+.hero-v2 .trust-row > div { display:flex; align-items:center; gap:8px; color:#cbd5e1; font-size:13px; }
+.hero-v2 .trust-row .big { font-size:22px; font-weight:800; color:white; }
+.hero-v2 .visual { position:relative; aspect-ratio:1/1; max-width:520px; margin-left:auto; }
+.hero-v2 .visual svg { width:100%; height:auto; filter:drop-shadow(0 30px 80px rgba(99,102,241,0.25)); }
+.hero-v2 .search-hero { margin-top:32px; position:relative; max-width:560px; }
+.hero-v2 .search-hero input { width:100%; padding:16px 140px 16px 52px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.15); border-radius:14px; color:white; font-size:15px; }
+.hero-v2 .search-hero input::placeholder { color:#94a3b8; }
+.hero-v2 .search-hero i.search-icon { position:absolute; top:50%; left:20px; transform:translateY(-50%); color:#94a3b8; }
+.hero-v2 .search-hero button { position:absolute; top:6px; right:6px; padding:10px 18px; background:linear-gradient(90deg,#6366f1,#a855f7); color:white; border:0; border-radius:10px; font-weight:600; cursor:pointer; }
+.hero-v2 .chips { margin-top:14px; display:flex; gap:8px; flex-wrap:wrap; }
+.hero-v2 .chips span { padding:6px 14px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.1); border-radius:999px; font-size:13px; color:#cbd5e1; cursor:pointer; transition:all .2s; }
+.hero-v2 .chips span:hover { background:rgba(99,102,241,0.2); border-color:#6366f1; color:white; }
+</style>
+<style id="data-perf-sprint5-cls">.cta-row .fas,.cta-row .far,.cta-row .fab,.cta-row [class^='fa-'],.cta-row [class*=' fa-']{display:inline-block;min-width:1em;text-align:center;}.hero-v2 .search-hero i.search-icon{min-width:1em;text-align:center;}.nav-link .fas,.nav-link .far,.btn .fas,.btn .far,a.cta-primary .fas,a.cta-secondary .fas{display:inline-block;min-width:1em;text-align:center;}</style>
+</head>
+<body>
+
+<!-- ==================== NAVBAR ==================== -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="/nl" class="nav-logo">
+            <span class="logo-icon"><svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" style="width:32px;height:32px;vertical-align:middle;"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="0.5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs><path d="M20 3 L35 12 L35 28 L20 37 L5 28 L5 12 Z" fill="rgba(139,92,246,0.15)" stroke="url(#lg1)" stroke-width="1.8"/><path d="M12 28 L20 12 L28 28 M15.5 22 L24.5 22" stroke="url(#lg1)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="20" cy="12" r="2.2" fill="url(#lg1)"/><circle cx="12" cy="28" r="1.6" fill="#ec4899"/><circle cx="28" cy="28" r="1.6" fill="#6366f1"/></svg></span>
+            <span class="logo-text">agents-ia<span class="logo-accent">.pro</span></span>
+        </a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#explorer" class="nav-link">Ontdekken</a>
+            <a href="/categories" class="nav-link">Categorieën</a>
+            <a href="#solutions" class="nav-link">AI-oplossingen</a>
+            <a href="/blog" class="nav-link">Blog</a>
+            <a href="#solutions" class="nav-link">Audit</a>
+        </div>
+
+        <div class="nav-actions">
+            <a href="/submit" class="btn-submit">
+                <i class="fas fa-plus"></i> Agent indienen
+            </a>
+            <a href="#contact" class="btn-login">Inloggen</a>
+            <!-- Language selector dropdown -->
+            <div class="lang-selector" style="position:relative;margin-right:12px;">
+                <button type="button" id="langBtn" aria-haspopup="true" aria-expanded="false" style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);color:white;padding:8px 14px;border-radius:10px;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px;letter-spacing:0.5px;">
+                    <i class="fas fa-globe" style="opacity:0.85;"></i> NL <i class="fas fa-chevron-down" style="font-size:10px;opacity:0.6;"></i>
+                </button>
+                <div id="langMenu" style="display:none;position:absolute;top:calc(100% + 8px);right:0;min-width:200px;background:#0b0b1e;border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:6px;box-shadow:0 12px 40px rgba(0,0,0,0.4);z-index:1000;">
+                    <a href="/" style="display:flex;align-items:center;gap:12px;padding:10px 12px;color:white;text-decoration:none;border-radius:8px;font-size:14px;" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='transparent'"><span style="display:inline-block;width:28px;height:18px;background:linear-gradient(90deg,#0055A4 33%,#fff 33%,#fff 66%,#EF4135 66%);border-radius:3px;flex-shrink:0;"></span> <span>Français · FR</span></a>
+                    <a href="/en" style="display:flex;align-items:center;gap:12px;padding:10px 12px;color:white;text-decoration:none;border-radius:8px;font-size:14px;" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='transparent'"><span style="display:inline-block;width:28px;height:18px;background:repeating-linear-gradient(180deg,#B22234 0,#B22234 14.3%,#fff 14.3%,#fff 28.6%,#B22234 28.6%,#B22234 42.9%,#fff 42.9%,#fff 57.2%,#B22234 57.2%,#B22234 71.5%,#fff 71.5%,#fff 85.8%,#B22234 85.8%,#B22234 100%);border-radius:3px;flex-shrink:0;position:relative;"><span style="position:absolute;top:0;left:0;width:40%;height:54%;background:#3C3B6E;border-radius:2px 0 0 0;"></span></span> <span>English · EN</span></a>
+                    <a href="/de" style="display:flex;align-items:center;gap:12px;padding:10px 12px;color:white;text-decoration:none;border-radius:8px;font-size:14px;" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='transparent'"><span style="display:inline-block;width:28px;height:18px;background:linear-gradient(180deg,#000 33%,#DD0000 33%,#DD0000 66%,#FFCE00 66%);border-radius:3px;flex-shrink:0;"></span> <span>Deutsch · DE</span></a>
+                    <a href="/nl" style="display:flex;align-items:center;gap:12px;padding:10px 12px;color:white;text-decoration:none;border-radius:8px;font-size:14px;" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='transparent'"><span style="display:inline-block;width:28px;height:18px;background:linear-gradient(180deg,#AE1C28 33%,#fff 33%,#fff 66%,#21468B 66%);border-radius:3px;flex-shrink:0;"></span> <span>Nederlands · NL</span></a>
+                    <a href="/es" style="display:flex;align-items:center;gap:12px;padding:10px 12px;color:white;text-decoration:none;border-radius:8px;font-size:14px;" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='transparent'"><span style="display:inline-block;width:28px;height:18px;background:linear-gradient(180deg,#AA151B 25%,#F1BF00 25%,#F1BF00 75%,#AA151B 75%);border-radius:3px;flex-shrink:0;"></span> <span>Español · ES</span></a>
+                    <a href="/it" style="display:flex;align-items:center;gap:12px;padding:10px 12px;color:white;text-decoration:none;border-radius:8px;font-size:14px;" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='transparent'"><span style="display:inline-block;width:28px;height:18px;background:linear-gradient(90deg,#009246 33%,#fff 33%,#fff 66%,#CE2B37 66%);border-radius:3px;flex-shrink:0;"></span> <span>Italiano · IT</span></a>
+                    <a href="/pt" style="display:flex;align-items:center;gap:12px;padding:10px 12px;color:white;text-decoration:none;border-radius:8px;font-size:14px;" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='transparent'"><span style="display:inline-block;width:28px;height:18px;background:linear-gradient(90deg,#006600 40%,#FF0000 40%);border-radius:3px;flex-shrink:0;"></span> <span>Português · PT</span></a>
+                </div>
+            </div>
+            <script>
+                (function(){
+                    var btn=document.getElementById('langBtn'),menu=document.getElementById('langMenu');
+                    if(!btn||!menu)return;
+                    btn.addEventListener('click',function(e){e.stopPropagation();var open=menu.style.display==='block';menu.style.display=open?'none':'block';btn.setAttribute('aria-expanded',!open);});
+                    document.addEventListener('click',function(){menu.style.display='none';btn.setAttribute('aria-expanded','false');});
+                })();
+            </script>
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero-v2">
+    <div class="hv2-grid">
+        <div>
+            <div class="pill">
+                <span class="dot"></span>
+                +500 geverifieerde IA-agenten · 12.840+ gebruikers
+            </div>
+            <h1>Implementeer een <em>IA-agent</em><br>die werkt voor uw PME<br>binnen 30 dagen.</h1>
+            <p class="lead">Vergelijk, test en activeer de beste Franstalige IA-agenten. Zonder commissie, zonder verplichtingen, met ondersteuning van een team gevestigd in Zwitserland.</p>
+
+            <div class="cta-row">
+                <a href="#explorer" class="cta-primary">Ontdek de 500+ agenten <i class="fas fa-arrow-right"></i></a>
+                <a href="/agence" class="cta-secondary"><i class="fas fa-calendar-check"></i> Gratis audit 30 min</a>
+            </div>
+
+            <div class="search-hero">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="heroSearch" placeholder="Een IA-agent die kan..." autocomplete="off">
+                <button class="search-btn">Zoeken</button>
+            </div>
+            <div class="chips">
+                <span class="suggestion" data-query="support client">🎧 Klantenservice</span>
+                <span class="suggestion" data-query="appels téléphoniques">📞 Spraakoproepen</span>
+                <span class="suggestion" data-query="vente">💰 Verkoop</span>
+                <span class="suggestion" data-query="SEO">🔍 SEO</span>
+                <span class="suggestion" data-query="emailing">📧 E-mailing</span>
+                <span class="suggestion" data-query="recrutement">👥 HR</span>
+            </div>
+
+            <div class="trust-row">
+                <div><span class="big" id="statAgents">500+</span> agenten</div>
+                <div><span class="big">4</span> talen</div>
+                <div><span class="big">🇨🇭</span> Gevestigd in Zwitserland</div>
+                <div><span class="big">0%</span> commissie</div>
+            </div>
+        </div>
+        <div class="visual">
+            <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="hv2g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+                    <linearGradient id="hv2g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+                    <linearGradient id="hv2g3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+                    <radialGradient id="hv2core" cx="0.5" cy="0.5"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#4c1d95"/></radialGradient>
+                    <filter id="hv2glow"><feGaussianBlur stdDeviation="8"/></filter>
+                </defs>
+                <!-- Connecting lines (behind) -->
+                <g opacity="0.3" stroke="url(#hv2g3)" stroke-width="1.5" fill="none">
+                    <line x1="300" y1="300" x2="110" y2="140"/>
+                    <line x1="300" y1="300" x2="490" y2="140"/>
+                    <line x1="300" y1="300" x2="490" y2="460"/>
+                    <line x1="300" y1="300" x2="110" y2="460"/>
+                    <line x1="300" y1="300" x2="300" y2="80"/>
+                    <line x1="300" y1="300" x2="300" y2="520"/>
+                    <line x1="300" y1="300" x2="80" y2="300"/>
+                    <line x1="300" y1="300" x2="520" y2="300"/>
+                    <line x1="110" y1="140" x2="300" y2="80"/>
+                    <line x1="300" y1="80" x2="490" y2="140"/>
+                    <line x1="490" y1="140" x2="520" y2="300"/>
+                    <line x1="520" y1="300" x2="490" y2="460"/>
+                    <line x1="490" y1="460" x2="300" y2="520"/>
+                    <line x1="300" y1="520" x2="110" y2="460"/>
+                    <line x1="110" y1="460" x2="80" y2="300"/>
+                    <line x1="80" y1="300" x2="110" y2="140"/>
+                </g>
+
+                <!-- Outer orbit ring -->
+                <circle cx="300" cy="300" r="200" fill="none" stroke="url(#hv2g1)" stroke-width="1" opacity="0.35" stroke-dasharray="4 6"/>
+                <circle cx="300" cy="300" r="260" fill="none" stroke="url(#hv2g1)" stroke-width="0.6" opacity="0.2" stroke-dasharray="2 8"/>
+
+                <!-- Outer agent nodes -->
+                <g>
+                    <!-- Top -->
+                    <g transform="translate(300,80)"><circle r="38" fill="#1e1b4b" stroke="url(#hv2g1)" stroke-width="2"/><text y="7" font-family="Inter,sans-serif" font-size="26" text-anchor="middle">🎙️</text></g>
+                    <!-- Top-right -->
+                    <g transform="translate(490,140)"><circle r="34" fill="#1e1b4b" stroke="url(#hv2g2)" stroke-width="2"/><text y="7" font-family="Inter,sans-serif" font-size="22" text-anchor="middle">💰</text></g>
+                    <!-- Right -->
+                    <g transform="translate(520,300)"><circle r="36" fill="#1e1b4b" stroke="url(#hv2g2)" stroke-width="2"/><text y="7" font-family="Inter,sans-serif" font-size="24" text-anchor="middle">📊</text></g>
+                    <!-- Bottom-right -->
+                    <g transform="translate(490,460)"><circle r="34" fill="#1e1b4b" stroke="url(#hv2g2)" stroke-width="2"/><text y="7" font-family="Inter,sans-serif" font-size="22" text-anchor="middle">⚖️</text></g>
+                    <!-- Bottom -->
+                    <g transform="translate(300,520)"><circle r="38" fill="#1e1b4b" stroke="url(#hv2g1)" stroke-width="2"/><text y="7" font-family="Inter,sans-serif" font-size="26" text-anchor="middle">💬</text></g>
+                    <!-- Bottom-left -->
+                    <g transform="translate(110,460)"><circle r="34" fill="#1e1b4b" stroke="url(#hv2g1)" stroke-width="2"/><text y="7" font-family="Inter,sans-serif" font-size="22" text-anchor="middle">👥</text></g>
+                    <!-- Left -->
+                    <g transform="translate(80,300)"><circle r="36" fill="#1e1b4b" stroke="url(#hv2g1)" stroke-width="2"/><text y="7" font-family="Inter,sans-serif" font-size="24" text-anchor="middle">🛡️</text></g>
+                    <!-- Top-left -->
+                    <g transform="translate(110,140)"><circle r="34" fill="#1e1b4b" stroke="url(#hv2g1)" stroke-width="2"/><text y="7" font-family="Inter,sans-serif" font-size="22" text-anchor="middle">📧</text></g>
+                </g>
+
+                <!-- Core hub -->
+                <circle cx="300" cy="300" r="72" fill="url(#hv2core)" filter="url(#hv2glow)" opacity="0.6"/>
+                <circle cx="300" cy="300" r="58" fill="#1e1b4b" stroke="url(#hv2g3)" stroke-width="3"/>
+                <!-- Core hex -->
+                <path d="M300 258 L337 280 L337 320 L300 342 L263 320 L263 280 Z" fill="rgba(139,92,246,0.3)" stroke="url(#hv2g3)" stroke-width="2"/>
+                <!-- Core A + dots -->
+                <path d="M282 324 L300 280 L318 324 M290 310 L310 310" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <circle cx="300" cy="278" r="3" fill="#ec4899"/>
+
+                <!-- Subtle rotating dots -->
+                <circle cx="500" cy="300" r="3" fill="#f472b6">
+                    <animateTransform attributeName="transform" type="rotate" from="0 300 300" to="360 300 300" dur="18s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="100" cy="300" r="3" fill="#818cf8">
+                    <animateTransform attributeName="transform" type="rotate" from="180 300 300" to="540 300 300" dur="18s" repeatCount="indefinite"/>
+                </circle>
+
+                <!-- Floating labels -->
+                <g>
+                    <g transform="translate(300,80)" opacity="0.95">
+                        <rect x="44" y="-12" width="70" height="24" rx="12" fill="#0f0e2a" stroke="rgba(255,255,255,0.15)"/>
+                        <text x="79" y="4" font-family="Inter,sans-serif" font-size="10" fill="white" text-anchor="middle" font-weight="700">Voice AI</text>
+                    </g>
+                    <g transform="translate(520,300)" opacity="0.95">
+                        <rect x="-120" y="-12" width="72" height="24" rx="12" fill="#0f0e2a" stroke="rgba(255,255,255,0.15)"/>
+                        <text x="-84" y="4" font-family="Inter,sans-serif" font-size="10" fill="white" text-anchor="middle" font-weight="700">Analytics</text>
+                    </g>
+                </g>
+            </svg>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== FEATURED AGENTS ==================== -->
+<section class="section featured" id="explorer">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">⭐ Uitgelichte AI-agents</h2>
+            <p class="section-sub">Geselecteerd en geverifieerd door ons team</p>
+        </div>
+
+        <div class="agents-grid featured-grid">
+            <!-- AGENT CARD 1 - VOCALIS -->
+            <div class="agent-card featured-card">
+                <div class="card-badge">🏆 #1 Spraak</div>
+                <div class="card-header">
+                    <div class="agent-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <i class="fas fa-phone-volume"></i>
+                    </div>
+                    <div class="agent-info">
+                        <h3 class="agent-name">Vocalis AI</h3>
+                        <span class="agent-creator">door Vocalis.pro</span>
+                    </div>
+                    <div class="agent-verified">
+                        <i class="fas fa-check-circle"></i> Geverifieerd
+                    </div>
+                </div>
+                <p class="agent-desc">AI-spraakagent die uw telefoongesprekken 24/7 beheert. Afspraken plannen, leads kwalificeren, geautomatiseerde klantenservice.</p>
+                <div class="agent-tags">
+                    <span class="tag">🎙️ Spraak</span>
+                    <span class="tag">📞 Telefoon</span>
+                    <span class="tag">🤖 Autonoom</span>
+                </div>
+                <div class="agent-metrics">
+                    <div class="metric">
+                        <i class="fas fa-star"></i> 4.9
+                    </div>
+                    <div class="metric">
+                        <i class="fas fa-users"></i> 2.4K
+                    </div>
+                    <div class="metric price private">Sur demande</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-upvote" data-id="1">
+                        <i class="fas fa-arrow-up"></i>
+                        <span class="upvote-count">847</span>
+                    </button>
+                    
+                        Proberen <i class="fas fa-arrow-right"></i>
+                    
+                </div>
+            </div>
+
+            <!-- AGENT CARD 2 - MASTER SELLER -->
+            <div class="agent-card featured-card">
+                <div class="card-badge">🏆 #1 Verkoop</div>
+                <div class="card-header">
+                    <div class="agent-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <i class="fas fa-hand-holding-dollar"></i>
+                    </div>
+                    <div class="agent-info">
+                        <h3 class="agent-name">Master Seller AI</h3>
+                        <span class="agent-creator">door Master-Seller.fr</span>
+                    </div>
+                    <div class="agent-verified">
+                        <i class="fas fa-check-circle"></i> Geverifieerd
+                    </div>
+                </div>
+                <p class="agent-desc">AI-verkoopagent die uw prospects analyseert, gepersonaliseerde verkoopscripts genereert en uw closing automatiseert.</p>
+                <div class="agent-tags">
+                    <span class="tag">💰 Verkoop</span>
+                    <span class="tag">📊 Analytics</span>
+                    <span class="tag">🎯 Closing</span>
+                </div>
+                <div class="agent-metrics">
+                    <div class="metric">
+                        <i class="fas fa-star"></i> 4.8
+                    </div>
+                    <div class="metric">
+                        <i class="fas fa-users"></i> 1.8K
+                    </div>
+                    <div class="metric price private">Sur demande</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-upvote" data-id="2">
+                        <i class="fas fa-arrow-up"></i>
+                        <span class="upvote-count">623</span>
+                    </button>
+                    
+                        Proberen <i class="fas fa-arrow-right"></i>
+                    
+                </div>
+            </div>
+
+            <!-- AGENT CARD 3 - TRUST VAULT -->
+            <div class="agent-card featured-card">
+                <div class="card-badge">🏆 #1 Vertrouwen</div>
+                <div class="card-header">
+                    <div class="agent-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <div class="agent-info">
+                        <h3 class="agent-name">Trust Vault AI</h3>
+                        <span class="agent-creator">door Trust-Vault.com</span>
+                    </div>
+                    <div class="agent-verified">
+                        <i class="fas fa-check-circle"></i> Geverifieerd
+                    </div>
+                </div>
+                <p class="agent-desc">AI-agent die de betrouwbaarheid van bedrijven verifieert, geverifieerde beoordelingen verzamelt en vertrouwensrapporten genereert.</p>
+                <div class="agent-tags">
+                    <span class="tag">🔒 Beveiliging</span>
+                    <span class="tag">⭐ Beoordelingen</span>
+                    <span class="tag">📋 Rapporten</span>
+                </div>
+                <div class="agent-metrics">
+                    <div class="metric">
+                        <i class="fas fa-star"></i> 4.9
+                    </div>
+                    <div class="metric">
+                        <i class="fas fa-users"></i> 1.2K
+                    </div>
+                    <div class="metric price private">Sur demande</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-upvote" data-id="3">
+                        <i class="fas fa-arrow-up"></i>
+                        <span class="upvote-count">512</span>
+                    </button>
+                    <a href="#contact" class="btn-try">
+                        Proberen <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== CATEGORIES ==================== -->
+<section class="section categories">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">📂 Categorieën AI-agents</h2>
+            <p class="section-sub">Vind de perfecte agent voor uw behoefte</p>
+        </div>
+
+        <div class="categories-grid">
+            <a href="/vocalis-pro" class="category-card">
+                <div class="cat-icon">🎙️</div>
+                <h3>Spraakagenten</h3>
+                <span class="cat-count">47 agents</span>
+            </a>
+            <a href="/agent-commercial" class="category-card">
+                <div class="cat-icon">💰</div>
+                <h3>Verkoop & Closing</h3>
+                <span class="cat-count">63 agents</span>
+            </a>
+            <a href="/agent-support" class="category-card">
+                <div class="cat-icon">🎧</div>
+                <h3>Klantenservice</h3>
+                <span class="cat-count">89 agents</span>
+            </a>
+            <a href="/agent-marketing" class="category-card">
+                <div class="cat-icon">📊</div>
+                <h3>Marketing</h3>
+                <span class="cat-count">72 agents</span>
+            </a>
+            <a href="/agent-email" class="category-card">
+                <div class="cat-icon">📧</div>
+                <h3>E-mail & Outreach</h3>
+                <span class="cat-count">56 agents</span>
+            </a>
+            <a href="/agent-seo" class="category-card">
+                <div class="cat-icon">🔍</div>
+                <h3>SEO & Content</h3>
+                <span class="cat-count">68 agents</span>
+            </a>
+            <a href="/agent-rh" class="category-card">
+                <div class="cat-icon">👥</div>
+                <h3>HR & Werving</h3>
+                <span class="cat-count">34 agents</span>
+            </a>
+            <a href="/agent-finance" class="category-card">
+                <div class="cat-icon">💼</div>
+                <h3>Financiën & Boekhouding</h3>
+                <span class="cat-count">41 agents</span>
+            </a>
+            <a href="/agent-dev" class="category-card">
+                <div class="cat-icon">💻</div>
+                <h3>Ontwikkeling</h3>
+                <span class="cat-count">52 agents</span>
+            </a>
+            <a href="/agent-design" class="category-card">
+                <div class="cat-icon">🎨</div>
+                <h3>Design & Creatief</h3>
+                <span class="cat-count">38 agents</span>
+            </a>
+            <a href="/agent-juridique" class="category-card">
+                <div class="cat-icon">⚖️</div>
+                <h3>Juridisch</h3>
+                <span class="cat-count">25 agents</span>
+            </a>
+            <a href="/#contact" class="category-card special">
+                <div class="cat-icon">🔧</div>
+                <h3>Agent op maat</h3>
+                <span class="cat-count">Neem contact op</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== ONZE AI-OPLOSSINGEN ==================== -->
+<section class="section solutions" id="solutions" data-pricing="true">
+    <span id="pricing"></span>
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">🚀 Onze kant-en-klare AI-oplossingen</h2>
+            <p class="section-sub">Implementeer een AI-agent op maat in uw bedrijf binnen 48 uur</p>
+        </div>
+
+        <div class="solutions-grid">
+            <!-- SOLUTION 1 -->
+            <div class="solution-card">
+                <div class="solution-icon">
+                    <i class="fas fa-phone-volume"></i>
+                </div>
+                <div class="solution-popular">🔥 Bestverkocht</div>
+                <h3>AI Spraakagent</h3>
+                <p class="solution-desc">Een AI-receptionist die uw oproepen 24/7 beantwoordt, leads kwalificeert en automatisch afspraken plant.</p>
+                <ul class="solution-features">
+                    <li><i class="fas fa-check"></i> Antwoordt in minder dan 1 seconde</li>
+                    <li><i class="fas fa-check"></i> Meertalig (FR, EN, DE, IT)</li>
+                    <li><i class="fas fa-check"></i> Doorschakeling indien nodig</li>
+                    <li><i class="fas fa-check"></i> CRM-integratie</li>
+                    <li><i class="fas fa-check"></i> Analytics-dashboard</li>
+                    <li><i class="fas fa-check"></i> Premium natuurlijke stem</li>
+                </ul>
+                <div class="solution-roi">
+                    <span class="roi-label">💰 Gemiddelde ROI</span>
+                    <span class="roi-value">+340%</span>
+                </div>
+                <div class="solution-price"><span class="price-from">Audit aanvragen</span><span class="price-amount">Op aanvraag</span></div>
+                <a href="/vocalis-pro" class="btn-solution">
+                    Gratis demo <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- SOLUTION 2 -->
+            <div class="solution-card highlight">
+                <div class="solution-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="solution-popular">⭐ Aanbevolen</div>
+                <h3>AI Verkoopagent</h3>
+                <p class="solution-desc">Een AI-verkoper die prospecteert, kwalificeert en uw deals sluit via al uw kanalen: e-mail, chat, telefoon.</p>
+                <ul class="solution-features">
+                    <li><i class="fas fa-check"></i> Automatische prospectie</li>
+                    <li><i class="fas fa-check"></i> AI-verkoopscripts</li>
+                    <li><i class="fas fa-check"></i> Automatische lead-opvolging</li>
+                    <li><i class="fas fa-check"></i> Sentimentanalyse klant</li>
+                    <li><i class="fas fa-check"></i> Geïntegreerd multi-kanaal</li>
+                    <li><i class="fas fa-check"></i> Realtime rapportage</li>
+                    <li><i class="fas fa-check"></i> Automatische A/B-testing</li>
+                </ul>
+                <div class="solution-roi">
+                    <span class="roi-label">💰 Gemiddelde ROI</span>
+                    <span class="roi-value">+520%</span>
+                </div>
+                <div class="solution-price"><span class="price-from">Audit aanvragen</span><span class="price-amount">Op aanvraag</span></div>
+                <a href="/agent-commercial" class="btn-solution">
+                    Gratis demo <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- SOLUTION 3 -->
+            <div class="solution-card">
+                <div class="solution-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <div class="solution-popular">💎 Premium</div>
+                <h3>AI Supportagent</h3>
+                <p class="solution-desc">Een AI-klantenservice die 80% van de tickets automatisch oplost via chat, e-mail en telefoon.</p>
+                <ul class="solution-features">
+                    <li><i class="fas fa-check"></i> 80% tickets automatisch opgelost</li>
+                    <li><i class="fas fa-check"></i> AI-kennisbank</li>
+                    <li><i class="fas fa-check"></i> Intelligente escalatie</li>
+                    <li><i class="fas fa-check"></i> Chat + E-mail + Telefoon</li>
+                    <li><i class="fas fa-check"></i> Tevredenheidsmonitoring</li>
+                    <li><i class="fas fa-check"></i> Continue AI-training</li>
+                </ul>
+                <div class="solution-roi">
+                    <span class="roi-label">💰 Gemiddelde ROI</span>
+                    <span class="roi-value">+280%</span>
+                </div>
+                <div class="solution-price"><span class="price-from">Audit aanvragen</span><span class="price-amount">Op aanvraag</span></div>
+                <a href="/agent-support" class="btn-solution">
+                    Gratis demo <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- SOLUTION 4 -->
+            <div class="solution-card">
+                <div class="solution-icon">
+                    <i class="fas fa-envelope-open-text"></i>
+                </div>
+                <h3>AI E-mailagent</h3>
+                <p class="solution-desc">Een agent die uw e-mailcampagnes schrijft, personaliseert en verstuurt met een 3x hogere openingsratio.</p>
+                <ul class="solution-features">
+                    <li><i class="fas fa-check"></i> Gepersonaliseerd schrijven</li>
+                    <li><i class="fas fa-check"></i> Automatische reeksen</li>
+                    <li><i class="fas fa-check"></i> AI A/B-testing</li>
+                    <li><i class="fas fa-check"></i> Engagementscore</li>
+                    <li><i class="fas fa-check"></i> Geoptimaliseerde anti-spam</li>
+                </ul>
+                <div class="solution-roi">
+                    <span class="roi-label">💰 Gemiddelde ROI</span>
+                    <span class="roi-value">+410%</span>
+                </div>
+                <div class="solution-price"><span class="price-from">Audit aanvragen</span><span class="price-amount">Op aanvraag</span></div>
+                <a href="/agent-email" class="btn-solution">
+                    Gratis demo <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- SOLUTION 5 -->
+            <div class="solution-card">
+                <div class="solution-icon">
+                    <i class="fas fa-magnifying-glass-chart"></i>
+                </div>
+                <h3>AI SEO-agent</h3>
+                <p class="solution-desc">Een agent die uw SEO analyseert, geoptimaliseerde content schrijft en uw website naar pagina 1 van Google brengt.</p>
+                <ul class="solution-features">
+                    <li><i class="fas fa-check"></i> Volledige SEO-audit</li>
+                    <li><i class="fas fa-check"></i> AI-artikelen schrijven</li>
+                    <li><i class="fas fa-check"></i> Zoekwoordenonderzoek</li>
+                    <li><i class="fas fa-check"></i> Automatische interne linking</li>
+                    <li><i class="fas fa-check"></i> Positietracking</li>
+                </ul>
+                <div class="solution-roi">
+                    <span class="roi-label">💰 Gemiddelde ROI</span>
+                    <span class="roi-value">+380%</span>
+                </div>
+                <div class="solution-price"><span class="price-from">Audit aanvragen</span><span class="price-amount">Op aanvraag</span></div>
+                <a href="/agent-seo" class="btn-solution">
+                    Gratis demo <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- SOLUTION 6 - PACK TOTAL -->
+            <div class="solution-card ultimate">
+                <div class="solution-icon">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <div class="solution-popular">👑 Ultimate Pakket</div>
+                <h3>Compleet AI-ecosysteem</h3>
+                <p class="solution-desc">AL onze AI-agents geïmplementeerd in uw bedrijf. De totale automatisering van uw business.</p>
+                <ul class="solution-features">
+                    <li><i class="fas fa-check"></i> Spraakagent inbegrepen</li>
+                    <li><i class="fas fa-check"></i> Verkoopagent inbegrepen</li>
+                    <li><i class="fas fa-check"></i> Supportagent inbegrepen</li>
+                    <li><i class="fas fa-check"></i> E-mailagent inbegrepen</li>
+                    <li><i class="fas fa-check"></i> SEO-agent inbegrepen</li>
+                    <li><i class="fas fa-check"></i> Toegewezen manager</li>
+                    <li><i class="fas fa-check"></i> Teamtraining</li>
+                    <li><i class="fas fa-check"></i> Prioritaire support 24/7</li>
+                </ul>
+                <div class="solution-roi">
+                    <span class="roi-label">💰 Gemiddelde ROI</span>
+                    <span class="roi-value">+800%</span>
+                </div>
+                <div class="solution-price"><span class="price-from">Audit aanvragen</span><span class="price-amount">Op aanvraag</span></div>
+                <a href="#contact" class="btn-solution btn-ultimate">
+                    Gratis strategisch gesprek <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== LAATSTE AGENTS ==================== -->
+<section class="section latest">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">🆕 Recent toegevoegde agents</h2>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Alle</button>
+                <button class="filter-btn" data-filter="new">🆕 Nieuw</button>
+                <button class="filter-btn" data-filter="top">🔥 Meeste stemmen</button>
+            </div>
+        </div>
+
+        <div class="agents-list" id="agentsList">
+            <!-- Gevuld door JS -->
+        </div>
+
+        <div class="load-more">
+            <button class="btn-load-more" id="loadMore">
+                Meer agents bekijken <i class="fas fa-chevron-down"></i>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== VERGELIJKING ==================== -->
+<section class="section comparator">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">⚡ Waarom een AI-agent in plaats van een medewerker?</h2>
+        </div>
+
+        <div class="compare-table">
+            <div class="compare-col">
+                <div class="compare-header human">
+                    <i class="fas fa-user"></i>
+                    <h3>Menselijke medewerker</h3>
+                </div>
+                <div class="compare-item negative">❌ Maximaal 8 uur/dag</div>
+                <div class="compare-item negative">❌ hoog menselijk budget</div>
+                <div class="compare-item negative">❌ Vakantie, ziekte, verloop</div>
+                <div class="compare-item negative">❌ 1 taal beheerst</div>
+                <div class="compare-item negative">❌ Menselijke fouten</div>
+                <div class="compare-item negative">❌ Lange opleidingstijd</div>
+                <div class="compare-item negative">❌ Schaalt niet</div>
+            </div>
+            <div class="compare-vs">VS</div>
+            <div class="compare-col">
+                <div class="compare-header ai">
+                    <i class="fas fa-robot"></i>
+                    <h3>AI-agent</h3>
+                </div>
+                <div class="compare-item positive">✅ 24/7, 365 dagen</div>
+                <div class="compare-item positive">✅ private afstemming</div>
+                <div class="compare-item positive">✅ Nooit afwezig, nooit vermoeid</div>
+                <div class="compare-item positive">✅ Direct meertalig</div>
+                <div class="compare-item positive">✅ 99,9% nauwkeurigheid</div>
+                <div class="compare-item positive">✅ Operationeel binnen 48 uur</div>
+                <div class="compare-item positive">✅ Onbeperkt schaalbaar</div>
+            </div>
+        </div>
+
+        <div class="compare-cta">
+            <p>💡 <strong>Een AI-agent vervangt 3 tot 5 medewerkers</strong> voor een fractie van de kosten</p>
+            <a href="#contact" class="btn-primary btn-lg">Bereken mijn besparingen →</a>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== GETUIGENISSEN ==================== -->
+<section class="section testimonials">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">💬 Wat onze klanten zeggen</h2>
+        </div>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"De spraakagent heeft onze receptie vervangen. We besparen gain mesurable en missen geen enkel telefoontje meer."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">MB</div>
+                    <div>
+                        <strong>Marc B.</strong>
+                        <span>CEO - Tandartspraktijk, Genève</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"De verkoopagent heeft 47 gekwalificeerde leads gegenereerd in 2 weken. Ons verkoopteam kon het niet geloven."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">SL</div>
+                    <div>
+                        <strong>Sophie L.</strong>
+                        <span>Commercieel directeur - SaaS, Parijs</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"80% van onze supporttickets wordt nu automatisch opgelost. We konden 3 medewerkers herplaatsen naar verkoop."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">PD</div>
+                    <div>
+                        <strong>Pierre D.</strong>
+                        <span>CTO - E-commerce, Lausanne</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== NIEUWSBRIEF ==================== -->
+<section class="section newsletter" id="newsletter">
+    <div class="container">
+        <div class="newsletter-box">
+            <div class="newsletter-content">
+                <h2>📩 De beste AI-agents elke week</h2>
+                <p>Sluit u aan bij 12'840+ professionals die onze wekelijkse selectie van de beste AI-agents + onze automatiseringstips ontvangen.</p>
+            </div>
+            <form class="newsletter-form" id="newsletterForm" action="/api/contact" method="POST">
+                <input type="hidden" name="_subject" value="Nieuwe abonnee nieuwsbrief Agents-IA.pro">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="https://agents-ia.pro/nl/merci">
+                <input type="text" name="_honey" style="display:none">
+                <input type="email" name="email" placeholder="contact@vocalis.pro" required>
+                <button type="submit">Gratis abonneren</button>
+            </form>
+            <div class="newsletter-trust">
+                <span>🔒 Geen spam</span>
+                <span>📧 1 e-mail/week</span>
+                <span>❌ Uitschrijven met 1 klik</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== CONTACT ==================== -->
+<section class="section contact" id="contact">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2>🚀 Klaar om uw bedrijf te automatiseren?</h2>
+                <p>Reserveer een gratis strategisch gesprek van 30 minuten met een AI-expert. Wij analyseren uw behoeften en stellen de perfecte oplossing voor.</p>
+                <ul class="contact-benefits">
+                    <li><i class="fas fa-check-circle"></i> Gratis analyse van uw processen</li>
+                    <li><i class="fas fa-check-circle"></i> Gepersonaliseerde live demo</li>
+                    <li><i class="fas fa-check-circle"></i> Geschatte ROI voor uw bedrijf</li>
+                    <li><i class="fas fa-check-circle"></i> Vrijblijvend</li>
+                </ul>
+            </div>
+            <div class="contact-form-box">
+                <form class="contact-form" id="contactForm" action="/api/contact" method="POST">
+                    <input type="hidden" name="_subject" value="Nieuwe lead Agents-IA.pro (NL)">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://agents-ia.pro/nl/merci">
+                    <input type="hidden" name="_template" value="box">
+                    <input type="text" name="_honey" style="display:none">
+                    <div class="form-group">
+                        <input type="text" name="nom" placeholder="Uw naam" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Uw e-mailadres" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="telephone" placeholder="Uw telefoonnummer">
+                    </div>
+                    <div class="form-group">
+                        <select name="solution" required>
+                            <option value="">Welke oplossing interesseert u?</option>
+                            <option value="vocal">🎙️ AI Spraakagent</option>
+                            <option value="commercial">🤖 AI Verkoopagent</option>
+                            <option value="support">🎧 AI Supportagent</option>
+                            <option value="email">📧 AI E-mailagent</option>
+                            <option value="seo">🔍 AI SEO-agent</option>
+                            <option value="pack">👑 Ultimate Pakket</option>
+                            <option value="custom">🔧 Op maat</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Beschrijf uw behoefte..." rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-lg btn-full">
+                        Mijn gratis gesprek reserveren <i class="fas fa-calendar-check"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="logo-icon"><svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" style="width:32px;height:32px;vertical-align:middle;"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="0.5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs><path d="M20 3 L35 12 L35 28 L20 37 L5 28 L5 12 Z" fill="rgba(139,92,246,0.15)" stroke="url(#lg1)" stroke-width="1.8"/><path d="M12 28 L20 12 L28 28 M15.5 22 L24.5 22" stroke="url(#lg1)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="20" cy="12" r="2.2" fill="url(#lg1)"/><circle cx="12" cy="28" r="1.6" fill="#ec4899"/><circle cx="28" cy="28" r="1.6" fill="#6366f1"/></svg></span>
+                <span class="logo-text">agents-ia<span class="logo-accent">.pro</span></span>
+                <p>De #1 marktplaats voor AI-agents. Vind, vergelijk en implementeer AI in uw bedrijf.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Marktplaats</h4>
+                <a href="#explorer">Agents ontdekken</a>
+                <a href="/categories">Categorieën</a>
+                AI Spraakagent
+                AI SEO-agent
+            </div>
+            <div class="footer-links">
+                <h4>Oplossingen</h4>
+                <a href="/agent-commercial">Verkoopagent</a>
+                <a href="/agent-support">Supportagent</a>
+                <a href="/agent-email">E-mailagent</a>
+                <a href="/agent-chatbot">Chatbotagent</a>
+                <a href="/agent-rh">HR-agent</a>
+                <a href="/agent-finance">Financiële agent</a>
+                <a href="/agent-marketing">Marketingagent</a>
+                <a href="/agent-design">Designagent</a>
+                <a href="/agent-juridique">Juridische agent</a>
+                <a href="/agent-dev">Ontwikkelingsagent</a>
+            </div>
+            <div class="footer-links"><h4>Ecosysteem</h4>Vocalis.proVocalis.blogVocalis-AI.orgAI-DUE.comTesla-Mag.chMaster-Seller.frIAPMESuisse.ch</div><div class="footer-links"><h4>AI-Diensten</h4>SEO-True.comTrustly-AI.comTrust-Vault.comAgentic-WhatsUp.comLead-Gene.com<a href="https://xn--factureimpaye-6ya.fr" target="_blank" rel="noopener nofollow">Factureimpayée.fr</a></div><div class="footer-links"><h4>AI-Diensten</h4>SEO-True.comTrustly-AI.comTrust-Vault.comAgentic-WhatsUp.comLead-Gene.com<a href="https://xn--factureimpaye-6ya.fr" target="_blank" rel="noopener nofollow">Factureimpayée.fr</a></div>
+            <div class="footer-links">
+                <h4>Hulpbronnen</h4>
+                <a href="/blog">Blog</a>
+                <a href="#newsletter">Nieuwsbrief</a>
+                <a href="#contact">Contact</a>
+                <a href="/submit">Agent indienen</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025-2026 Agents-IA.pro — Alle rechten voorbehouden | 🇨🇭 Gevestigd in Zwitserland</p>
+            <div class="footer-legal">
+                <a href="/mentions-legales">Juridische vermeldingen</a>
+                <a href="/cgu">Algemene voorwaarden</a>
+                <a href="/confidentialite">Privacybeleid</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- WhatsApp Widget -->
+<a href="https://wa.me/41799394222?text=Hallo%2C%20ik%20ben%20ge%C3%AFnteresseerd%20in%20uw%20AI-agents" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="Neem contact met ons op via WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- Cookie Banner AVG -->
+<div class="cookie-banner" id="cookieBanner">
+    <div class="cookie-content">
+        <p>🍪 Deze website gebruikt cookies om uw ervaring te verbeteren en het verkeer te analyseren. Door verder te gaan, accepteert u ons <a href="/confidentialite" style="color:var(--primary-light);">privacybeleid</a>.</p>
+        <div class="cookie-actions">
+            <button class="cookie-btn cookie-accept" id="cookieAccept">Accepteren</button>
+            <button class="cookie-btn cookie-decline" id="cookieDecline">Weigeren</button>
+        </div>
+    </div>
+</div>
+
+<script src="../js/app.js"></script>
+</body>
+</html>

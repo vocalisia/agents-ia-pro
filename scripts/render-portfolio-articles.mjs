@@ -5,6 +5,7 @@ const root = process.cwd()
 const sourceDir = path.join(root, 'content', 'portfolio-articles')
 const blogDir = path.join(root, 'blog')
 const imageDir = path.join(root, 'images', 'article-covers')
+const previewOutputDir = path.join(root, 'outputs', 'local-preview')
 const baseUrl = 'https://agents-ia.pro'
 const siteShell = fs.readFileSync(path.join(root, 'index.html'), 'utf8')
 
@@ -113,7 +114,7 @@ function render(data, body) {
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="/css/style.css">
 <title>${esc(data.title)} | Agents-IA.pro</title><meta name="description" content="${esc(data.description)}">
-<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="${articleUrl}">
+<meta name="robots" content="noindex,nofollow,noarchive"><link rel="canonical" href="${articleUrl}">
 <meta property="og:type" content="article"><meta property="og:title" content="${esc(data.title)}"><meta property="og:description" content="${esc(data.description)}"><meta property="og:url" content="${articleUrl}"><meta property="og:image" content="${imageUrl}"><meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(data.title)}"><meta name="twitter:description" content="${esc(data.description)}"><meta name="twitter:image" content="${imageUrl}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -133,6 +134,7 @@ ${footer}${whatsappWidget}<script src="/js/app.js" defer></script></body></html>
 }
 
 fs.mkdirSync(blogDir, { recursive: true })
+fs.mkdirSync(previewOutputDir, { recursive: true })
 const files = fs.readdirSync(sourceDir).filter((name) => name.endsWith('.md')).sort()
 const urls = []
 for (const file of files) {
@@ -143,4 +145,4 @@ for (const file of files) {
   urls.push(`  <url><loc>${baseUrl}/blog/${data.slug}</loc><lastmod>${data.dateModified || data.date}</lastmod></url>`)
   console.log(`${data.slug}\t${textWordCount(body)} words\t${target}`)
 }
-fs.writeFileSync(path.join(root, 'sitemap-portfolio-articles.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`, 'utf8')
+fs.writeFileSync(path.join(previewOutputDir, 'sitemap-portfolio-articles.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`, 'utf8')

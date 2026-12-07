@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-10-31T16:52:10Z",
+  "method": "SHA-256, ImageMagick identify and binary caBX/C2PA marker presence. c2patool is not installed, so no cryptographic manifest validation is claimed.",
+  "assets": [
+    {"slug":"agent-ia-crm-permissions-journaux","sha256":"5e9a698919d709551b66db016dfcbedcb9cfe4a7717ecef688947564f32757d1","dimensions":"1729x910","c2pa_marker":true},
+    {"slug":"agent-ia-emails-trier-proposer-escalader","sha256":"207811dd9d016d615169355dc5cd1a2298d80b14cf9d752e90ebde0dea66ff60","dimensions":"1730x909","c2pa_marker":true},
+    {"slug":"agent-ia-support-preparer-connaissances","sha256":"c3b2be2da55ce53463590e99a3066e5d7ce8766c4ab4e7856b35cd38315c4bc6","dimensions":"1729x910","c2pa_marker":true},
+    {"slug":"choisir-agent-ia-metier-pme","sha256":"59f6f314e449c9abffddf2eceb88ca2e3a232176045d4326fb8cfb1e3b305da0","dimensions":"1729x910","c2pa_marker":true},
+    {"slug":"comparer-agents-ia-demo-reelle","sha256":"726db53fe0dfa21e994daab737552c6f0bd6b690fbbf3662c95419b0270d65a7","dimensions":"1729x910","c2pa_marker":true},
+    {"slug":"deployer-agent-ia-commercial-garde-fous","sha256":"18f99491148587f3e602812429f35db7348ab1a3f9bdd581264c5fc409f19a4c","dimensions":"1727x911","c2pa_marker":true},
+    {"slug":"ia-agentique-donnees-personnelles-pme","sha256":"e57abe1ae15b213034286402a225ca79fbd0cc21d06ff35b82571cb989bd16c0","dimensions":"1728x910","c2pa_marker":true},
+    {"slug":"marketplace-agents-ia-criteres-selection","sha256":"c2f4f897d6372bc4bce2414fa0e7f05aa1fe2b7d4be8e7e714a9612c7b205f3b","dimensions":"1729x910","c2pa_marker":true},
+    {"slug":"mesurer-agent-ia-support-qualite","sha256":"1e3418a308718270bc26fc3e7de287c00fbcdb8ac697657b218664ed872ddbf9","dimensions":"1729x910","c2pa_marker":true},
+    {"slug":"piloter-pilote-agent-ia-pme","sha256":"f05cb650e02fc9e1514f14500df4c5ecb737da9cb7535fc4c0b32b5208c16d7c","dimensions":"1729x910","c2pa_marker":true}
+  ],
+  "unique_hashes_in_current_lot": true,
+  "historic_provenance_comparison": "All ten current hashes differ from outputs/quality-audit/photo-provenance-2026-08-27.json. The old visual, portfolio-uniqueness and rights evidence therefore does not authenticate the current files."
+}

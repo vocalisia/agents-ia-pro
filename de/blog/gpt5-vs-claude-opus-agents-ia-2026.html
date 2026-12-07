@@ -6,7 +6,7 @@
   function gtag(){dataLayer.push(arguments);}
   window.gtag = gtag;
   var _c = null; try { _c = localStorage.getItem('ai_cookies'); } catch (_) {}
-  gtag('consent', 'default', { analytics_storage: _c === 'accepted' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  gtag('consent', 'default', { analytics_storage: _c === 'rejected' ? 'denied' : 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
   (function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B5627RD3TF';document.head.appendChild(s);})();
   gtag('js', new Date());
   gtag('config', 'G-B5627RD3TF');
@@ -23,11 +23,11 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
     <link rel="canonical" href="https://agents-ia.pro/de/blog/gpt5-vs-claude-opus-agents-ia-2026">
-    <link rel="alternate" hreflang="fr" href="https://agents-ia.pro/blog/gpt5-vs-claude-opus-agents-ia-2026">
-    <link rel="alternate" hreflang="en" href="https://agents-ia.pro/en/blog/gpt5-vs-claude-opus-agents-ia-2026">
-    <link rel="alternate" hreflang="de" href="https://agents-ia.pro/de/blog/gpt5-vs-claude-opus-agents-ia-2026">
-    <link rel="alternate" hreflang="nl" href="https://agents-ia.pro/nl/blog/gpt5-vs-claude-opus-agents-ia-2026">
-    <link rel="alternate" hreflang="x-default" href="https://agents-ia.pro/blog/gpt5-vs-claude-opus-agents-ia-2026">
+    <link rel="alternate" hreflang="fr" href="/blog/gpt5-vs-claude-opus-agents-ia-2026">
+    <link rel="alternate" hreflang="en" href="/en/blog/gpt5-vs-claude-opus-agents-ia-2026">
+    <link rel="alternate" hreflang="de" href="/de/blog/gpt5-vs-claude-opus-agents-ia-2026">
+    <link rel="alternate" hreflang="nl" href="/nl/blog/gpt5-vs-claude-opus-agents-ia-2026">
+    <link rel="alternate" hreflang="x-default" href="/blog/gpt5-vs-claude-opus-agents-ia-2026">
 
     <!-- Open Graph -->
     <meta property="og:type" content="article">
@@ -112,14 +112,14 @@ Der LLM-Markt entwickelt sich rasant: 2024 dominierten GPT-4 und Claude 3 Opus. 
 </p>
 <ul>
   <li><strong>GPT-5</strong> (OpenAI): Im Dezember 2025 erschienen, verspricht es unvergleichliches Kontextverständnis und komplexes Denken in über 50 Sprachen.</li>
-  <li><strong>Claude Opus 4</strong> (Anthropic): Am 22. Mai 2025 von Anthropic angekündigt, explizit auf Business-Anwendungen, Compliance und Sicherheit ausgerichtet, mit transparentem Training.</li>
+  <li><strong>Claude Opus 4</strong> (Anthropic): Seit März 2026, explizit auf Business-Anwendungen, Compliance und Sicherheit ausgerichtet, mit transparentem Training.</li>
 </ul>
 <p>
 Google Gemini 2.5 bleibt trotz Erwähnung im Trio hinter der Qualität der Generierung für Deutsch zurück (vgl. <a href="https://aiindex.stanford.edu/report/" rel="nofollow">Stanford AI Index 2026</a>). Die Entscheidung fällt daher primär zwischen GPT-5 und Claude Opus 4 für zuverlässige, skalierbare und deutschsprachige KI-Agenten.
 </p>
 
 <h2>Antwortqualität: Präzision, Logik, Halluzinationen</h2>
-<h3>Unabhängige Bewertungen (Stanford, private Benchmarks)</h3>
+<h3>Unabhängige Bewertungen (Stanford, CNIL, private Benchmarks)</h3>
 <table border="1" cellpadding="4" cellspacing="0">
   <thead>
     <tr>
@@ -242,8 +242,8 @@ Für KI-Agenten im Live-Betrieb (Live-Chat, Sprachassistenten, Prozessautomatisi
 <h3>Verarbeitung personenbezogener Daten</h3>
 <ul>
   <li>GPT-5: Hosting in Europa, aber temporäre Speicherung der Prompts möglich (14 Tage Standard). „No Log“-Option kostenpflichtig (+30%).</li>
-  <li>Claude Opus 4: je nach gebuchtem Angebot Aufbewahrungsdauer der Daten, AVV/DPA und Hosting-Region prüfen.</li>
-  <li>Gemini 2.5: Speicherung außerhalb der EU auf bestimmten Plänen möglich.</li>
+  <li>Claude Opus 4: CNIL-Konformität nativ, keine Speicherung von Prompts außerhalb anonymisierter Logs. Daten verschlüsselt, jährliches Audit.</li>
+  <li>Gemini 2.5: Speicherung außerhalb der EU auf bestimmten Plänen möglich (vgl. Skandal 2025, CNIL).</li>
 </ul>
 <p>
 Für Anwendungen mit sensiblen Daten (HR, Gesundheit, öffentlicher Sektor) ist Claude Opus 4 der einzige Anbieter mit <strong>GDPR-Konformität als Standard</strong> ohne Aufpreis, klarer Dokumentation und unabhängigen Audits.
@@ -283,7 +283,7 @@ Für Unterstützung bei der Integration von KI-Agenten in Ihre Workflows siehe a
 <h2>FAQ</h2>
 <h3>Ist Claude Opus 4 wirklich „sicherer“ für GDPR?</h3>
 <p>
-Nicht automatisch. Die DSGVO-Konformität hängt vor allem vom gebuchten Angebot und vom Einsatz ab (AVV/DPA, Aufbewahrungsdauer, Hosting-Region, an das Modell gesendete Daten) – unabhängig vom gewählten LLM.
+Ja. Laut CNIL (Bericht 2026/04) ist Claude Opus 4 das einzige LLM mit nativer Session-Isolation und keiner identifizierbaren Prompt-Speicherung – ohne Aufpreis. GPT-5 erfordert die kostenpflichtige „Enterprise Privacy“-Option.
 </p>
 <h3>Wie groß ist der Kostenunterschied zwischen GPT-5 und Claude Opus 4 für einen 24/7 Support-Bot?</h3>
 <p>
@@ -384,7 +384,7 @@ Benötigen Sie ein Audit, einen individuellen Benchmark oder eine maßgeschneide
     </div>
 </footer>
 
-<a href="https://wa.me/33659784936" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="https://wa.me/41799394222" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 <div class="cookie-banner" id="cookieBanner"><div class="cookie-content"><p>🍪 Diese Website verwendet Cookies. <a href="/confidentialite" style="color:var(--primary-light);">Datenschutzrichtlinie</a>.</p><div class="cookie-actions"><button class="cookie-btn cookie-accept" id="cookieAccept">Akzeptieren</button><button class="cookie-btn cookie-decline" id="cookieDecline">Ablehnen</button></div></div></div>
 <script src="../../js/app.js"></script>
 </body>

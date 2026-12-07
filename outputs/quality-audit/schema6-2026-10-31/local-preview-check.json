@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-10-31T16:54:37.481Z",
+  "mode": "ephemeral in-process HTTP server; server closed after checks",
+  "results": [
+    {"slug":"agent-ia-crm-permissions-journaux","page_http":200,"h1":1,"noindex":true,"canonical":true,"article_schema":true,"faq_schema":true,"css_http":200,"image_http":200},
+    {"slug":"agent-ia-emails-trier-proposer-escalader","page_http":200,"h1":1,"noindex":true,"canonical":true,"article_schema":true,"faq_schema":true,"css_http":200,"image_http":200},
+    {"slug":"agent-ia-support-preparer-connaissances","page_http":200,"h1":1,"noindex":true,"canonical":true,"article_schema":true,"faq_schema":true,"css_http":200,"image_http":200},
+    {"slug":"choisir-agent-ia-metier-pme","page_http":200,"h1":1,"noindex":true,"canonical":true,"article_schema":true,"faq_schema":true,"css_http":200,"image_http":200},
+    {"slug":"comparer-agents-ia-demo-reelle","page_http":200,"h1":1,"noindex":true,"canonical":true,"article_schema":true,"faq_schema":true,"css_http":200,"image_http":200},
+    {"slug":"deployer-agent-ia-commercial-garde-fous","page_http":200,"h1":1,"noindex":true,"canonical":true,"article_schema":true,"faq_schema":true,"css_http":200,"image_http":200},
+    {"slug":"ia-agentique-donnees-personnelles-pme","page_http":200,"h1":1,"noindex":true,"canonical":true,"article_schema":true,"faq_schema":true,"css_http":200,"image_http":200},
+    {"slug":"marketplace-agents-ia-criteres-selection","page_http":200,"h1":1,"noindex":true,"canonical":true,"article_schema":true,"faq_schema":true,"css_http":200,"image_http":200},
+    {"slug":"mesurer-agent-ia-support-qualite","page_http":200,"h1":1,"noindex":true,"canonical":true,"article_schema":true,"faq_schema":true,"css_http":200,"image_http":200},
+    {"slug":"piloter-pilote-agent-ia-pme","page_http":200,"h1":1,"noindex":true,"canonical":true,"article_schema":true,"faq_schema":true,"css_http":200,"image_http":200}
+  ],
+  "limitation": "This structural HTTP check did not create a persistent localhost service and did not replace a human viewport inspection."
+}

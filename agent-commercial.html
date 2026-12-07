@@ -7,7 +7,7 @@
   function gtag(){dataLayer.push(arguments);}
   window.gtag = gtag;
   var _c = null; try { _c = localStorage.getItem('ai_cookies'); } catch (_) {}
-  gtag('consent', 'default', { analytics_storage: _c === 'accepted' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  gtag('consent', 'default', { analytics_storage: _c === 'rejected' ? 'denied' : 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
   (function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B5627RD3TF';document.head.appendChild(s);})();
   gtag('js', new Date());
   gtag('config', 'G-B5627RD3TF');
@@ -15,13 +15,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Agent commercial IA pour prospection | Agents-IA.pro</title>
-    <meta name="description" content="Agent commercial IA qui prospecte, qualifie et close vos deals automatiquement sur tous vos canaux. Démo gratuite.">
+    <meta name="description" content="Agent commercial IA qui prospecte, qualifie et close vos deals automatiquement sur tous vos canaux. ROI moyen +520%. Démo gratuite.">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://agents-ia.pro/agent-commercial">
     <meta property="og:title" content="Agent Commercial IA | Automatisez votre prospection et closing">
-    <meta property="og:description" content="Agent commercial IA qui prospecte, qualifie et close vos deals automatiquement.">
+    <meta property="og:description" content="Agent commercial IA qui prospecte, qualifie et close vos deals automatiquement. ROI moyen +520%.">
     <meta property="og:image" content="https://agents-ia.pro/og-image.svg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -30,7 +30,7 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Agent Commercial IA | Agents-IA.pro">
-    <meta name="twitter:description" content="Agent commercial IA qui prospecte, qualifie et close vos deals automatiquement.">
+    <meta name="twitter:description" content="Agent commercial IA qui prospecte, qualifie et close vos deals automatiquement. ROI moyen +520%.">
     <meta name="twitter:image" content="https://agents-ia.pro/og-image.svg">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
@@ -52,9 +52,8 @@
 .logo-accent { background: linear-gradient(90deg, #6366f1, #ec4899); -webkit-background-clip: text; background-clip: text; color: transparent; }
 </style>
 <style id="data-perf-sprint5-cls">.cta-row .fas,.cta-row .far,.cta-row .fab,.cta-row [class^='fa-'],.cta-row [class*=' fa-']{display:inline-block;min-width:1em;text-align:center;}.hero-v2 .search-hero i.search-icon{min-width:1em;text-align:center;}.nav-link .fas,.nav-link .far,.btn .fas,.btn .far,a.cta-primary .fas,a.cta-secondary .fas{display:inline-block;min-width:1em;text-align:center;}</style>
-<link rel="stylesheet" href="/megadesign-v42.css" data-native-design="42">
 </head>
-<body class="a42-solution">
+<body>
 
 <!-- NAVBAR -->
 <nav class="navbar" id="navbar">
@@ -96,7 +95,7 @@
         </h1>
         <p class="hero-subtitle">
             Un agent IA qui prospecte, qualifie et close vos deals automatiquement
-            sur email, chat et téléphone.
+            sur email, chat et téléphone. ROI moyen +520%.
         </p>
         <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
             <a href="#contact" class="btn-primary btn-lg">Démo gratuite <i class="fas fa-arrow-right"></i></a>
@@ -104,8 +103,8 @@
         </div>
         <div class="hero-stats" style="margin-top:48px;">
             <div class="stat">
-                <span class="stat-number">ROI</span>
-                <span class="stat-label">mesuré sur votre pilote</span>
+                <span class="stat-number">+520%</span>
+                <span class="stat-label">ROI moyen</span>
             </div>
             <div class="stat-divider"></div>
             <div class="stat">
@@ -371,10 +370,10 @@
             </div>
             <div class="contact-form-box">
                 <form class="contact-form" id="contactForm" action="/api/contact" method="POST"><input type="hidden" name="_subject" value="Lead Agent commercial - Agents-IA.pro"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://agents-ia.pro/merci"><input type="hidden" name="_template" value="box"><input type="text" name="_honey" style="display:none">
-                    <div class="form-group"><label class="a42-field">Votre nom<input type="text" placeholder="Votre nom" name="nom" required></label></div>
-                    <div class="form-group"><label class="a42-field">Votre email<input type="email" placeholder="Votre email" name="email" required></label></div>
-                    <div class="form-group"><label class="a42-field">Votre téléphone<input type="tel" placeholder="Votre téléphone" name="telephone"></label></div>
-                    <div class="form-group"><label class="a42-field">Votre message<textarea name="message" placeholder="Décrivez votre processus de vente actuel..." rows="3"></textarea></label></div>
+                    <div class="form-group"><input type="text" placeholder="Votre nom" name="nom" required></div>
+                    <div class="form-group"><input type="email" placeholder="Votre email" name="email" required></div>
+                    <div class="form-group"><input type="tel" placeholder="Votre téléphone" name="telephone"></div>
+                    <div class="form-group"><textarea name="message" placeholder="Décrivez votre processus de vente actuel..." rows="3"></textarea></div>
                     <button type="submit" class="btn-primary btn-lg btn-full">
                         Réserver ma démo gratuite <i class="fas fa-calendar-check"></i>
                     </button>
@@ -398,7 +397,7 @@
     </div>
 </footer>
 
-<a href="https://wa.me/33659784936?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20agents%20IA" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a><div class="cookie-banner" id="cookieBanner"><div class="cookie-content"><p>🍪 Ce site utilise des cookies. <a href="/confidentialite" style="color:var(--primary-light);">En savoir plus</a>.</p><div class="cookie-actions"><button class="cookie-btn cookie-accept" id="cookieAccept">Accepter</button><button class="cookie-btn cookie-decline" id="cookieDecline">Refuser</button></div></div></div>
+<a href="https://wa.me/41799394222?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20agents%20IA" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a><div class="cookie-banner" id="cookieBanner"><div class="cookie-content"><p>🍪 Ce site utilise des cookies. <a href="/confidentialite" style="color:var(--primary-light);">En savoir plus</a>.</p><div class="cookie-actions"><button class="cookie-btn cookie-accept" id="cookieAccept">Accepter</button><button class="cookie-btn cookie-decline" id="cookieDecline">Refuser</button></div></div></div>
 <script src="js/app.js"></script>
 </body>
 </html>

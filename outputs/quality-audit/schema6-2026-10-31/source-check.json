@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-10-31T16:55:57Z",
+  "tool": "moli 1.1.16 fetch --dump json --wait-until done",
+  "sources": [
+    {"url":"https://www.nist.gov/itl/ai-risk-management-framework","status":200,"title":"AI Risk Management Framework | NIST"},
+    {"url":"https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence","status":200,"title":"Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile | NIST"},
+    {"url":"https://www.nist.gov/itl/ai-risk-management-framework/nist-ai-rmf-playbook","status":200,"title":"NIST AI RMF Playbook | NIST"},
+    {"url":"https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/","status":200,"title":"OWASP Top 10 for LLM Applications 2025"},
+    {"url":"https://www.cnil.fr/fr/developpement-des-systemes-dia-les-recommandations-de-la-cnil-pour-respecter-le-rgpd","status":200,"title":"Développement des systèmes d’IA : les recommandations de la CNIL pour respecter le RGPD | CNIL"},
+    {"url":"https://www.cnil.fr/fr/ia-agentique-cnil-cianum-note","status":200,"title":"IA agentique et données personnelles : la CNIL et le Conseil de l’IA et du Numérique publient une note exploratoire | CNIL"},
+    {"url":"https://eur-lex.europa.eu/eli/reg/2024/1689/oj/fra","status":202,"title":""},
+    {"url":"https://digital-strategy.ec.europa.eu/fr/policies/regulatory-framework-ai","status":200,"title":"Législation sur l’IA | Bâtir l’avenir numérique de l’Europe"}
+  ],
+  "result": "Seven sources returned 200. EUR-Lex returned 202 and is not treated as textually verified by this run."
+}

@@ -1,0 +1,30 @@
+{
+  "audit_date": "2026-08-27",
+  "scope": "Ten local cover photographs referenced by the agents-ia.pro SEO3000 articles.",
+  "provenance": {
+    "origin": "Original images generated for agents-ia.pro with the local integrated image-generation workflow during the SEO3000 production run.",
+    "external_hotlinks": false,
+    "stock_or_third_party_reuse": "none documented",
+    "rights_note": "Generated asset provenance is documented in the local production history; no external licensing claim is made.",
+    "visual_review": "All ten PNG files were opened and visually inspected on 2026-08-27. No visible watermark, text label, brand mark, or visible AI label was found. Each image is sharp enough for its cover use and depicts a distinct office-work situation aligned with its article."
+  },
+  "portfolio_hash_comparison": {
+    "status": "PASS",
+    "scope": "12 accessible portfolio checkouts: agents-ia-pro, stock-market, trust-vault, vocalis.pro, lead-gene, seo-true, master-seller, trustly-ai, ai-due-com, factureimpayee, iapmesuisse, boursier.",
+    "candidate_assets_scanned": 1835,
+    "matching_hashes_outside_this_lot": 0,
+    "method": "SHA-256 comparison of local PNG, JPG, JPEG, WebP and AVIF article/public/image assets; node_modules, .git, build and cache directories excluded."
+  },
+  "assets": [
+    {"article":"agent-ia-crm-permissions-journaux","path":"images/article-covers/photo-agent-ia-crm-permissions-journaux.png","sha256":"F6BC6AAA38F1C2AC3619FAB0B5FAF79E25B06CD65B98E588D19AE255D35E3F40","bytes":2002629,"review":"PASS"},
+    {"article":"agent-ia-emails-trier-proposer-escalader","path":"images/article-covers/photo-agent-ia-emails-trier-proposer-escalader.png","sha256":"24ADF634DE184B5624B3C82A5C10E4A0BF46893D6724FB449A42D69C5BF2F4FC","bytes":1913939,"review":"PASS"},
+    {"article":"agent-ia-support-preparer-connaissances","path":"images/article-covers/photo-agent-ia-support-preparer-connaissances.png","sha256":"5A52068F22124483CC3D283E9DD7133E5BC703B3F2771F11235320C6B50CC53F","bytes":1675335,"review":"PASS"},
+    {"article":"choisir-agent-ia-metier-pme","path":"images/article-covers/photo-choisir-agent-ia-metier-pme.png","sha256":"5EAFA73FD88C2D59B85A9CC837948CC9CF3EC8E68EE0B93B348F69D100630B7C","bytes":1965637,"review":"PASS"},
+    {"article":"comparer-agents-ia-demo-reelle","path":"images/article-covers/photo-comparer-agents-ia-demo-reelle.png","sha256":"CBBDE23142F051AB7312D9054376020DE7A57C8F267A0A934A76F0FDD5FD1A6B","bytes":1816247,"review":"PASS"},
+    {"article":"deployer-agent-ia-commercial-garde-fous","path":"images/article-covers/photo-deployer-agent-ia-commercial-garde-fous.png","sha256":"E5F7B32E79C8401FB9554661808A095E47420FB2A09544D7BDAA0D22958F0298","bytes":1915598,"review":"PASS"},
+    {"article":"ia-agentique-donnees-personnelles-pme","path":"images/article-covers/photo-ia-agentique-donnees-personnelles-pme.png","sha256":"B696D72D371F1BB2F8728B817527C3C83E7D5CD531CAE34E2206D3648C7D6DA5","bytes":1808550,"review":"PASS"},
+    {"article":"marketplace-agents-ia-criteres-selection","path":"images/article-covers/photo-marketplace-agents-ia-criteres-selection.png","sha256":"E493D5D7CE92F0404C64785C0FDA59209E4ADD675A405F76ECCBFC5300619178","bytes":1900378,"review":"PASS"},
+    {"article":"mesurer-agent-ia-support-qualite","path":"images/article-covers/photo-mesurer-agent-ia-support-qualite.png","sha256":"963ED8B3921FB46658C0B7B546807FA3189D1C831197B911F4983749DD4461AD","bytes":1848178,"review":"PASS"},
+    {"article":"piloter-pilote-agent-ia-pme","path":"images/article-covers/photo-piloter-pilote-agent-ia-pme.png","sha256":"BFE0501533B9D9A34D6F74CA12223A6CA0FE6579144EC3A590B384DD2207A746","bytes":1902338,"review":"PASS"}
+  ]
+}

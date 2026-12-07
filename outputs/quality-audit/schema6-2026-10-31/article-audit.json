@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-10-31T16:51:17.446Z",
+  "article_count": 10,
+  "issue_count": 0,
+  "minimum_editorial_words": 3002,
+  "records": [
+    {"slug":"agent-ia-crm-permissions-journaux","editorial_words":3009,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"contextual_links":2},
+    {"slug":"agent-ia-emails-trier-proposer-escalader","editorial_words":3002,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"contextual_links":2},
+    {"slug":"agent-ia-support-preparer-connaissances","editorial_words":3017,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"contextual_links":4},
+    {"slug":"choisir-agent-ia-metier-pme","editorial_words":3063,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"contextual_links":4},
+    {"slug":"comparer-agents-ia-demo-reelle","editorial_words":3025,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"contextual_links":4},
+    {"slug":"deployer-agent-ia-commercial-garde-fous","editorial_words":3022,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"contextual_links":4},
+    {"slug":"ia-agentique-donnees-personnelles-pme","editorial_words":3017,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"contextual_links":2},
+    {"slug":"marketplace-agents-ia-criteres-selection","editorial_words":3014,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"contextual_links":4},
+    {"slug":"mesurer-agent-ia-support-qualite","editorial_words":3041,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"contextual_links":2},
+    {"slug":"piloter-pilote-agent-ia-pme","editorial_words":3033,"h1":1,"canonical":true,"article_schema":true,"faq_schema":true,"contextual_links":2}
+  ],
+  "count_method": "scripts/audit-portfolio-articles.mjs, which strips front matter, FAQ, source list, CTA and internal-link boilerplate before counting editorial words."
+}

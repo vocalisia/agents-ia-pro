@@ -40,7 +40,7 @@
   function gtag(){dataLayer.push(arguments);}
   window.gtag = gtag;
   var _c = null; try { _c = localStorage.getItem('ai_cookies'); } catch (_) {}
-  gtag('consent', 'default', { analytics_storage: _c === 'accepted' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  gtag('consent', 'default', { analytics_storage: _c === 'rejected' ? 'denied' : 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
   (function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B5627RD3TF';document.head.appendChild(s);})();
   gtag('js', new Date());
   gtag('config', 'G-B5627RD3TF');
@@ -246,10 +246,8 @@
 .logo-accent { background: linear-gradient(90deg, #6366f1, #ec4899); -webkit-background-clip: text; background-clip: text; color: transparent; }
 </style>
 <style id="data-perf-sprint5-cls">.cta-row .fas,.cta-row .far,.cta-row .fab,.cta-row [class^='fa-'],.cta-row [class*=' fa-']{display:inline-block;min-width:1em;text-align:center;}.hero-v2 .search-hero i.search-icon{min-width:1em;text-align:center;}.nav-link .fas,.nav-link .far,.btn .fas,.btn .far,a.cta-primary .fas,a.cta-secondary .fas{display:inline-block;min-width:1em;text-align:center;}</style>
-<link rel="stylesheet" href="/megadesign-v42.css" data-native-design="42">
-<link rel="stylesheet" href="/megadesign-v58.css">
 </head>
-<body class="a42-contact a58-contact">
+<body>
 
 <!-- ==================== NAVBAR ==================== -->
 <nav class="navbar" id="navbar">
@@ -303,13 +301,32 @@
             </p>
         </div>
 
+        <!-- Info cards -->
+        <div class="info-cards">
+            <div class="info-card">
+                <div class="icon">📧</div>
+                <h4>Email direct</h4>
+                <p>contact@vocalis.pro</p>
+            </div>
+            <div class="info-card">
+                <div class="icon">🤝</div>
+                <h4>Partenariats</h4>
+                <p>Soumettez votre agent IA</p>
+            </div>
+            <div class="info-card">
+                <div class="icon">🇨🇭</div>
+                <h4>Basé en Suisse</h4>
+                <p>Support francophone</p>
+            </div>
+        </div>
+
         <!-- Form -->
         <div class="form-container">
             <div class="form-card">
                 <h2>Envoyez-nous un message</h2>
                 <p class="subtitle">Remplissez le formulaire — nous vous répondrons rapidement.</p>
 
-                <form id="contact-form">
+                <form id="contact-form" novalidate>
 
                     <!-- Nom -->
                     <div class="form-group">
@@ -327,15 +344,6 @@
                         <input type="email" id="email" name="email" required placeholder="marie@entreprise.com" class="form-input">
                     </div>
 
-                    <!-- Message -->
-                    <div class="form-group" style="margin-bottom:1.75rem;">
-                        <label for="message">
-                            Message <span class="req">*</span>
-                        </label>
-                        <textarea id="message" name="message" required rows="5" placeholder="Décrivez votre demande ou posez votre question..." class="form-input"></textarea>
-                    </div>
-
-                    <details><summary>Ajouter une entreprise (optionnel)</summary>
                     <!-- Entreprise -->
                     <div class="form-group">
                         <label for="company">
@@ -344,7 +352,14 @@
                         <input type="text" id="company" name="company" placeholder="Nom de votre entreprise" class="form-input">
                     </div>
 
-                    </details>
+                    <!-- Message -->
+                    <div class="form-group" style="margin-bottom:1.75rem;">
+                        <label for="message">
+                            Message <span class="req">*</span>
+                        </label>
+                        <textarea id="message" name="message" required rows="5" placeholder="Décrivez votre demande ou posez votre question..." class="form-input"></textarea>
+                    </div>
+
                     <button type="submit" id="submit-btn" class="btn-submit-full">
                         <i class="fas fa-paper-plane"></i>
                         Envoyer le message
@@ -359,26 +374,6 @@
                 </form>
             </div>
         </div>
-
-        <!-- Info cards -->
-        <div class="info-cards">
-            <div class="info-card">
-                <div class="icon">📧</div>
-                <h4>Email direct</h4>
-                <p><a href="mailto:contact@vocalis.pro">contact@vocalis.pro</a></p>
-            </div>
-            <div class="info-card">
-                <div class="icon">🤝</div>
-                <h4>Partenariats</h4>
-                <p>Soumettez votre agent IA</p>
-            </div>
-            <div class="info-card">
-                <div class="icon">🇨🇭</div>
-                <h4>Basé en Suisse</h4>
-                <p>Support francophone</p>
-            </div>
-        </div>
-
 
     </div>
 </div>
@@ -436,7 +431,7 @@
 </footer>
 
 <!-- WhatsApp Widget -->
-<a href="https://wa.me/33659784936?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20agents%20IA" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="Contactez-nous sur WhatsApp">
+<a href="https://wa.me/41799394222?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20agents%20IA" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="Contactez-nous sur WhatsApp">
     <i class="fab fa-whatsapp"></i>
 </a>
 

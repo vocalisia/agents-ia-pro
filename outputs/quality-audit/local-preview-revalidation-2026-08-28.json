@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-08-28",
+  "checkout": "C:\\Users\\cohen.000\\agents-ia-pro",
+  "scope": "Ten SEO3000 articles and local static preview only",
+  "status": {
+    "DRAFT_READY": "YES",
+    "LOCAL_BUILD_PASS": "YES",
+    "LOCAL_PREVIEW_PASS": "YES",
+    "MOBILE_ARTICLE_CONTENT_PASS": "YES",
+    "MOBILE_SITE_SHELL": "NEEDS_WORK",
+    "PUBLIC_PRICING_SCAN": "PASS",
+    "PUBLISHED": "NO",
+    "GIT_PUSHED": "NO",
+    "VERCEL_READY": "NOT_REQUESTED",
+    "GSC_SUBMITTED": "NO",
+    "RECRAWLED": "NO",
+    "INDEXED": "NO"
+  },
+  "build": {
+    "command": "npm run build",
+    "result": "PASS",
+    "ga4Guard": "G-B5627RD3TF"
+  },
+  "browser": {
+    "baseUrl": "http://127.0.0.1:18772",
+    "articleRoutes": 10,
+    "viewports": ["1440x900", "390x844"],
+    "articleViewportChecks": 20,
+    "articleFailures": 0,
+    "perArticle": ["HTTP 200", "single H1", "title", "production canonical", "local noindex", "site CSS", "local PNG cover", "visible FAQ", "FAQPage", "contact CTA", "at least two contextual links", "no article-body overflow"],
+    "contact": {"http": 200, "form": true, "whatsappWidget": true},
+    "sourceShellMobileIssue": {
+      "observedOn": "existing home shell at 390x844",
+      "submitVisible": false,
+      "mobileToggleVisible": false,
+      "bodyOverflow": true,
+      "action": "not changed; preview deliberately reuses the real site CSS"
+    }
+  },
+  "articleAudit": {
+    "command": "node scripts/audit-portfolio-articles.mjs",
+    "issueCount": 0,
+    "articlesAtLeast3000UsefulWords": 10,
+    "records": [
+      {"slug":"agent-ia-crm-permissions-journaux","editorialWords":3005,"contextualLinks":2,"avoidAiScore":1,"cover":"photo-agent-ia-crm-permissions-journaux.png"},
+      {"slug":"agent-ia-emails-trier-proposer-escalader","editorialWords":3002,"contextualLinks":2,"avoidAiScore":0,"cover":"photo-agent-ia-emails-trier-proposer-escalader.png"},
+      {"slug":"agent-ia-support-preparer-connaissances","editorialWords":3017,"contextualLinks":4,"avoidAiScore":0,"cover":"photo-agent-ia-support-preparer-connaissances.png"},
+      {"slug":"choisir-agent-ia-metier-pme","editorialWords":3063,"contextualLinks":4,"avoidAiScore":0,"cover":"photo-choisir-agent-ia-metier-pme.png"},
+      {"slug":"comparer-agents-ia-demo-reelle","editorialWords":3025,"contextualLinks":4,"avoidAiScore":0,"cover":"photo-comparer-agents-ia-demo-reelle.png"},
+      {"slug":"deployer-agent-ia-commercial-garde-fous","editorialWords":3022,"contextualLinks":4,"avoidAiScore":0,"cover":"photo-deployer-agent-ia-commercial-garde-fous.png"},
+      {"slug":"ia-agentique-donnees-personnelles-pme","editorialWords":3017,"contextualLinks":2,"avoidAiScore":1,"cover":"photo-ia-agentique-donnees-personnelles-pme.png"},
+      {"slug":"marketplace-agents-ia-criteres-selection","editorialWords":3014,"contextualLinks":4,"avoidAiScore":0,"cover":"photo-marketplace-agents-ia-criteres-selection.png"},
+      {"slug":"mesurer-agent-ia-support-qualite","editorialWords":3041,"contextualLinks":2,"avoidAiScore":1,"cover":"photo-mesurer-agent-ia-support-qualite.png"},
+      {"slug":"piloter-pilote-agent-ia-pme","editorialWords":3033,"contextualLinks":2,"avoidAiScore":1,"cover":"photo-piloter-pilote-agent-ia-pme.png"}
+    ],
+    "avoidAiWriting": {
+      "p0": 0,
+      "p1": 0,
+      "note": "Scores are editorial-quality indicators, never proof of authorship. Residual score 1 items are official-reference punctuation and low vocabulary-diversity signals."
+    },
+    "utf8Strict": "10/10 PASS",
+    "pricingHits": 0
+  },
+  "sources": {
+    "distinctPrimaryUrls": 9,
+    "headProbe2xx": 8,
+    "browserVerifiedAfterHeadFailure": ["https://digital-strategy.ec.europa.eu/fr/policies/regulatory-framework-ai"],
+    "assertionMap": "outputs/quality-audit/claim-map-2026-08-27.md"
+  },
+  "images": {
+    "count": 10,
+    "format": "PNG",
+    "localOnly": true,
+    "uniqueHashesWithinLot": true,
+    "dimensions": "1536x1024 through 1774x887",
+    "provenanceReport": "outputs/quality-audit/photo-provenance-2026-08-27.json"
+  },
+  "remainingIssues": [
+    "The pre-existing mobile site shell clips the submit and hamburger controls at 390px. Fixing it requires a public CSS design change and was intentionally left untouched."
+  ]
+}
