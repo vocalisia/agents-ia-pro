@@ -22,3 +22,8 @@ README.md
 secure/
 rapports-pdf/
 *.pdf
+.vercel
+build-ga4-next
+# GEO: keep the Markdown mirror (md/*.md) despite the *.md rule above
+!md/
+!md/**
