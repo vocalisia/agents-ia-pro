@@ -5,8 +5,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   window.gtag = gtag;
-  var _c = (typeof localStorage !== 'undefined') ? localStorage.getItem('ai_cookies') : null;
-  gtag('consent', 'default', { analytics_storage: _c === 'rejected' ? 'denied' : 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  var _c = null; try { _c = localStorage.getItem('ai_cookies'); } catch (_) {}
+  gtag('consent', 'default', { analytics_storage: _c === 'accepted' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
   (function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B5627RD3TF';document.head.appendChild(s);})();
   gtag('js', new Date());
   gtag('config', 'G-B5627RD3TF');
@@ -14,23 +14,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Agents-IA Weekly: Der deutschsprachige KI-Newsletter | Agents-IA.pro</title>
-    <meta name="description" content="Jeden Dienstag: Die 3 KI-Agents, die für KMU wirklich etwas verändern. Praxistests, Praxisfaelle, konkrete Anwendungsfälle. 100% deutschsprachig, ohne Fachchinesisch.">
+    <meta name="description" content="Jeden Dienstag: Die 3 KI-Agents, die für KMU wirklich etwas verändern. Praxistests und konkrete Anwendungsfälle. 100% deutschsprachig, ohne Fachchinesisch.">
     <meta name="robots" content="index, follow">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
     <link rel="canonical" href="https://agents-ia.pro/de/newsletter">
-    <link rel="alternate" hreflang="fr" href="/newsletter">
-    <link rel="alternate" hreflang="en" href="/en/newsletter">
-    <link rel="alternate" hreflang="de" href="/de/newsletter">
-    <link rel="alternate" hreflang="nl" href="/nl/newsletter">
-    <link rel="alternate" hreflang="x-default" href="/newsletter">
-    <link rel="alternate" hreflang="fr" href="/newsletter">
-    <link rel="alternate" hreflang="en" href="/en/newsletter">
-    <link rel="alternate" hreflang="de" href="/de/newsletter">
-    <link rel="alternate" hreflang="nl" href="/nl/newsletter">
-    <link rel="alternate" hreflang="x-default" href="/newsletter">
+    <link rel="alternate" hreflang="fr" href="https://agents-ia.pro/newsletter">
+    <link rel="alternate" hreflang="en" href="https://agents-ia.pro/en/newsletter">
+    <link rel="alternate" hreflang="de" href="https://agents-ia.pro/de/newsletter">
+    <link rel="alternate" hreflang="nl" href="https://agents-ia.pro/nl/newsletter">
+    <link rel="alternate" hreflang="x-default" href="https://agents-ia.pro/newsletter">
+    <link rel="alternate" hreflang="fr" href="https://agents-ia.pro/newsletter">
+    <link rel="alternate" hreflang="en" href="https://agents-ia.pro/en/newsletter">
+    <link rel="alternate" hreflang="de" href="https://agents-ia.pro/de/newsletter">
+    <link rel="alternate" hreflang="nl" href="https://agents-ia.pro/nl/newsletter">
+    <link rel="alternate" hreflang="x-default" href="https://agents-ia.pro/newsletter">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="Agents-IA Weekly: Der deutschsprachige KI-Newsletter">
@@ -96,14 +96,14 @@
                     <h1 class="section-title" style="text-align:left; margin-bottom:16px; font-size:clamp(32px,4vw,48px);">Agents-IA <span style="background:linear-gradient(90deg,#6366f1,#a855f7); -webkit-background-clip:text; background-clip:text; color:transparent;">Weekly</span></h1>
                     <p style="color:var(--text-secondary); font-size:18px; margin-bottom:20px; line-height:1.6;">
                         Jeden Dienstagmorgen die <strong style="color:white;">3 KI-Agents</strong>, die für deutschsprachige KMU wirklich einen Unterschied machen.
-                        Praxistests, Praxisfaelle, Anwendungsfälle. <strong style="color:#10b981;">Null Marketing-Bullshit.</strong>
+                        Praxistests und konkrete Anwendungsfälle. <strong style="color:#10b981;">Null Marketing-Bullshit.</strong>
                     </p>
                     <div style="display:flex; gap:16px; align-items:center; color:var(--text-secondary); font-size:14px;">
                         <span>⭐ 1.500+ Abonnenten</span>
                         <span>•</span>
                         <span>📖 42% Öffnungsrate</span>
                         <span>•</span>
-                        <span>🇨🇭 RGPD</span>
+                        <span>🇨🇭 DSGVO</span>
                     </div>
                 </div>
                 <div style="position:relative;">
@@ -129,8 +129,8 @@
                         <rect x="140" y="32" width="180" height="12" rx="6" fill="#e5e7eb"/>
                         <!-- Subject -->
                         <text x="40" y="88" font-family="Inter, sans-serif" font-size="10" fill="#9ca3af" font-weight="600">📬 AGENTS-IA WEEKLY · #12 · DIENSTAG, 21. APRIL 2026</text>
-                        <text x="40" y="118" font-family="Inter, sans-serif" font-size="18" font-weight="800" fill="#111827">GPT-5 kommt: 3 Agents, die</text>
-                        <text x="40" y="140" font-family="Inter, sans-serif" font-size="18" font-weight="800" fill="#111827">den FR-Markt dominieren werden</text>
+                        <text x="40" y="118" font-family="Inter, sans-serif" font-size="18" font-weight="800" fill="#111827">GPT-5: 3 KI-Agents</text>
+                        <text x="40" y="140" font-family="Inter, sans-serif" font-size="18" font-weight="800" fill="#111827">für den französischen Markt</text>
                         <!-- From -->
                         <circle cx="50" cy="172" r="12" fill="url(#accent2)"/>
                         <text x="50" y="177" font-family="Inter, sans-serif" font-size="11" font-weight="800" fill="white" text-anchor="middle">LD</text>
@@ -144,7 +144,7 @@
                         <!-- Card 1 -->
                         <rect x="40" y="260" width="380" height="34" rx="8" fill="#eef2ff"/>
                         <text x="52" y="281" font-family="Inter, sans-serif" font-size="16">🎙️</text>
-                        <text x="78" y="276" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#111827">Vapi v3 — Latenz 280ms FR</text>
+                        <text x="78" y="276" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#111827">Vapi v3 — 280ms Latenz · Französisch</text>
                         <text x="78" y="289" font-family="Inter, sans-serif" font-size="10" fill="#6b7280">Privates Angebot · Fazit: ⭐⭐⭐⭐⭐</text>
                         <!-- Card 2 -->
                         <rect x="40" y="302" width="380" height="34" rx="8" fill="#fef3c7"/>
@@ -154,7 +154,7 @@
                         <!-- Card 3 -->
                         <rect x="40" y="344" width="380" height="34" rx="8" fill="#dcfce7"/>
                         <text x="52" y="365" font-family="Inter, sans-serif" font-size="16">⚖️</text>
-                        <text x="78" y="360" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#111827">RGPD-Checkliste 2026 — CNIL-Checkliste</text>
+                        <text x="78" y="360" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#111827">DSGVO-Checkliste 2026 — Frankreich</text>
                         <text x="78" y="373" font-family="Inter, sans-serif" font-size="10" fill="#6b7280">47 Punkte · Fazit: ausdrucken ☑️</text>
                     </svg>
                 </div>
@@ -177,8 +177,8 @@
             <div class="stat-row">
                 <div class="stat-box"><div class="num">1.500+</div><div class="lbl">KMU-Abonnenten</div></div>
                 <div class="stat-box"><div class="num">42%</div><div class="lbl">Durchschnittliche Öffnungsrate</div></div>
-                <div class="stat-box"><div class="num">Dienstag</div><div class="lbl">8 Uhr, Pariser Zeit</div></div>
-                <div class="stat-box"><div class="num">100%</div><div class="lbl">Deutschsprachig &amp; RGPD</div></div>
+                <div class="stat-box"><div class="num">Dienstag</div><div class="lbl">8 Uhr (MEZ/MESZ)</div></div>
+                <div class="stat-box"><div class="num">100%</div><div class="lbl">Deutschsprachig &amp; DSGVO</div></div>
             </div>
 
             <h2 style="margin-top:48px;">Das erhalten Sie jeden Dienstag</h2>
@@ -190,32 +190,27 @@
                 <li>✅ <strong>1 KI-Tipp</strong> direkt umsetzbar diese Woche (max. 2 Minuten Lesezeit)</li>
             </ul>
 
-            <h2 style="margin-top:48px;">Letzte Ausgaben</h2>
+            <h2 style="margin-top:48px;">Ausgaben aus dem Archiv</h2>
+            <p>Die folgenden Ausgaben behandeln Beispiele aus Frankreich und der Schweiz. Die Einordnung erfolgt auf Deutsch. Hinweise zur CNIL beziehen sich auf die französische Datenschutzaufsicht.</p>
 
             <div class="issue-preview">
                 <div class="date">📅 Dienstag, 21. April 2026</div>
-                <h4>#12 — GPT-5 kommt: 3 Agents, die den FR-Markt dominieren werden</h4>
+                <h4>#12 — GPT-5: 3 KI-Agents für den französischen Markt</h4>
                 <p style="color:var(--text-secondary);">Analyse der 3 französischsprachigen Anbieter, die auf GPT-5 umsteigen, Preis-Benchmarks vs Claude Opus 4 und der Sprachagent, der Vapi bei der Latenz schlägt (8 Min. Lesezeit).</p>
             </div>
 
             <div class="issue-preview">
                 <div class="date">📅 Dienstag, 14. April 2026</div>
                 <h4>#11 — KI-Buchhaltungsagent: Dext vs Qonto vs Cegid im Vergleich</h4>
-                <p style="color:var(--text-secondary);">Praxistest mit 200 echten Rechnungen, OCR-Genauigkeit, FR/CH-Bankintegration, Preis pro Mitarbeiter. Überraschendes Ergebnis.</p>
+                <p style="color:var(--text-secondary);">Praxistest mit 200 echten Rechnungen, OCR-Genauigkeit, Bankintegration in Frankreich und der Schweiz, Preis pro Mitarbeiter. Überraschendes Ergebnis.</p>
             </div>
 
             <div class="issue-preview">
                 <div class="date">📅 Dienstag, 7. April 2026</div>
-                <h4>#10 — RGPD &amp; KI-Agents: Die Falle Nr. 1, die ein KMU aus Lyon montant prive kostete</h4>
-                <p style="color:var(--text-secondary);">Exklusiver Erfahrungsbericht: Ein falsch konfigurierter Chatbot, eine Beschwerde bei der CNIL, eine Geldstrafe. Die 5 Checks für diese Woche.</p>
+                <h4>#10 — DSGVO &amp; KI-Agents: Ein Fall aus Lyon und fünf Datenschutzprüfungen</h4>
+                <p style="color:var(--text-secondary);">Exklusiver Erfahrungsbericht: Ein falsch konfigurierter Chatbot, eine Beschwerde bei der französischen Datenschutzbehörde CNIL, eine Geldstrafe. Die 5 Checks für diese Woche.</p>
             </div>
 
-            <!-- BEEHIIV EMBED PLACEHOLDER -->
-            <div style="margin-top:48px; padding:24px; background:rgba(255,255,255,0.02); border-radius:12px; border:1px dashed rgba(255,255,255,0.15);">
-                <p style="color:var(--text-secondary); font-size:13px; margin:0;">
-                    <strong>Newsletter-Infrastruktur:</strong> Beehiiv (Einbettung nach Kontoerstellung auf <a href="https://www.beehiiv.com" target="_blank" rel="noopener" style="color:var(--primary-light);">beehiiv.com</a>). Aktuelles Formular via formsubmit.co (Backup).
-                </p>
-            </div>
 
             <!-- Sponsorship CTA -->
             <div style="margin-top:64px; padding:40px; background:linear-gradient(135deg, rgba(99,102,241,0.12), rgba(168,85,247,0.08)); border-radius:20px; text-align:center;">
@@ -258,7 +253,7 @@
     </div>
 </footer>
 
-<a href="https://wa.me/41799394222" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="https://wa.me/33659784936" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 <div class="cookie-banner" id="cookieBanner"><div class="cookie-content"><p>🍪 Diese Website verwendet Cookies. <a href="/confidentialite" style="color:var(--primary-light);">Datenschutzrichtlinie</a>.</p><div class="cookie-actions"><button class="cookie-btn cookie-accept" id="cookieAccept">Akzeptieren</button><button class="cookie-btn cookie-decline" id="cookieDecline">Ablehnen</button></div></div></div>
 <script src="../js/app.js"></script>
 </body>

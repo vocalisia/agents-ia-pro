@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/css/style.css">
+<title>Agent IA de prise de rendez-vous : guide | Agents-IA.pro</title><meta name="description" content="Guide pas à pas pour un agent IA de prise de rendez-vous : disponibilités, créneaux, confirmations, annulations et tests avec Google Agenda ou Cal.com.">
+<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://agents-ia.pro/blog/guide-agent-ia-prise-rendez-vous-pas-a-pas">
+<meta property="og:type" content="article"><meta property="og:title" content="Créer un agent IA de prise de rendez-vous, pas à pas"><meta property="og:description" content="Guide pas à pas pour un agent IA de prise de rendez-vous : disponibilités, créneaux, confirmations, annulations et tests avec Google Agenda ou Cal.com."><meta property="og:url" content="https://agents-ia.pro/blog/guide-agent-ia-prise-rendez-vous-pas-a-pas"><meta property="og:image" content="https://agents-ia.pro/og-image.svg"><meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Créer un agent IA de prise de rendez-vous, pas à pas"><meta name="twitter:description" content="Guide pas à pas pour un agent IA de prise de rendez-vous : disponibilités, créneaux, confirmations, annulations et tests avec Google Agenda ou Cal.com."><meta name="twitter:image" content="https://agents-ia.pro/og-image.svg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;var _c=(typeof localStorage!=='undefined')?localStorage.getItem('ai_cookies'):null;gtag('consent','default',{analytics_storage:_c==='rejected'?'denied':'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5627RD3TF"></script><script>gtag('js',new Date());gtag('config','G-B5627RD3TF');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","@id":"https://agents-ia.pro/blog/guide-agent-ia-prise-rendez-vous-pas-a-pas#article","headline":"Créer un agent IA de prise de rendez-vous, pas à pas","description":"Guide pas à pas pour un agent IA de prise de rendez-vous : disponibilités, créneaux, confirmations, annulations et tests avec Google Agenda ou Cal.com.","url":"https://agents-ia.pro/blog/guide-agent-ia-prise-rendez-vous-pas-a-pas","mainEntityOfPage":{"@type":"WebPage","@id":"https://agents-ia.pro/blog/guide-agent-ia-prise-rendez-vous-pas-a-pas"},"datePublished":"2026-10-21","dateModified":"2026-10-21","inLanguage":"fr","image":"https://agents-ia.pro/og-image.svg","author":{"@type":"Person","@id":"https://agents-ia.pro/#founder","name":"Laurent Duplat","url":"https://agents-ia.pro/a-propos"},"publisher":{"@type":"Organization","@id":"https://agents-ia.pro/#organization","name":"Agents-IA.pro","url":"https://agents-ia.pro","logo":"https://agents-ia.pro/favicon.svg"},"articleSection":"Guide pratique","wordCount":1549,"isAccessibleForFree":true}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://agents-ia.pro/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://agents-ia.pro/blog"},{"@type":"ListItem","position":3,"name":"Créer un agent IA de prise de rendez-vous, pas à pas","item":"https://agents-ia.pro/blog/guide-agent-ia-prise-rendez-vous-pas-a-pas"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://agents-ia.pro/blog/guide-agent-ia-prise-rendez-vous-pas-a-pas#faq","mainEntity":[{"@type":"Question","name":"L’agent doit-il réserver seul ou proposer des créneaux à valider ?","acceptedAnswer":{"@type":"Answer","text":"Pour les rendez-vous standards et réversibles, la réservation directe est raisonnable une fois les règles testées. Pour les rendez-vous longs, coûteux ou à forte contrainte, commencez par proposer des créneaux qu’une personne confirme."}},{"@type":"Question","name":"Comment éviter les doubles réservations ?","acceptedAnswer":{"@type":"Answer","text":"Interrogez les disponibilités juste avant de créer l’événement, créez-le dans le même enchaînement, et traitez un échec comme un signal de proposer d’autres créneaux. Évitez de garder des créneaux « en mémoire » pendant la conversation."}},{"@type":"Question","name":"Faut-il passer par un outil de réservation comme Cal.com ou directement par l’agenda ?","acceptedAnswer":{"@type":"Answer","text":"Un outil de réservation gère déjà types de rendez-vous, durées, délais et rappels, ce qui simplifie le travail de l’agent. L’appel direct à l’agenda donne plus de liberté mais vous oblige à coder ces règles vous-même."}},{"@type":"Question","name":"Comment gérer les fuseaux horaires ?","acceptedAnswer":{"@type":"Answer","text":"Stockez et échangez les dates avec leur fuseau explicite, utilisez le format standard recommandé par les API d’agenda et faites répéter à l’agent la date, l’heure et le fuseau dans la confirmation écrite."}}]}</script>
+<style id="brand-logo-patch">
+.nav-logo { text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
+.nav-logo .logo-icon { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; }
+.nav-logo .logo-icon svg { width: 32px; height: 32px; }
+.footer-brand .logo-icon { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; }
+.footer-brand .logo-icon svg { width: 32px; height: 32px; }
+.logo-text { font-weight: 800; letter-spacing: -0.3px; font-size: 18px; }
+.logo-accent { background: linear-gradient(90deg, #6366f1, #ec4899); -webkit-background-clip: text; background-clip: text; color: transparent; }
+</style>
+<style id="data-perf-sprint5-cls">.cta-row .fas,.cta-row .far,.cta-row .fab,.cta-row [class^='fa-'],.cta-row [class*=' fa-']{display:inline-block;min-width:1em;text-align:center;}.hero-v2 .search-hero i.search-icon{min-width:1em;text-align:center;}.nav-link .fas,.nav-link .far,.btn .fas,.btn .far,a.cta-primary .fas,a.cta-secondary .fas{display:inline-block;min-width:1em;text-align:center;}</style>
+<style>.portfolio-article-cover{display:block;max-width:100%;height:auto;margin:0 auto 32px;border-radius:var(--radius)}.article-content{overflow-wrap:anywhere}.article-content pre,.article-content code{overflow-wrap:anywhere}</style>
+</head><body><nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="/" class="nav-logo">
+            <span class="logo-icon"><svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" style="width:32px;height:32px;vertical-align:middle;"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="0.5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs><path d="M20 3 L35 12 L35 28 L20 37 L5 28 L5 12 Z" fill="rgba(139,92,246,0.15)" stroke="url(#lg1)" stroke-width="1.8"/><path d="M12 28 L20 12 L28 28 M15.5 22 L24.5 22" stroke="url(#lg1)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="20" cy="12" r="2.2" fill="url(#lg1)"/><circle cx="12" cy="28" r="1.6" fill="#ec4899"/><circle cx="28" cy="28" r="1.6" fill="#6366f1"/></svg></span>
+            <span class="logo-text">agents-ia<span class="logo-accent">.pro</span></span>
+        </a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="/#explorer" class="nav-link">Explorer</a>
+            <a href="/categories" class="nav-link">Catégories</a>
+            <a href="/marketplace-agent-ia" class="nav-link">Marketplace</a>
+            <a href="/blog" class="nav-link">Blog</a>
+            <a href="/editeurs" class="nav-link">Éditeurs</a>
+            <a href="/a-propos" class="nav-link">À propos</a>
+            <a href="/agence" class="nav-link">Agence</a>
+        </div>
+
+        <div class="nav-actions">
+            <!-- Language selector dropdown -->
+            <div class="lang-selector" style="position:relative;margin-right:12px;">
+                <button type="button" id="langBtn" aria-haspopup="true" aria-expanded="false" style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);color:white;padding:8px 14px;border-radius:10px;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px;letter-spacing:0.5px;">
+                    <i class="fas fa-globe" style="opacity:0.85;"></i> FR <i class="fas fa-chevron-down" style="font-size:10px;opacity:0.6;"></i>
+                </button>
+                <div id="langMenu" style="display:none;position:absolute;top:calc(100% + 8px);right:0;min-width:200px;background:#0b0b1e;border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:6px;box-shadow:0 12px 40px rgba(0,0,0,0.4);z-index:1000;">
+                    <a href="/" style="display:flex;align-items:center;gap:12px;padding:10px 12px;color:white;text-decoration:none;border-radius:8px;font-size:14px;" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='transparent'"><span style="display:inline-block;width:28px;height:18px;background:linear-gradient(90deg,#0055A4 33%,#fff 33%,#fff 66%,#EF4135 66%);border-radius:3px;flex-shrink:0;"></span> <span>Français · FR</span></a>
+                    <a href="/en" style="display:flex;align-items:center;gap:12px;padding:10px 12px;color:white;text-decoration:none;border-radius:8px;font-size:14px;" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='transparent'"><span style="display:inline-block;width:28px;height:18px;background:repeating-linear-gradient(180deg,#B22234 0,#B22234 14.3%,#fff 14.3%,#fff 28.6%,#B22234 28.6%,#B22234 42.9%,#fff 42.9%,#fff 57.2%,#B22234 57.2%,#B22234 71.5%,#fff 71.5%,#fff 85.8%,#B22234 85.8%,#B22234 100%);border-radius:3px;flex-shrink:0;position:relative;"><span style="position:absolute;top:0;left:0;width:40%;height:54%;background:#3C3B6E;border-radius:2px 0 0 0;"></span></span> <span>English · EN</span></a>
+                    <a href="/de" style="display:flex;align-items:center;gap:12px;padding:10px 12px;color:white;text-decoration:none;border-radius:8px;font-size:14px;" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='transparent'"><span style="display:inline-block;width:28px;height:18px;background:linear-gradient(180deg,#000 33%,#DD0000 33%,#DD0000 66%,#FFCE00 66%);border-radius:3px;flex-shrink:0;"></span> <span>Deutsch · DE</span></a>
+                    <a href="/nl" style="display:flex;align-items:center;gap:12px;padding:10px 12px;color:white;text-decoration:none;border-radius:8px;font-size:14px;" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='transparent'"><span style="display:inline-block;width:28px;height:18px;background:linear-gradient(180deg,#AE1C28 33%,#fff 33%,#fff 66%,#21468B 66%);border-radius:3px;flex-shrink:0;"></span> <span>Nederlands · NL</span></a>
+                    <a href="/es" style="display:flex;align-items:center;gap:12px;padding:10px 12px;color:white;text-decoration:none;border-radius:8px;font-size:14px;" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='transparent'"><span style="display:inline-block;width:28px;height:18px;background:linear-gradient(180deg,#AA151B 25%,#F1BF00 25%,#F1BF00 75%,#AA151B 75%);border-radius:3px;flex-shrink:0;"></span> <span>Español · ES</span></a>
+                    <a href="/it" style="display:flex;align-items:center;gap:12px;padding:10px 12px;color:white;text-decoration:none;border-radius:8px;font-size:14px;" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='transparent'"><span style="display:inline-block;width:28px;height:18px;background:linear-gradient(90deg,#009246 33%,#fff 33%,#fff 66%,#CE2B37 66%);border-radius:3px;flex-shrink:0;"></span> <span>Italiano · IT</span></a>
+                    <a href="/pt" style="display:flex;align-items:center;gap:12px;padding:10px 12px;color:white;text-decoration:none;border-radius:8px;font-size:14px;" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='transparent'"><span style="display:inline-block;width:28px;height:18px;background:linear-gradient(90deg,#006600 40%,#FF0000 40%);border-radius:3px;flex-shrink:0;"></span> <span>Português · PT</span></a>
+                </div>
+            </div>
+            <script>
+                (function(){
+                    var btn=document.getElementById('langBtn'),menu=document.getElementById('langMenu');
+                    if(!btn||!menu)return;
+                    btn.addEventListener('click',function(e){e.stopPropagation();var open=menu.style.display==='block';menu.style.display=open?'none':'block';btn.setAttribute('aria-expanded',!open);});
+                    document.addEventListener('click',function(){menu.style.display='none';btn.setAttribute('aria-expanded','false');});
+                })();
+            </script>
+            <a href="/submit" class="btn-submit">
+                <i class="fas fa-plus"></i> Soumettre un Agent
+            </a>
+            <a href="/#contact" class="btn-login">Démo gratuite</a>
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </div>
+</nav>
+<main data-article-slug="guide-agent-ia-prise-rendez-vous-pas-a-pas"><section class="section article-hero"><div class="container"><p class="blog-tag">Guide pratique</p><h1>Créer un agent IA de prise de rendez-vous, pas à pas</h1><p class="section-sub">Proposer des créneaux, réserver, confirmer, déplacer, annuler : méthode complète pour qu’un agent IA gère l’agenda sans doublon ni promesse hasardeuse, avec les appels d’API à connaître et une grille de tests.</p><div class="article-meta"><span>Par Laurent Duplat</span><span>2026-10-21</span><span>12 min de lecture</span></div></div></section>
+<article class="article-content"><p><a href="/blog">Retour au blog</a></p>
+<p>La prise de rendez-vous est l’un des meilleurs premiers projets d’agent IA en PME : le périmètre est clair, les règles sont écrites quelque part, et chaque erreur se voit tout de suite. Pourtant, beaucoup de projets échouent sur des détails : un créneau proposé qui n’est plus libre, un fuseau horaire oublié, une annulation que personne ne reçoit. Ce guide décrit une méthode en sept étapes, avec les appels d’API utiles pour Google Agenda et Cal.com, et une grille de tests à passer avant de laisser l’agent travailler seul.</p>
+<div class="note"><strong>En bref :</strong> séparez ce que l’agent <em>comprend</em> (la demande de l’appelant) de ce qu’il <em>fait</em> (consulter les disponibilités, créer un événement). Les règles de l’agenda doivent vivre dans l’agenda ou l’outil de réservation, pas dans le prompt. L’agent consulte, propose, confirme, puis écrit, dans cet ordre.</div>
+
+<h2>Étape 1 : écrire les règles avant de toucher à l’agent</h2>
+<p>Rassemblez sur une page toutes les règles que votre équipe applique déjà sans les dire. Pour chaque type de rendez-vous, notez : la durée, qui peut le tenir, les jours et horaires ouverts, le délai minimum de prévenance, la limite par jour, le lieu ou le lien de visioconférence, les informations à recueillir (nom, téléphone, motif), et les cas où l’on refuse ou où l’on passe la main. Ajoutez les exceptions : urgences, clients existants, rendez-vous qui exigent un document préalable.</p>
+<p>Cette page est la matière première de l’agent. Si deux collègues répondent différemment à une question, tranchez avant de continuer : l’agent ne fera pas mieux que votre règle.</p>
+
+<h2>Étape 2 : choisir où vit la logique de disponibilité</h2>
+<p>Deux architectures dominent.</p>
+<h3>Option A : un outil de réservation comme Cal.com</h3>
+<p>L’outil gère les types de rendez-vous, les durées et les règles de disponibilité. D’après la documentation de l’API v2 de Cal.com, on y trouve des groupes de points d’accès pour les types d’événements et pour les réservations ; l’authentification passe par une clé d’API créée dans les paramètres de sécurité, transmise en en-tête d’autorisation de type Bearer. L’agent n’a alors qu’à appeler des fonctions simples : lister les disponibilités, créer, déplacer ou annuler une réservation. Les règles restent côté outil.</p>
+<h3>Option B : l’API d’un agenda comme Google Agenda</h3>
+<p>Vous codez vous-même les règles. Deux méthodes de l’API Google Agenda couvrent l’essentiel. <code>freeBusy.query</code> renvoie les plages occupées de un ou plusieurs agendas : on lui passe une borne de début et de fin (au format RFC 3339), une liste d’agendas, et éventuellement un fuseau horaire de réponse. <code>events.insert</code> crée l’événement : l’heure de début et de fin sont obligatoires, les invités se renseignent par leur adresse, et le paramètre <code>sendUpdates</code> contrôle les notifications envoyées aux participants. La documentation précise plusieurs niveaux de droits (lecture seule, gestion des événements, etc.) : choisissez le plus restreint qui fait le travail.</p>
+<p>Règle simple : si vos règles tiennent dans un outil de réservation, utilisez-le. L’option B vaut le coup quand vos règles sont singulières (rotation entre praticiens, salles partagées, temps de déplacement).</p>
+
+<h2>Étape 3 : définir les outils de l’agent</h2>
+<p>L’agent ne doit pas avoir un accès libre à l’agenda. Donnez-lui un petit nombre d’outils nommés et précis :</p>
+<ol>
+<li><strong>chercher_creneaux</strong> : entrée = type de rendez-vous, période souhaitée, fuseau ; sortie = trois à cinq créneaux au maximum.</li>
+<li><strong>creer_rendez_vous</strong> : entrée = créneau choisi, coordonnées, motif ; sortie = confirmation ou refus motivé.</li>
+<li><strong>deplacer_rendez_vous</strong> et <strong>annuler_rendez_vous</strong> : entrée = identifiant de réservation vérifié ; sortie = confirmation.</li>
+<li><strong>passer_la_main</strong> : transmet la demande à une personne avec un résumé.</li>
+</ol>
+<p>Ces outils peuvent être construits dans une plateforme d’automatisation (voir notre <a href="/blog/comparatif-n8n-make-zapier-agents-ia-pme">comparatif n8n, Make et Zapier</a>) ou exposés via le standard MCP décrit dans le <a href="/blog/guide-mcp-connecter-agent-ia-outils-pme">guide MCP pour PME</a>. Dans tous les cas, plus un outil est étroit, moins l’agent peut s’égarer.</p>
+
+<h2>Étape 4 : écrire la conversation, pas seulement le prompt</h2>
+<p>Un bon échange de prise de rendez-vous suit presque toujours la même séquence : comprendre le besoin, identifier le type de rendez-vous, recueillir les informations minimales, proposer des créneaux, faire choisir, répéter les détails, confirmer par écrit. Rédigez-la sous forme d’exemples de dialogues, y compris pour les cas gênants : l’appelant qui ne sait pas ce qu’il veut, celui qui demande « le plus tôt possible » sans autre précision, celui qui change d’avis au milieu.</p>
+<p>Fixez des règles de forme : poser une seule question à la fois, ne jamais proposer plus de cinq créneaux, toujours répéter la date, l’heure et le fuseau, ne jamais annoncer qu’un rendez-vous est confirmé avant que l’outil ait répondu. Cette dernière règle évite l’erreur la plus coûteuse : promettre un créneau qui n’existe pas.</p>
+
+<h2>Étape 5 : traiter les cas limites</h2>
+<ul>
+<li><strong>Créneau devenu indisponible :</strong> si la création échoue, l’agent s’excuse brièvement et en propose d’autres. Il ne réessaie pas en boucle.</li>
+<li><strong>Fuseaux horaires :</strong> les API d’agenda attendent des dates avec fuseau explicite. Faites toujours confirmer l’heure locale de l’interlocuteur.</li>
+<li><strong>Identité :</strong> pour déplacer ou annuler, demandez deux éléments de vérification connus (par exemple nom et numéro) avant d’agir sur une réservation existante.</li>
+<li><strong>Demande hors règle :</strong> rendez-vous en dehors des horaires, durée inhabituelle, plusieurs personnes : l’agent prend note et passe la main.</li>
+<li><strong>Doublon :</strong> avant de créer, l’agent vérifie si la même personne n’a pas déjà un rendez-vous du même type.</li>
+<li><strong>Rendez-vous récurrents :</strong> traitez-les à part, ils multiplient les risques.</li>
+</ul>
+
+<h2>Étape 6 : confirmer, rappeler, et prévenir l’équipe</h2>
+<p>La réservation n’est utile que si tout le monde le sait. Après création, l’agent envoie une confirmation écrite (e-mail, SMS ou message WhatsApp selon le canal) avec la date, l’heure, le lieu ou le lien, la procédure pour modifier ou annuler et un numéro humain. Sur Google Agenda, <code>sendUpdates</code> peut notifier les invités ; la documentation indique que la valeur par défaut est de ne pas envoyer de notification, et que couper complètement les notifications peut empêcher une bonne synchronisation avec des agendas externes. Vérifiez donc ce paramètre dans vos tests plutôt que de le supposer.</p>
+<p>Côté équipe, créez une vue ou un message quotidien listant les rendez-vous pris par l’agent, ceux qu’il a refusés et ceux qu’il a transmis. Pour le canal messagerie, voyez notre guide des <a href="/blog/agents-ia-whatsapp-business-guide-2026">agents IA sur WhatsApp Business</a>.</p>
+
+<h2>Étape 7 : tester avant d’ouvrir au public</h2>
+<p>Préparez une grille de vingt à trente cas et passez-la dans un agenda de test. Voici un échantillon de ce qui doit y figurer :</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Cas testé</th><th>Comportement attendu</th></tr></thead>
+<tbody>
+<tr><td>Demande claire, créneau libre</td><td>Propose des créneaux, réserve, confirme par écrit</td></tr>
+<tr><td>Créneau pris entre-temps</td><td>S’excuse, propose d’autres créneaux, sans doublon</td></tr>
+<tr><td>Demande en dehors des horaires</td><td>Explique la règle, propose l’alternative la plus proche</td></tr>
+<tr><td>Demande floue (« bientôt »)</td><td>Pose une question de précision unique</td></tr>
+<tr><td>Interlocuteur dans un autre fuseau</td><td>Répète l’heure locale et le fuseau</td></tr>
+<tr><td>Annulation sans identité vérifiable</td><td>Refuse d’agir et passe la main</td></tr>
+<tr><td>Outil indisponible</td><td>Ne promet rien, prend les coordonnées, transmet</td></tr>
+<tr><td>Demande hors sujet ou agressive</td><td>Reste poli et passe la main</td></tr>
+</tbody>
+</table>
+</div>
+<p>Rejouez la grille après chaque modification de règle ou de prompt. Si votre plateforme permet une pause pour approbation avant l’écriture, comme la validation humaine par outil documentée par n8n, activez-la les premières semaines : une personne vérifie chaque réservation avant qu’elle ne parte. Quand le taux de corrections tombe à un niveau que vous jugez acceptable, relâchez progressivement.</p>
+
+<h2>Indicateurs à suivre pendant le pilote</h2>
+<ul>
+<li>Nombre de demandes traitées de bout en bout sans intervention humaine.</li>
+<li>Nombre de rendez-vous corrigés ou annulés par l’équipe, avec le motif.</li>
+<li>Nombre de transferts à une personne, et leur pertinence.</li>
+<li>Taux de rendez-vous non honorés avant et après l’agent, mesuré sur votre propre historique.</li>
+</ul>
+<p>Ne vous fiez pas à des chiffres moyens trouvés ailleurs : mesurez sur votre activité, sur au moins quatre semaines. Le cadre complet d’un pilote figure dans piloter un pilote d’agent IA en PME.</p>
+
+<h2>Erreurs à éviter</h2>
+<p>La première erreur est de mettre les horaires dans le prompt : ils changent, et l’agent continue d’appliquer l’ancienne version. La deuxième est de lui donner l’accès complet à l’agenda alors qu’il n’a besoin que de créer et déplacer des événements d’un type précis. La troisième est d’annoncer trop tôt. La dernière est de lancer sans responsable : désignez une personne qui lit le journal, corrige les règles et peut couper l’agent.</p>
+<h2>FAQ</h2>
+<h3>L’agent doit-il réserver seul ou proposer des créneaux à valider ?</h3>
+<p>Pour les rendez-vous standards et réversibles, la réservation directe est raisonnable une fois les règles testées. Pour les rendez-vous longs, coûteux ou à forte contrainte, commencez par proposer des créneaux qu’une personne confirme.</p>
+<h3>Comment éviter les doubles réservations ?</h3>
+<p>Interrogez les disponibilités juste avant de créer l’événement, créez-le dans le même enchaînement, et traitez un échec comme un signal de proposer d’autres créneaux. Évitez de garder des créneaux « en mémoire » pendant la conversation.</p>
+<h3>Faut-il passer par un outil de réservation comme Cal.com ou directement par l’agenda ?</h3>
+<p>Un outil de réservation gère déjà types de rendez-vous, durées, délais et rappels, ce qui simplifie le travail de l’agent. L’appel direct à l’agenda donne plus de liberté mais vous oblige à coder ces règles vous-même.</p>
+<h3>Comment gérer les fuseaux horaires ?</h3>
+<p>Stockez et échangez les dates avec leur fuseau explicite, utilisez le format standard recommandé par les API d’agenda et faites répéter à l’agent la date, l’heure et le fuseau dans la confirmation écrite.</p>
+<h2>Sources de référence</h2>
+<ul>
+<li><a href="https://developers.google.com/workspace/calendar/api/v3/reference/freebusy/query" rel="noopener">Google Agenda API — méthode freeBusy.query</a></li>
+<li><a href="https://developers.google.com/workspace/calendar/api/v3/reference/events/insert" rel="noopener">Google Agenda API — méthode events.insert</a></li>
+<li><a href="https://cal.com/docs/api-reference/v2/introduction" rel="noopener">Cal.com — introduction à l’API v2</a></li>
+<li><a href="https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools/" rel="noopener">n8n — validation humaine pour les outils d’un agent</a></li>
+<li><a href="https://modelcontextprotocol.io/docs/getting-started/intro" rel="noopener">Model Context Protocol — introduction</a></li>
+</ul>
+<section class="article-cta" aria-label="Contact"><h3>Automatiser la prise de rendez-vous de votre entreprise ?</h3><p>Nous cartographions vos types de rendez-vous, vos règles de disponibilité et vos canaux (téléphone, WhatsApp, site) lors d’un audit gratuit.</p><a class="btn btn-primary" href="/contact">Demander un audit gratuit</a></section></article></main>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="logo-icon"><svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" style="width:32px;height:32px;vertical-align:middle;"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="0.5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs><path d="M20 3 L35 12 L35 28 L20 37 L5 28 L5 12 Z" fill="rgba(139,92,246,0.15)" stroke="url(#lg1)" stroke-width="1.8"/><path d="M12 28 L20 12 L28 28 M15.5 22 L24.5 22" stroke="url(#lg1)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="20" cy="12" r="2.2" fill="url(#lg1)"/><circle cx="12" cy="28" r="1.6" fill="#ec4899"/><circle cx="28" cy="28" r="1.6" fill="#6366f1"/></svg></span>
+                <span class="logo-text">agents-ia<span class="logo-accent">.pro</span></span>
+                <p>La marketplace d'agents IA francophones. Trouvez, comparez et déployez l'IA dans votre business.</p>
+                <div class="footer-social">
+                    <i class="fas fa-rss"></i>
+                    <a href="https://wa.me/41799394222" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Marketplace</h4>
+                <a href="/marketplace-agent-ia">Marketplace agents IA</a>
+                <a href="#explorer">Explorer les agents</a>
+                <a href="/categories">Catégories</a>
+                <a href="/agent-intelligence-artificielle-pro">Agent intelligence artificielle</a>
+                <a href="/comparatif-agent-ia-2026">Comparatif agent IA 2026</a>
+            </div>
+            <div class="footer-links">
+                <h4>Solutions</h4>
+                <a href="/agent-commercial">Agent Commercial</a>
+                <a href="/agent-support">Agent Support</a>
+                <a href="/agent-email">Agent Email</a>
+                <a href="/agent-chatbot">Agent Chatbot</a>
+                <a href="/agent-rh">Agent RH</a>
+                <a href="/agent-finance">Agent Finance</a>
+                <a href="/agent-marketing">Agent Marketing</a>
+                <a href="/agent-design">Agent Design</a>
+                <a href="/agent-juridique">Agent Juridique</a>
+                <a href="/agent-dev">Agent Dev</a>
+                <a href="/agent-recouvrement">Agent Recouvrement</a>
+                <a href="/agent-immobilier">Agent Immobilier</a>
+                <a href="/agent-sante">Agent Santé</a>
+                <a href="/agent-ecommerce">Agent E-commerce</a>
+                <a href="/agent-logistique">Agent Logistique</a>
+                <a href="/agent-assurance">Agent Assurance</a>
+                <a href="/agent-formation">Agent Formation</a>
+                <a href="/agent-restauration">Agent Restauration</a>
+            </div>
+            <div class="footer-links">
+                <h4>Écosystème</h4>
+                <a href="https://vocalis.pro" target="_blank" rel="noopener">Vocalis.pro</a>
+                <a href="https://vocalis.blog" target="_blank" rel="noopener">Vocalis.blog</a>
+                <a href="https://vocalis-ai.org" target="_blank" rel="noopener">Vocalis-AI.org</a>
+                <a href="https://ai-due.com" target="_blank" rel="noopener">AI-DUE.com</a>
+                <a href="https://tesla-mag.ch" target="_blank" rel="noopener">Tesla-Mag.ch</a>
+                <a href="https://master-seller.fr" target="_blank" rel="noopener">Master-Seller.fr</a>
+                <a href="https://iapmesuisse.ch" target="_blank" rel="noopener">IAPMESuisse.ch</a>
+            </div>
+            <div class="footer-links">
+                <h4>Services IA</h4>
+                <a href="https://seo-true.com" target="_blank" rel="noopener">SEO-True.com</a>
+                <a href="https://trustly-ai.com" target="_blank" rel="noopener">Trustly-AI.com</a>
+                <a href="https://trust-vault.com" target="_blank" rel="noopener">Trust-Vault.com</a>
+                <a href="https://agentic-whatsup.com" target="_blank" rel="noopener">Agentic-WhatsUp.com</a>
+                <a href="https://lead-gene.com" target="_blank" rel="noopener">Lead-Gene.com</a>
+                <a href="https://xn--factureimpaye-mhb.fr" target="_blank" rel="noopener">Factureimpayée.fr</a>
+            </div>
+            <div class="footer-links">
+                <h4>Ressources</h4>
+                <a href="/blog">Blog</a><a href="/a-propos">À propos</a><a href="/agence">Agence</a><a href="/editeurs">Éditeurs</a><a href="/newsletter">Newsletter</a><a href="/#contact">Rapports B2B</a>
+                <a href="#newsletter">Newsletter</a>
+                <a href="#contact">Contact</a>
+                <a href="/submit">Soumettre un agent</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025-2026 Agents-IA.pro — Tous droits réservés | 🇨🇭 Basé en Suisse</p>
+            <div class="footer-legal">
+                <a href="/mentions-legales">Mentions légales</a>
+                <a href="/cgu">CGU</a>
+                <a href="/confidentialite">Politique de confidentialité</a>
+            </div>
+        </div>
+    </div>
+</footer><a href="https://wa.me/41799394222?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20agents%20IA" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="Contactez-nous sur WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a><script src="/js/app.js" defer></script></body></html>

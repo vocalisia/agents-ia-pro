@@ -5,8 +5,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   window.gtag = gtag;
-  var _c = (typeof localStorage !== 'undefined') ? localStorage.getItem('ai_cookies') : null;
-  gtag('consent', 'default', { analytics_storage: _c === 'rejected' ? 'denied' : 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  var _c = null; try { _c = localStorage.getItem('ai_cookies'); } catch (_) {}
+  gtag('consent', 'default', { analytics_storage: _c === 'accepted' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
   (function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B5627RD3TF';document.head.appendChild(s);})();
   gtag('js', new Date());
   gtag('config', 'G-B5627RD3TF');
@@ -22,11 +22,11 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
     <link rel="canonical" href="https://agents-ia.pro/pt/editeurs">
-    <link rel="alternate" hreflang="fr" href="/editeurs">
-    <link rel="alternate" hreflang="en" href="/en/editeurs">
-    <link rel="alternate" hreflang="de" href="/de/editeurs">
-    <link rel="alternate" hreflang="nl" href="/nl/editeurs">
-    <link rel="alternate" hreflang="x-default" href="/editeurs">
+    <link rel="alternate" hreflang="fr" href="https://agents-ia.pro/editeurs">
+    <link rel="alternate" hreflang="en" href="https://agents-ia.pro/en/editeurs">
+    <link rel="alternate" hreflang="de" href="https://agents-ia.pro/de/editeurs">
+    <link rel="alternate" hreflang="nl" href="https://agents-ia.pro/nl/editeurs">
+    <link rel="alternate" hreflang="x-default" href="https://agents-ia.pro/editeurs">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="Editores IA: destaque o seu agente na Agents-IA.pro">
@@ -293,7 +293,7 @@
     </div>
 </footer>
 
-<a href="https://wa.me/41799394222" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="https://wa.me/33659784936" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 <div class="cookie-banner" id="cookieBanner"><div class="cookie-content"><p>🍪 Este site utiliza cookies. <a href="/confidentialite" style="color:var(--primary-light);">Política de Privacidade</a>.</p><div class="cookie-actions"><button class="cookie-btn cookie-accept" id="cookieAccept">Aceitar</button><button class="cookie-btn cookie-decline" id="cookieDecline">Recusar</button></div></div></div>
 <script src="../js/app.js"></script>
 </body>

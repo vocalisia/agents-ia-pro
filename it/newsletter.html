@@ -5,8 +5,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   window.gtag = gtag;
-  var _c = (typeof localStorage !== 'undefined') ? localStorage.getItem('ai_cookies') : null;
-  gtag('consent', 'default', { analytics_storage: _c === 'rejected' ? 'denied' : 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  var _c = null; try { _c = localStorage.getItem('ai_cookies'); } catch (_) {}
+  gtag('consent', 'default', { analytics_storage: _c === 'accepted' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
   (function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B5627RD3TF';document.head.appendChild(s);})();
   gtag('js', new Date());
   gtag('config', 'G-B5627RD3TF');
@@ -21,11 +21,11 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
     <link rel="canonical" href="https://agents-ia.pro/it/newsletter">
-    <link rel="alternate" hreflang="fr" href="/newsletter">
-    <link rel="alternate" hreflang="en" href="/en/newsletter">
-    <link rel="alternate" hreflang="de" href="/de/newsletter">
-    <link rel="alternate" hreflang="nl" href="/nl/newsletter">
-    <link rel="alternate" hreflang="x-default" href="/newsletter">
+    <link rel="alternate" hreflang="fr" href="https://agents-ia.pro/newsletter">
+    <link rel="alternate" hreflang="en" href="https://agents-ia.pro/en/newsletter">
+    <link rel="alternate" hreflang="de" href="https://agents-ia.pro/de/newsletter">
+    <link rel="alternate" hreflang="nl" href="https://agents-ia.pro/nl/newsletter">
+    <link rel="alternate" hreflang="x-default" href="https://agents-ia.pro/newsletter">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="Agents-IA Weekly : la newsletter IA francofona">
@@ -205,12 +205,6 @@
                 <p style="color:var(--text-secondary);">Esperienza esclusiva: un chatbot mal configurato, un reclamo CNIL, una multa. Le 5 verifiche da fare questa settimana.</p>
             </div>
 
-            <!-- BEEHIIV EMBED PLACEHOLDER -->
-            <div style="margin-top:48px; padding:24px; background:rgba(255,255,255,0.02); border-radius:12px; border:1px dashed rgba(255,255,255,0.15);">
-                <p style="color:var(--text-secondary); font-size:13px; margin:0;">
-                    <strong>Infrastruttura newsletter:</strong> Beehiiv (embed da integrare dopo la creazione dell’account <a href="https://www.beehiiv.com" target="_blank" rel="noopener" style="color:var(--primary-light);">beehiiv.com</a>). Modulo attuale tramite formsubmit.co (backup).
-                </p>
-            </div>
 
             <!-- Sponsorship CTA -->
             <div style="margin-top:64px; padding:40px; background:linear-gradient(135deg, rgba(99,102,241,0.12), rgba(168,85,247,0.08)); border-radius:20px; text-align:center;">
@@ -253,7 +247,7 @@
     </div>
 </footer>
 
-<a href="https://wa.me/41799394222" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="https://wa.me/33659784936" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 <div class="cookie-banner" id="cookieBanner"><div class="cookie-content"><p>🍪 Questo sito utilizza i cookie. <a href="/confidentialite" style="color:var(--primary-light);">Privacy policy</a>.</p><div class="cookie-actions"><button class="cookie-btn cookie-accept" id="cookieAccept">Accetta</button><button class="cookie-btn cookie-decline" id="cookieDecline">Rifiuta</button></div></div></div>
 <script src="../js/app.js"></script>
 </body>

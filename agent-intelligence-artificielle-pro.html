@@ -5,8 +5,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   window.gtag = gtag;
-  var _c = (typeof localStorage !== 'undefined') ? localStorage.getItem('ai_cookies') : null;
-  gtag('consent', 'default', { analytics_storage: _c === 'rejected' ? 'denied' : 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  var _c = null; try { _c = localStorage.getItem('ai_cookies'); } catch (_) {}
+  gtag('consent', 'default', { analytics_storage: _c === 'accepted' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
   (function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B5627RD3TF';document.head.appendChild(s);})();
   gtag('js', new Date());
   gtag('config', 'G-B5627RD3TF');
@@ -18,11 +18,11 @@
     <meta name="robots" content="index, follow">
     <meta name="author" content="Laurent Duplat">
     <link rel="canonical" href="https://agents-ia.pro/agent-intelligence-artificielle-pro">
-    <link rel="alternate" hreflang="fr" href="/agent-intelligence-artificielle-pro">
-    <link rel="alternate" hreflang="x-default" href="/agent-intelligence-artificielle-pro">
-    <link rel="alternate" hreflang="es" href="/es">
-    <link rel="alternate" hreflang="it" href="/it">
-    <link rel="alternate" hreflang="pt" href="/pt">
+    <link rel="alternate" hreflang="fr" href="https://agents-ia.pro/agent-intelligence-artificielle-pro">
+    <link rel="alternate" hreflang="x-default" href="https://agents-ia.pro/agent-intelligence-artificielle-pro">
+    <link rel="alternate" hreflang="es" href="https://agents-ia.pro/es">
+    <link rel="alternate" hreflang="it" href="https://agents-ia.pro/it">
+    <link rel="alternate" hreflang="pt" href="https://agents-ia.pro/pt">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
@@ -120,7 +120,7 @@
             <a href="/a-propos" class="nav-link">À propos</a>
         </div>
         <div class="nav-actions">
-            <a href="/agence#audit" class="btn-login">Audit gratuit</a>
+            <a href="/#contact" class="btn-login">Audit gratuit</a>
         </div>
     </div>
 </nav>
@@ -324,7 +324,7 @@
                 <div style="margin-top:48px;padding:36px;background:linear-gradient(135deg,rgba(99,102,241,0.12),rgba(168,85,247,0.06));border:1px solid rgba(99,102,241,0.2);border-radius:16px;text-align:center;">
                     <h3 style="color:white;margin:0 0 10px;">Prêt à déployer votre premier agent IA pro ?</h3>
                     <p style="color:#94a3b8;font-size:15px;margin:0 auto 20px;max-width:480px;">Audit gratuit de 30 minutes. On évalue votre cas, on vous dit ce qui fait sens — sans engagement.</p>
-                    <a href="/agence#audit" style="display:inline-flex;align-items:center;gap:8px;padding:14px 28px;background:linear-gradient(90deg,#6366f1,#a855f7);color:white;font-weight:700;border-radius:12px;text-decoration:none;font-size:15px;">
+                    <a href="/#contact" style="display:inline-flex;align-items:center;gap:8px;padding:14px 28px;background:linear-gradient(90deg,#6366f1,#a855f7);color:white;font-weight:700;border-radius:12px;text-decoration:none;font-size:15px;">
                         <i class="fas fa-calendar-check"></i> Réserver mon audit gratuit
                     </a>
                 </div>
@@ -335,7 +335,7 @@
                 <div class="sidebar-cta">
                     <h4>Audit gratuit 30 min</h4>
                     <p>On analyse votre cas et on vous propose les agents IA pro les plus adaptés à votre secteur.</p>
-                    <a href="/agence#audit"><i class="fas fa-calendar-check" style="margin-right:6px;"></i>Réserver maintenant</a>
+                    <a href="/#contact"><i class="fas fa-calendar-check" style="margin-right:6px;"></i>Réserver maintenant</a>
                 </div>
                 <div class="toc">
                     <h4>Sommaire</h4>
@@ -405,7 +405,7 @@
     </div>
 </footer>
 
-<a href="https://wa.me/41799394222" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="https://wa.me/33659784936" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 
 <script>
 (function(){
@@ -418,5 +418,6 @@
 </script>
 
 <div class="cookie-banner" id="cookieBanner"><div class="cookie-content"><p>🍪 Ce site utilise des cookies pour analyser le trafic. <a href="/confidentialite" style="color:var(--primary-light);">Politique de confidentialité</a>.</p><div class="cookie-actions"><button class="cookie-btn cookie-accept" id="cookieAccept">Accepter</button><button class="cookie-btn cookie-decline" id="cookieDecline">Refuser</button></div></div></div>
+<script defer src="/js/ai-consent-fallback-20261127.js"></script>
 </body>
 </html>

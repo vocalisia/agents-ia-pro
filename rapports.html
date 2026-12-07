@@ -5,8 +5,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   window.gtag = gtag;
-  var _c = (typeof localStorage !== 'undefined') ? localStorage.getItem('ai_cookies') : null;
-  gtag('consent', 'default', { analytics_storage: _c === 'rejected' ? 'denied' : 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  var _c = null; try { _c = localStorage.getItem('ai_cookies'); } catch (_) {}
+  gtag('consent', 'default', { analytics_storage: _c === 'accepted' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
   (function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B5627RD3TF';document.head.appendChild(s);})();
   gtag('js', new Date());
   gtag('config', 'G-B5627RD3TF');
@@ -21,14 +21,22 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
     <link rel="canonical" href="https://agents-ia.pro/rapports">
-    <link rel="alternate" hreflang="fr" href="/#contact">
-    <link rel="alternate" hreflang="en" href="/en#contact">
-    <link rel="alternate" hreflang="de" href="/de#contact">
-    <link rel="alternate" hreflang="nl" href="/nl#contact">
-    <link rel="alternate" hreflang="x-default" href="/#contact">
-    <link rel="alternate" hreflang="es" href="/es">
-    <link rel="alternate" hreflang="it" href="/it">
-    <link rel="alternate" hreflang="pt" href="/pt">
+    <link rel="alternate" hreflang="fr" href="https://agents-ia.pro/rapports">
+    <link rel="alternate" hreflang="en" href="https://agents-ia.pro/en/rapports">
+    <link rel="alternate" hreflang="de" href="https://agents-ia.pro/de/rapports">
+    <link rel="alternate" hreflang="es" href="https://agents-ia.pro/es/rapports">
+    <link rel="alternate" hreflang="it" href="https://agents-ia.pro/it/rapports">
+    <link rel="alternate" hreflang="nl" href="https://agents-ia.pro/nl/rapports">
+    <link rel="alternate" hreflang="pt" href="https://agents-ia.pro/pt/rapports">
+    <link rel="alternate" hreflang="x-default" href="https://agents-ia.pro/rapports">
+    
+    
+    
+    
+    
+    
+    
+    
 
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Rapports sectoriels IA 2026","url":"https://agents-ia.pro/rapports","publisher":{"@id":"https://agents-ia.pro/#organization"},"hasPart":[{"@type":"DigitalDocument","name":"État de l'IA dans l'assurance FR 2026","url":"https://agents-ia.pro/rapports#assurance"},{"@type":"DigitalDocument","name":"Benchmark 50 agents vocaux IA","url":"https://agents-ia.pro/rapports#voice"},{"@type":"DigitalDocument","name":"RGPD & AI Act : guide conformité PME 2026","url":"https://agents-ia.pro/rapports#rgpd"}]}</script>
 
@@ -67,7 +75,7 @@
             <a href="/#explorer" class="nav-link">Explorer</a>
             <a href="/categories" class="nav-link">Catégories</a>
             <a href="/blog" class="nav-link">Blog</a>
-            <a href="/#contact" class="nav-link" aria-current="page">Rapports</a>
+            <a href="/rapports" class="nav-link" aria-current="page">Rapports</a>
             <a href="/a-propos" class="nav-link">À propos</a>
         </div>
         <div class="nav-actions">
@@ -89,7 +97,7 @@
                         Données terrain, benchmarks tarifaires, ROI vérifiés. Pour dirigeants, consultants et équipes innovation qui doivent <strong style="color:white;">arbitrer vite</strong>.
                     </p>
                     <div style="display:flex; gap:8px; flex-wrap:wrap; font-size:13px;">
-                        <span style="padding:6px 12px; background:rgba(16,185,129,0.15); color:#6ee7b7; border-radius:999px;">✅ 87 pages PDF</span>
+                        <span style="padding:6px 12px; background:rgba(16,185,129,0.15); color:#6ee7b7; border-radius:999px;">✅ 39 pages PDF</span>
                         <span style="padding:6px 12px; background:rgba(99,102,241,0.15); color:#a5b4fc; border-radius:999px;">📊 42 graphiques</span>
                         <span style="padding:6px 12px; background:rgba(168,85,247,0.15); color:#d8b4fe; border-radius:999px;">🔒 Données exclusives</span>
                     </div>
@@ -153,7 +161,7 @@
                 <div class="report-body">
                     <span style="display:inline-block; padding:3px 10px; background:rgba(99,102,241,0.2); color:var(--primary-light); border-radius:999px; font-size:11px; font-weight:600;">NOUVEAU · AVRIL 2026</span>
                     <h3 style="margin-top:8px;">État de l'IA dans l'assurance France 2026</h3>
-                    <div class="meta"><span>📄 87 pages PDF</span><span>🔢 42 graphiques</span><span>📅 Avril 2026</span></div>
+                    <div class="meta"><span>📄 39 pages PDF</span><span>🔢 42 graphiques</span><span>📅 Avril 2026</span></div>
                     <p>Analyse exhaustive de l'adoption IA chez 120 assureurs et courtiers français, sur 18 mois de déploiement terrain.</p>
                     <ul>
                         <li>Benchmark 15 agents vocaux sinistre (latence, précision, conformité LCB-FT)</li>
@@ -175,7 +183,7 @@
                 <div class="report-body">
                     <span style="display:inline-block; padding:3px 10px; background:rgba(99,102,241,0.2); color:var(--primary-light); border-radius:999px; font-size:11px; font-weight:600;">BENCHMARK</span>
                     <h3 style="margin-top:8px;">Benchmark 50 agents vocaux IA — édition 2026 Q2</h3>
-                    <div class="meta"><span>📄 64 pages PDF</span><span>🔢 28 graphiques</span><span>📅 Avril 2026</span></div>
+                    <div class="meta"><span>📄 26 pages PDF</span><span>🔢 28 graphiques</span><span>📅 Avril 2026</span></div>
                     <p>Le comparatif le plus complet du marché francophone : Vapi, Bland, Retell, Vocalis, ElevenLabs Agents, Synthflow, PlayHT, et 43 autres.</p>
                     <ul>
                         <li>Tests identiques sur 30 scénarios business PME</li>
@@ -197,7 +205,7 @@
                 <div class="report-body">
                     <span style="display:inline-block; padding:3px 10px; background:rgba(99,102,241,0.2); color:var(--primary-light); border-radius:999px; font-size:11px; font-weight:600;">CONFORMITÉ</span>
                     <h3 style="margin-top:8px;">RGPD & AI Act : guide conformité PME 2026</h3>
-                    <div class="meta"><span>📄 52 pages PDF</span><span>📋 3 templates</span><span>📅 Avril 2026</span></div>
+                    <div class="meta"><span>📄 36 pages PDF</span><span>📋 3 templates</span><span>📅 Avril 2026</span></div>
                     <p>Le guide terrain pour déployer un agent IA conforme CNIL + AI Act européen (applicable 2 août 2026). Templates inclus.</p>
                     <ul>
                         <li>Checklist CNIL mise à jour 2026 (47 points)</li>
@@ -267,7 +275,7 @@
                 <a href="/a-propos">À propos</a>
                 <a href="/editeurs">Éditeurs</a>
                 <a href="/newsletter">Newsletter</a>
-                <a href="/#contact">Rapports B2B</a>
+                <a href="/rapports">Rapports B2B</a>
                 <a href="/submit">Soumettre un agent</a>
             </div>
         </div>
@@ -282,7 +290,7 @@
     </div>
 </footer>
 
-<a href="https://wa.me/41799394222" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="https://wa.me/33659784936" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 <div class="cookie-banner" id="cookieBanner"><div class="cookie-content"><p>🍪 Ce site utilise des cookies. <a href="/confidentialite" style="color:var(--primary-light);">Politique de confidentialité</a>.</p><div class="cookie-actions"><button class="cookie-btn cookie-accept" id="cookieAccept">Accepter</button><button class="cookie-btn cookie-decline" id="cookieDecline">Refuser</button></div></div></div>
 <script src="js/app.js"></script>
 <script src="/js/stripe-geo.js"></script>

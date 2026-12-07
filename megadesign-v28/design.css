@@ -1,0 +1,24 @@
+/* v28: scoped to three explicitly marked native component roots. */
+.v28-sectors .sect-card{display:grid;grid-template-columns:54px minmax(0,1fr) 24px;grid-template-rows:auto auto;align-items:center;text-align:left;gap:4px 14px;padding:24px 20px;border:1px solid #ad7e4652;border-radius:14px;background:linear-gradient(120deg,#ad7e4610,transparent 70%);min-width:0;transition:background .22s,border-color .22s,transform .22s;position:relative}
+.v28-sectors .sect-card .icon{grid-row:1/3;grid-column:1;display:grid;place-items:center;width:54px;height:54px;margin:0;border:1px solid #ad7e465c;border-radius:13px;background:#ad7e461a;font-size:26px}
+.v28-sectors .sect-card h4{grid-column:2;grid-row:1;margin:0;font-size:16px}
+.v28-sectors .sect-card p{grid-column:2;grid-row:2;margin:0;font-size:13px;line-height:1.5}
+.v28-sectors .sect-card::after{content:'↗';grid-column:3;grid-row:1/3;color:#d9ad74;font-size:24px;transition:transform .22s}
+.v28-sectors .sect-card:is(:hover,:focus-visible){background:#ad7e462b;border-color:#d9ad74;transform:translateY(-3px)}
+.v28-sectors .sect-card:is(:hover,:focus-visible)::after{transform:translate(2px,-2px)}
+.v28-sectors .sect-card:focus-visible{outline:2px solid #d9ad74;outline-offset:4px}
+.v28-filters{display:inline-flex!important;position:relative;padding:7px!important;gap:6px!important;background:#17152d!important;border:1px solid #a99bfb55;border-radius:16px!important;isolation:isolate;max-width:100%;box-sizing:border-box}
+.v28-filters .filter-btn{min-height:48px;border:0!important;background:transparent!important;padding:10px 20px!important;position:relative;z-index:1;border-radius:10px!important;white-space:nowrap;font-weight:650}
+.v28-filters .filter-btn.active{color:#fff!important}
+.v28-filter-marker{position:absolute;z-index:0;left:0;top:0;border-radius:10px;background:linear-gradient(120deg,#6c5ce7,#9160dd);pointer-events:none;box-shadow:inset 0 1px #ffffff55}
+.v28-filters .filter-btn:focus-visible{outline:2px solid #c8bfff;outline-offset:2px}
+.v28-categories{isolation:isolate}
+.v28-categories>button{position:relative;min-height:48px!important;border:1px solid #243947!important;border-radius:12px!important;background:#0d1925!important;color:#b3c4d3!important;padding:11px 12px!important;transition:background .2s,border-color .2s;gap:10px!important;overflow:visible!important}
+.v28-categories>button span{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;font-size:13px!important;min-width:0}
+.v28-categories>button.bg-wa{background:#14392e!important;color:#effff7!important;border-color:#1bd675!important;box-shadow:inset 4px 0 #1bd675!important}
+.v28-categories>button.bg-wa::after{display:none!important}
+.v28-categories>button.bg-wa svg{color:#20db7b}
+.v28-categories>button:is(:hover,:focus-visible){border-color:#20db7b!important;background:#153129!important}
+.v28-categories>button:focus-visible{outline:2px solid #80efb2;outline-offset:3px}
+@media(max-width:600px){.v28-sectors .sect-card{grid-template-columns:42px minmax(0,1fr) 18px;padding:18px 14px;gap:4px 11px}.v28-sectors .sect-card .icon{width:42px;height:46px;font-size:23px}.v28-filters .filter-btn{padding:10px 12px!important;font-size:12px}.v28-categories>button{min-height:48px!important}}
+@media(prefers-reduced-motion:reduce){.v28-sectors .sect-card,.v28-sectors .sect-card::after,.v28-filters .filter-btn,.v28-filter-marker,.v28-categories>button{transition:none!important}.v28-sectors .sect-card,.v28-sectors .sect-card::after{transform:none!important}}

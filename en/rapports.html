@@ -5,8 +5,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   window.gtag = gtag;
-  var _c = (typeof localStorage !== 'undefined') ? localStorage.getItem('ai_cookies') : null;
-  gtag('consent', 'default', { analytics_storage: _c === 'rejected' ? 'denied' : 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  var _c = null; try { _c = localStorage.getItem('ai_cookies'); } catch (_) {}
+  gtag('consent', 'default', { analytics_storage: _c === 'accepted' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
   (function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B5627RD3TF';document.head.appendChild(s);})();
   gtag('js', new Date());
   gtag('config', 'G-B5627RD3TF');
@@ -21,18 +21,26 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
     <link rel="canonical" href="https://agents-ia.pro/en/rapports">
-    <link rel="alternate" hreflang="fr" href="/#contact">
-    <link rel="alternate" hreflang="en" href="/en#contact">
-    <link rel="alternate" hreflang="de" href="/de#contact">
-    <link rel="alternate" hreflang="nl" href="/nl#contact">
-    <link rel="alternate" hreflang="x-default" href="/#contact">
-    <link rel="alternate" hreflang="fr" href="/#contact">
-    <link rel="alternate" hreflang="en" href="/en#contact">
-    <link rel="alternate" hreflang="de" href="/de#contact">
-    <link rel="alternate" hreflang="nl" href="/nl#contact">
-    <link rel="alternate" hreflang="x-default" href="/#contact">
+    <link rel="alternate" hreflang="fr" href="https://agents-ia.pro/rapports">
+    <link rel="alternate" hreflang="en" href="https://agents-ia.pro/en/rapports">
+    <link rel="alternate" hreflang="de" href="https://agents-ia.pro/de/rapports">
+    <link rel="alternate" hreflang="es" href="https://agents-ia.pro/es/rapports">
+    <link rel="alternate" hreflang="it" href="https://agents-ia.pro/it/rapports">
+    <link rel="alternate" hreflang="nl" href="https://agents-ia.pro/nl/rapports">
+    <link rel="alternate" hreflang="pt" href="https://agents-ia.pro/pt/rapports">
+    <link rel="alternate" hreflang="x-default" href="https://agents-ia.pro/rapports">
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI Industry Reports 2026","url":"https://agents-ia.pro/rapports","publisher":{"@id":"https://agents-ia.pro/#organization"},"hasPart":[{"@type":"DigitalDocument","name":"State of AI in Insurance FR 2026","url":"https://agents-ia.pro/rapports#assurance"},{"@type":"DigitalDocument","name":"Benchmark 50 Voice AI Agents","url":"https://agents-ia.pro/rapports#voice"},{"@type":"DigitalDocument","name":"GDPR & AI Act: SME Compliance Guide 2026","url":"https://agents-ia.pro/rapports#rgpd"}],"inLanguage":"en"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI Industry Reports 2026","url":"https://agents-ia.pro/en/rapports","publisher":{"@id":"https://agents-ia.pro/#organization"},"hasPart":[{"@type":"DigitalDocument","name":"State of AI in Insurance FR 2026","url":"https://agents-ia.pro/en/rapports#assurance"},{"@type":"DigitalDocument","name":"Benchmark 50 Voice AI Agents","url":"https://agents-ia.pro/en/rapports#voice"},{"@type":"DigitalDocument","name":"GDPR & AI Act: SME Compliance Guide 2026","url":"https://agents-ia.pro/en/rapports#rgpd"}],"inLanguage":"en"}</script>
 
     <style>
         .report-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 20px; padding: 32px; margin-bottom: 24px; display: grid; grid-template-columns: 200px 1fr; gap: 32px; align-items: center; }
@@ -69,7 +77,7 @@
             <a href="/en#explorer" class="nav-link">Explore</a>
             <a href="/categories" class="nav-link">Categories</a>
             <a href="/blog" class="nav-link">Blog</a>
-            <a href="/en#contact" class="nav-link" aria-current="page">Reports</a>
+            <a href="/en/rapports" class="nav-link" aria-current="page">Reports</a>
             <a href="/a-propos" class="nav-link">About</a>
         </div>
         <div class="nav-actions">
@@ -91,7 +99,7 @@
                         Field data, benchmark data, verified ROI. For executives, consultants, and innovation teams who need to <strong style="color:white;">make fast decisions</strong>.
                     </p>
                     <div style="display:flex; gap:8px; flex-wrap:wrap; font-size:13px;">
-                        <span style="padding:6px 12px; background:rgba(16,185,129,0.15); color:#6ee7b7; border-radius:999px;">✅ 87-page PDF</span>
+                        <span style="padding:6px 12px; background:rgba(16,185,129,0.15); color:#6ee7b7; border-radius:999px;">✅ 39-page PDF</span>
                         <span style="padding:6px 12px; background:rgba(99,102,241,0.15); color:#a5b4fc; border-radius:999px;">📊 42 charts</span>
                         <span style="padding:6px 12px; background:rgba(168,85,247,0.15); color:#d8b4fe; border-radius:999px;">🔒 Exclusive data</span>
                     </div>
@@ -155,7 +163,7 @@
                 <div class="report-body">
                     <span style="display:inline-block; padding:3px 10px; background:rgba(99,102,241,0.2); color:var(--primary-light); border-radius:999px; font-size:11px; font-weight:600;">NEW · APRIL 2026</span>
                     <h3 style="margin-top:8px;">State of AI in Insurance France 2026</h3>
-                    <div class="meta"><span>📄 87-page PDF</span><span>🔢 42 charts</span><span>📅 April 2026</span></div>
+                    <div class="meta"><span>📄 39-page PDF</span><span>🔢 42 charts</span><span>📅 April 2026</span></div>
                     <p>Comprehensive analysis of AI adoption by 120 French insurers and brokers, based on 18 months of field deployment.</p>
                     <ul>
                         <li>Benchmark of 15 claims voice agents (latency, accuracy, LCB-FT compliance)</li>
@@ -176,7 +184,7 @@
                 <div class="report-body">
                     <span style="display:inline-block; padding:3px 10px; background:rgba(99,102,241,0.2); color:var(--primary-light); border-radius:999px; font-size:11px; font-weight:600;">BENCHMARK</span>
                     <h3 style="margin-top:8px;">Benchmark: 50 Voice AI Agents — 2026 Q2 Edition</h3>
-                    <div class="meta"><span>📄 64-page PDF</span><span>🔢 28 charts</span><span>📅 April 2026</span></div>
+                    <div class="meta"><span>📄 26-page PDF</span><span>🔢 28 charts</span><span>📅 April 2026</span></div>
                     <p>The most comprehensive comparison in the French-speaking market: Vapi, Bland, Retell, Vocalis, ElevenLabs Agents, Synthflow, PlayHT, and 43 more.</p>
                     <ul>
                         <li>Identical tests on 30 SME business scenarios</li>
@@ -197,7 +205,7 @@
                 <div class="report-body">
                     <span style="display:inline-block; padding:3px 10px; background:rgba(99,102,241,0.2); color:var(--primary-light); border-radius:999px; font-size:11px; font-weight:600;">COMPLIANCE</span>
                     <h3 style="margin-top:8px;">GDPR & AI Act: SME Compliance Guide 2026</h3>
-                    <div class="meta"><span>📄 52-page PDF</span><span>📋 3 templates</span><span>📅 April 2026</span></div>
+                    <div class="meta"><span>📄 36-page PDF</span><span>📋 3 templates</span><span>📅 April 2026</span></div>
                     <p>The practical guide to deploying a CNIL + European AI Act compliant AI agent (effective August 2, 2026). Templates included.</p>
                     <ul>
                         <li>CNIL checklist updated for 2026 (47 points)</li>
@@ -262,7 +270,7 @@
                 <a href="/a-propos">About</a>
                 <a href="/en/editeurs">Vendors</a>
                 <a href="/en/newsletter">Newsletter</a>
-                <a href="/en#contact">B2B Reports</a>
+                <a href="/en/rapports">B2B Reports</a>
                 <a href="/submit">Submit an agent</a>
             </div>
         </div>
@@ -277,7 +285,7 @@
     </div>
 </footer>
 
-<a href="https://wa.me/41799394222" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="https://wa.me/33659784936" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 <div class="cookie-banner" id="cookieBanner"><div class="cookie-content"><p>🍪 This site uses cookies. <a href="/confidentialite" style="color:var(--primary-light);">Privacy Policy</a>.</p><div class="cookie-actions"><button class="cookie-btn cookie-accept" id="cookieAccept">Accept</button><button class="cookie-btn cookie-decline" id="cookieDecline">Decline</button></div></div></div>
 <script src="../js/app.js"></script>
 </body>

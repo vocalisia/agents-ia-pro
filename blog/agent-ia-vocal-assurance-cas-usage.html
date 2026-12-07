@@ -5,8 +5,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   window.gtag = gtag;
-  var _c = (typeof localStorage !== 'undefined') ? localStorage.getItem('ai_cookies') : null;
-  gtag('consent', 'default', { analytics_storage: _c === 'rejected' ? 'denied' : 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  var _c = null; try { _c = localStorage.getItem('ai_cookies'); } catch (_) {}
+  gtag('consent', 'default', { analytics_storage: _c === 'accepted' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
   (function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B5627RD3TF';document.head.appendChild(s);})();
   gtag('js', new Date());
   gtag('config', 'G-B5627RD3TF');
@@ -23,11 +23,11 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
     <link rel="canonical" href="https://agents-ia.pro/blog/agent-ia-vocal-assurance-cas-usage">
-    <link rel="alternate" hreflang="fr" href="/blog/agent-ia-vocal-assurance-cas-usage">
-    <link rel="alternate" hreflang="en" href="/en/blog/agent-ia-vocal-assurance-cas-usage">
-    <link rel="alternate" hreflang="de" href="/de/blog/agent-ia-vocal-assurance-cas-usage">
-    <link rel="alternate" hreflang="nl" href="/nl/blog/agent-ia-vocal-assurance-cas-usage">
-    <link rel="alternate" hreflang="x-default" href="/blog/agent-ia-vocal-assurance-cas-usage">
+    <link rel="alternate" hreflang="fr" href="https://agents-ia.pro/blog/agent-ia-vocal-assurance-cas-usage">
+    <link rel="alternate" hreflang="en" href="https://agents-ia.pro/en/blog/agent-ia-vocal-assurance-cas-usage">
+    <link rel="alternate" hreflang="de" href="https://agents-ia.pro/de/blog/agent-ia-vocal-assurance-cas-usage">
+    <link rel="alternate" hreflang="nl" href="https://agents-ia.pro/nl/blog/agent-ia-vocal-assurance-cas-usage">
+    <link rel="alternate" hreflang="x-default" href="https://agents-ia.pro/blog/agent-ia-vocal-assurance-cas-usage">
 
     <!-- Open Graph -->
     <meta property="og:type" content="article">
@@ -102,7 +102,7 @@
                 <span><i class="fas fa-clock"></i> 8 min de lecture</span>
             </div>
 
-            <p>En 2026, le secteur de l’assurance fait face à une double pression : <strong>optimiser sa rentabilité</strong> et répondre à des exigences réglementaires de plus en plus strictes (notamment LCB-FT et RGPD). Les agents vocaux IA, jusqu’ici expérimentés sur des cas d’usage simples, sont désormais capables de traiter en autonomie jusqu’à <strong>30 % des interactions clients</strong> (source : Stanford AI Index 2025), avec un taux de satisfaction supérieur à 85 % (étude CNIL, 2025). Mais quels sont les véritables cas d’usage rentables ? Quelles tâches automatiser pour un retour sur investissement avéré, sans exposer l’assureur à des risques de conformité ? Voici 7 scénarios concrets, chiffrés, qui transforment la relation client et la gestion opérationnelle chez les assureurs en 2026.</p>
+            <p>En 2026, le secteur de l’assurance fait face à une double pression : <strong>optimiser sa rentabilité</strong> et répondre à des exigences réglementaires de plus en plus strictes (notamment LCB-FT et RGPD). Les agents vocaux IA, jusqu’ici expérimentés sur des cas d’usage simples, sont désormais capables de traiter en autonomie jusqu’à <strong>30 % des interactions clients</strong> (source : Stanford AI Index 2025). Mais quels sont les véritables cas d’usage rentables ? Quelles tâches automatiser pour un retour sur investissement avéré, sans exposer l’assureur à des risques de conformité ? Voici 7 scénarios concrets, chiffrés, qui transforment la relation client et la gestion opérationnelle chez les assureurs en 2026.</p>
 
 <h2>Déclaration de sinistre automatisée : gain de temps et conformité</h2>
 <p>La déclaration de sinistre est un processus critique pour la satisfaction client, mais aussi une source majeure de coûts pour l’assureur. En 2026, les agents IA vocaux spécialisés (voir Vocalis.pro) traitent la première déclaration en autonomie dans 72 % des cas pour l’assurance automobile et habitation. Ce taux était inférieur à 40 % en 2024.</p>
@@ -146,7 +146,7 @@
 <ul>
   <li>Jusqu’à <strong>34 % de recouvrement supplémentaire</strong> sur la tranche 0-30 jours (données Generali, 2025).</li>
   <li>Suppression de 80 % des tâches de relance manuelle pour les équipes back-office.</li>
-  <li>Respect strict des horaires d’appel et consentement automatisé (CNIL, 2025).</li>
+  <li>Respect strict des horaires d’appel et consentement automatisé.</li>
 </ul>
 
 <h3>Comparatif avant/après agent IA vocal</h3>
@@ -382,7 +382,7 @@
     </div>
 </footer>
 
-<a href="https://wa.me/41799394222" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="https://wa.me/33659784936" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 <div class="cookie-banner" id="cookieBanner"><div class="cookie-content"><p>🍪 Ce site utilise des cookies. <a href="/confidentialite" style="color:var(--primary-light);">Politique de confidentialité</a>.</p><div class="cookie-actions"><button class="cookie-btn cookie-accept" id="cookieAccept">Accepter</button><button class="cookie-btn cookie-decline" id="cookieDecline">Refuser</button></div></div></div>
 <script src="../js/app.js"></script>
 </body>

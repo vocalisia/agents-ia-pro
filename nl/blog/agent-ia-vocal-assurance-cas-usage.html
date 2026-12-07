@@ -5,8 +5,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   window.gtag = gtag;
-  var _c = (typeof localStorage !== 'undefined') ? localStorage.getItem('ai_cookies') : null;
-  gtag('consent', 'default', { analytics_storage: _c === 'rejected' ? 'denied' : 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  var _c = null; try { _c = localStorage.getItem('ai_cookies'); } catch (_) {}
+  gtag('consent', 'default', { analytics_storage: _c === 'accepted' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
   (function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B5627RD3TF';document.head.appendChild(s);})();
   gtag('js', new Date());
   gtag('config', 'G-B5627RD3TF');
@@ -23,11 +23,11 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
     <link rel="canonical" href="https://agents-ia.pro/nl/blog/agent-ia-vocal-assurance-cas-usage">
-    <link rel="alternate" hreflang="fr" href="/blog/agent-ia-vocal-assurance-cas-usage">
-    <link rel="alternate" hreflang="en" href="/en/blog/agent-ia-vocal-assurance-cas-usage">
-    <link rel="alternate" hreflang="de" href="/de/blog/agent-ia-vocal-assurance-cas-usage">
-    <link rel="alternate" hreflang="nl" href="/nl/blog/agent-ia-vocal-assurance-cas-usage">
-    <link rel="alternate" hreflang="x-default" href="/blog/agent-ia-vocal-assurance-cas-usage">
+    <link rel="alternate" hreflang="fr" href="https://agents-ia.pro/blog/agent-ia-vocal-assurance-cas-usage">
+    <link rel="alternate" hreflang="en" href="https://agents-ia.pro/en/blog/agent-ia-vocal-assurance-cas-usage">
+    <link rel="alternate" hreflang="de" href="https://agents-ia.pro/de/blog/agent-ia-vocal-assurance-cas-usage">
+    <link rel="alternate" hreflang="nl" href="https://agents-ia.pro/nl/blog/agent-ia-vocal-assurance-cas-usage">
+    <link rel="alternate" hreflang="x-default" href="https://agents-ia.pro/blog/agent-ia-vocal-assurance-cas-usage">
 
     <!-- Open Graph -->
     <meta property="og:type" content="article">
@@ -102,7 +102,7 @@
                 <span><i class="fas fa-clock"></i> 8 minuten leestijd</span>
             </div>
 
-            <p>In 2026 staat de verzekeringssector onder dubbele druk: <strong>winstgevendheid optimaliseren</strong> en voldoen aan steeds strengere regelgeving (waaronder LCB-FT en GDPR). Vocale IA-agents, tot nu toe getest op eenvoudige use cases, kunnen nu autonoom tot <strong>30% van de klantinteracties</strong> afhandelen (bron: Stanford AI Index 2025), met een klanttevredenheid van meer dan 85% (CNIL-onderzoek, 2025). Maar wat zijn de écht winstgevende use cases? Welke taken automatiseert u voor een bewezen ROI, zonder compliance-risico’s? Hier vindt u 7 concrete, cijfermatige scenario’s die de klantrelatie en operationele processen bij verzekeraars in 2026 transformeren.</p>
+            <p>In 2026 staat de verzekeringssector onder dubbele druk: <strong>winstgevendheid optimaliseren</strong> en voldoen aan steeds strengere regelgeving (waaronder LCB-FT en GDPR). Vocale IA-agents, tot nu toe getest op eenvoudige use cases, kunnen nu autonoom tot <strong>30% van de klantinteracties</strong> afhandelen (bron: Stanford AI Index 2025). Maar wat zijn de écht winstgevende use cases? Welke taken automatiseert u voor een bewezen ROI, zonder compliance-risico’s? Hier vindt u 7 concrete, cijfermatige scenario’s die de klantrelatie en operationele processen bij verzekeraars in 2026 transformeren.</p>
 
 <h2>Geautomatiseerde schadeaangifte: tijdswinst en compliance</h2>
 <p>Schadeaangifte is cruciaal voor klanttevredenheid, maar ook een grote kostenpost voor de verzekeraar. In 2026 verwerken gespecialiseerde vocale IA-agents (zie Vocalis.pro) de eerste aangifte autonoom in 72% van de gevallen voor auto- en woonverzekeringen. Dit percentage lag onder 40% in 2024.</p>
@@ -146,7 +146,7 @@
 <ul>
   <li>Tot <strong>34% extra incasso</strong> binnen de 0-30 dagen (gegevens Generali, 2025).</li>
   <li>80% minder handmatige opvolgingstaken voor backoffice-teams.</li>
-  <li>Strikte naleving van beluren en geautomatiseerde toestemming (CNIL, 2025).</li>
+  <li>Strikte naleving van beluren en geautomatiseerde toestemming.</li>
 </ul>
 
 <h3>Vergelijking voor/na vocale IA-agent</h3>
@@ -369,7 +369,7 @@
     </div>
 </footer>
 
-<a href="https://wa.me/41799394222" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="https://wa.me/33659784936" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 <div class="cookie-banner" id="cookieBanner"><div class="cookie-content"><p>🍪 Deze site gebruikt cookies. <a href="/confidentialite" style="color:var(--primary-light);">Privacybeleid</a>.</p><div class="cookie-actions"><button class="cookie-btn cookie-accept" id="cookieAccept">Accepteren</button><button class="cookie-btn cookie-decline" id="cookieDecline">Weigeren</button></div></div></div>
 <script src="../../js/app.js"></script>
 </body>

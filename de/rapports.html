@@ -5,8 +5,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   window.gtag = gtag;
-  var _c = (typeof localStorage !== 'undefined') ? localStorage.getItem('ai_cookies') : null;
-  gtag('consent', 'default', { analytics_storage: _c === 'rejected' ? 'denied' : 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  var _c = null; try { _c = localStorage.getItem('ai_cookies'); } catch (_) {}
+  gtag('consent', 'default', { analytics_storage: _c === 'accepted' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
   (function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B5627RD3TF';document.head.appendChild(s);})();
   gtag('js', new Date());
   gtag('config', 'G-B5627RD3TF');
@@ -21,18 +21,26 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
     <link rel="canonical" href="https://agents-ia.pro/de/rapports">
-    <link rel="alternate" hreflang="fr" href="/#contact">
-    <link rel="alternate" hreflang="en" href="/en#contact">
-    <link rel="alternate" hreflang="de" href="/de#contact">
-    <link rel="alternate" hreflang="nl" href="/nl#contact">
-    <link rel="alternate" hreflang="x-default" href="/#contact">
-    <link rel="alternate" hreflang="fr" href="/#contact">
-    <link rel="alternate" hreflang="en" href="/en#contact">
-    <link rel="alternate" hreflang="de" href="/de#contact">
-    <link rel="alternate" hreflang="nl" href="/nl#contact">
-    <link rel="alternate" hreflang="x-default" href="/#contact">
+    <link rel="alternate" hreflang="fr" href="https://agents-ia.pro/rapports">
+    <link rel="alternate" hreflang="en" href="https://agents-ia.pro/en/rapports">
+    <link rel="alternate" hreflang="de" href="https://agents-ia.pro/de/rapports">
+    <link rel="alternate" hreflang="es" href="https://agents-ia.pro/es/rapports">
+    <link rel="alternate" hreflang="it" href="https://agents-ia.pro/it/rapports">
+    <link rel="alternate" hreflang="nl" href="https://agents-ia.pro/nl/rapports">
+    <link rel="alternate" hreflang="pt" href="https://agents-ia.pro/pt/rapports">
+    <link rel="alternate" hreflang="x-default" href="https://agents-ia.pro/rapports">
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"KI-Branchenreports 2026","url":"https://agents-ia.pro/rapports","publisher":{"@id":"https://agents-ia.pro/#organization"},"hasPart":[{"@type":"DigitalDocument","name":"Status von KI in der Versicherung DE 2026","url":"https://agents-ia.pro/rapports#assurance"},{"@type":"DigitalDocument","name":"Benchmark 50 Voice-AI-Agenten","url":"https://agents-ia.pro/rapports#voice"},{"@type":"DigitalDocument","name":"RGPD & AI Act: Compliance-Leitfaden KMU 2026","url":"https://agents-ia.pro/rapports#rgpd"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"KI-Branchenreports 2026","url":"https://agents-ia.pro/de/rapports","publisher":{"@id":"https://agents-ia.pro/#organization"},"hasPart":[{"@type":"DigitalDocument","name":"Status von KI in der Versicherung DE 2026","url":"https://agents-ia.pro/de/rapports#assurance"},{"@type":"DigitalDocument","name":"Benchmark 50 Voice-AI-Agenten","url":"https://agents-ia.pro/de/rapports#voice"},{"@type":"DigitalDocument","name":"RGPD & AI Act: Compliance-Leitfaden KMU 2026","url":"https://agents-ia.pro/de/rapports#rgpd"}],"inLanguage":"de"}</script>
 
     <style>
         .report-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 20px; padding: 32px; margin-bottom: 24px; display: grid; grid-template-columns: 200px 1fr; gap: 32px; align-items: center; }
@@ -69,7 +77,7 @@
             <a href="/de#explorer" class="nav-link">Entdecken</a>
             <a href="/categories" class="nav-link">Kategorien</a>
             <a href="/blog" class="nav-link">Blog</a>
-            <a href="/de#contact" class="nav-link" aria-current="page">Reports</a>
+            <a href="/de/rapports" class="nav-link" aria-current="page">Reports</a>
             <a href="/a-propos" class="nav-link">Über uns</a>
         </div>
         <div class="nav-actions">
@@ -91,7 +99,7 @@
                         Praxisdaten, Preisbenchmarks, geprüfter ROI. Für Führungskräfte, Berater und Innovationsteams, die <strong style="color:white;">schnell entscheiden</strong> müssen.
                     </p>
                     <div style="display:flex; gap:8px; flex-wrap:wrap; font-size:13px;">
-                        <span style="padding:6px 12px; background:rgba(16,185,129,0.15); color:#6ee7b7; border-radius:999px;">✅ 87 Seiten PDF</span>
+                        <span style="padding:6px 12px; background:rgba(16,185,129,0.15); color:#6ee7b7; border-radius:999px;">✅ 39 Seiten PDF</span>
                         <span style="padding:6px 12px; background:rgba(99,102,241,0.15); color:#a5b4fc; border-radius:999px;">📊 42 Grafiken</span>
                         <span style="padding:6px 12px; background:rgba(168,85,247,0.15); color:#d8b4fe; border-radius:999px;">🔒 Exklusive Daten</span>
                     </div>
@@ -155,7 +163,7 @@
                 <div class="report-body">
                     <span style="display:inline-block; padding:3px 10px; background:rgba(99,102,241,0.2); color:var(--primary-light); border-radius:999px; font-size:11px; font-weight:600;">NEU · APRIL 2026</span>
                     <h3 style="margin-top:8px;">Status von KI in der Versicherung Frankreich 2026</h3>
-                    <div class="meta"><span>📄 87 Seiten PDF</span><span>🔢 42 Grafiken</span><span>📅 April 2026</span></div>
+                    <div class="meta"><span>📄 39 Seiten PDF</span><span>🔢 42 Grafiken</span><span>📅 April 2026</span></div>
                     <p>Umfassende Analyse der KI-Einführung bei 120 französischen Versicherern und Maklern über 18 Monate Praxiseinsatz.</p>
                     <ul>
                         <li>Benchmark von 15 Sprachagenten für Schadenfälle (Latenz, Genauigkeit, LCB-FT-Konformität)</li>
@@ -176,7 +184,7 @@
                 <div class="report-body">
                     <span style="display:inline-block; padding:3px 10px; background:rgba(99,102,241,0.2); color:var(--primary-light); border-radius:999px; font-size:11px; font-weight:600;">BENCHMARK</span>
                     <h3 style="margin-top:8px;">Benchmark 50 Voice-AI-Agenten — Ausgabe 2026 Q2</h3>
-                    <div class="meta"><span>📄 64 Seiten PDF</span><span>🔢 28 Grafiken</span><span>📅 April 2026</span></div>
+                    <div class="meta"><span>📄 26 Seiten PDF</span><span>🔢 28 Grafiken</span><span>📅 April 2026</span></div>
                     <p>Der umfassendste Vergleich im französischsprachigen Markt: Vapi, Bland, Retell, Vocalis, ElevenLabs Agents, Synthflow, PlayHT und 43 weitere.</p>
                     <ul>
                         <li>Identische Tests in 30 KMU-Business-Szenarien</li>
@@ -197,7 +205,7 @@
                 <div class="report-body">
                     <span style="display:inline-block; padding:3px 10px; background:rgba(99,102,241,0.2); color:var(--primary-light); border-radius:999px; font-size:11px; font-weight:600;">KONFORMITÄT</span>
                     <h3 style="margin-top:8px;">RGPD & AI Act: Compliance-Leitfaden KMU 2026</h3>
-                    <div class="meta"><span>📄 52 Seiten PDF</span><span>📋 3 Vorlagen</span><span>📅 April 2026</span></div>
+                    <div class="meta"><span>📄 36 Seiten PDF</span><span>📋 3 Vorlagen</span><span>📅 April 2026</span></div>
                     <p>Der Praxisleitfaden für den Einsatz eines KI-Agenten konform zu CNIL + AI Act (gültig ab 2. August 2026). Vorlagen inklusive.</p>
                     <ul>
                         <li>Aktualisierte CNIL-Checkliste 2026 (47 Punkte)</li>
@@ -262,7 +270,7 @@
                 <a href="/a-propos">Über uns</a>
                 <a href="/de/editeurs">Anbieter</a>
                 <a href="/de/newsletter">Newsletter</a>
-                <a href="/de#contact">B2B-Reports</a>
+                <a href="/de/rapports">B2B-Reports</a>
                 <a href="/submit">Agent einreichen</a>
             </div>
         </div>
@@ -277,7 +285,7 @@
     </div>
 </footer>
 
-<a href="https://wa.me/41799394222" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="https://wa.me/33659784936" class="whatsapp-widget" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 <div class="cookie-banner" id="cookieBanner"><div class="cookie-content"><p>🍪 Diese Website verwendet Cookies. <a href="/confidentialite" style="color:var(--primary-light);">Datenschutz</a>.</p><div class="cookie-actions"><button class="cookie-btn cookie-accept" id="cookieAccept">Akzeptieren</button><button class="cookie-btn cookie-decline" id="cookieDecline">Ablehnen</button></div></div></div>
 <script src="../js/app.js"></script>
 </body>

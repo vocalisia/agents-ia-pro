@@ -1,62 +1,27 @@
-const canonicalOrigin = 'https://agents-ia.pro';
-
-const agentTargets = new Map([
-  ['vocalis', '/vocalis-pro'],
-  ['design-ai', '/agent-design'],
-  ['chatbot-pro', '/agent-chatbot'],
-  ['seo-master', '/agent-seo'],
-  ['recruteur-ia', '/agent-rh'],
-  ['email-genius', '/agent-email'],
-  ['compta-bot', '/agent-finance'],
-]);
-
-const categoryTargets = new Map([
-  ['vocal', '/vocalis-pro'],
-  ['vente', '/agent-commercial'],
-  ['support', '/agent-support'],
-  ['marketing', '/agent-marketing'],
-  ['email', '/agent-email'],
-  ['seo', '/agent-seo'],
-  ['rh', '/agent-rh'],
-  ['finance', '/agent-finance'],
-  ['dev', '/agent-dev'],
-  ['design', '/agent-design'],
-  ['juridique', '/agent-juridique'],
-  ['custom', '/contact'],
-]);
-
-const directTargets = new Set([
-  '/vocalis-pro',
-  '/agent-design',
+const allowedTargets = new Set([
   '/agent-chatbot',
-  '/agent-seo',
-  '/agent-rh',
+  '/agent-commercial',
+  '/agent-design',
+  '/agent-dev',
   '/agent-email',
   '/agent-finance',
-  '/agent-commercial',
-  '/agent-support',
-  '/agent-marketing',
-  '/agent-dev',
   '/agent-juridique',
+  '/agent-marketing',
+  '/agent-rh',
+  '/agent-seo',
+  '/agent-support',
+  '/categories',
   '/contact',
+  '/vocalis-pro',
 ]);
 
 export default function handler(req, res) {
-  const requestUrl = new URL(req.url || '/', canonicalOrigin);
-  const source = requestUrl.searchParams.get('source');
-  let target = '/';
-
-  if (source === 'agent') {
-    target = agentTargets.get(requestUrl.searchParams.get('id')) || '/agent-chatbot';
-  } else if (source === 'categories') {
-    target = categoryTargets.get(requestUrl.searchParams.get('cat')) || '/categories';
-  } else if (source === 'target') {
-    const candidate = `/${requestUrl.searchParams.get('target') || ''}`;
-    target = directTargets.has(candidate) ? candidate : '/';
-  }
+  const host = req.headers.host || 'agents-ia.pro';
+  const url = new URL(req.url || '/', `https://${host}`);
+  const target = url.searchParams.get('target') || '/';
+  const location = allowedTargets.has(target) ? target : '/';
 
   res.statusCode = 301;
-  res.setHeader('Location', `${canonicalOrigin}${target}`);
-  res.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
+  res.setHeader('Location', location);
   res.end();
 }

@@ -424,48 +424,30 @@ function initFilters() {
 
 // ==================== FORMS ====================
 function initForms() {
-    const newsletterForm = document.getElementById('newsletterForm');
-    if (newsletterForm) {
-        newsletterForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            const btn = newsletterForm.querySelector('button');
-            btn.textContent = '✅ Inscrit !';
-            btn.style.background = '#00D68F';
-            setTimeout(() => {
-                btn.textContent = "S'abonner gratuitement";
-                btn.style.background = '';
-                newsletterForm.reset();
-            }, 3000);
-        });
-    }
-
-    const contactForm = document.getElementById('contactForm');
-    if (contactForm) {
-        contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            const btn = contactForm.querySelector('button');
-            btn.innerHTML = '✅ Demande envoyée !';
-            btn.style.background = '#00D68F';
-            setTimeout(() => {
-                btn.innerHTML = 'Réserver mon appel gratuit <i class="fas fa-calendar-check"></i>';
-                btn.style.background = '';
-                contactForm.reset();
-            }, 3000);
-        });
-    }
-
-    const submitForm = document.getElementById('submitAgentForm');
-    if (submitForm) {
-        submitForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            const btn = submitForm.querySelector('button[type="submit"]');
-            btn.innerHTML = '✅ Agent soumis avec succès !';
-            btn.style.background = '#00D68F';
-            setTimeout(() => {
-                btn.innerHTML = 'Soumettre mon agent <i class="fas fa-paper-plane"></i>';
-                btn.style.background = '';
-                submitForm.reset();
-            }, 3000);
+    for (const id of ['newsletterForm', 'contactForm', 'submitAgentForm', 'subscribe']) {
+        const form = document.getElementById(id);
+        if (!form) continue;
+        form.addEventListener('submit', async (event) => {
+            event.preventDefault();
+            if (!form.reportValidity()) return;
+            const button = form.querySelector('button[type="submit"], button');
+            if (button.disabled) return;
+            const original = button.innerHTML;
+            button.disabled = true;
+            button.textContent = 'Envoi…';
+            try {
+                const fields = Object.fromEntries(new FormData(form));
+                fields._form_type = id === 'contactForm' ? 'contact' : id === 'submitAgentForm' ? 'agent' : 'newsletter';
+                if (!fields.email) fields.email = form.querySelector('input[type="email"]').value;
+                const response = await fetch(fields._form_type === 'newsletter' ? '/api/forms' : '/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(fields) });
+                const result = await response.json();
+                if (!response.ok || !(result.success || result.ok)) throw new Error('Envoi refusé');
+                button.textContent = fields._form_type === 'newsletter' ? 'Inscription reçue' : 'Demande envoyée';
+                form.reset();
+            } catch {
+                button.innerHTML = original;
+                window.alert('L’envoi a échoué. Vos informations sont conservées ; veuillez réessayer.');
+            } finally { button.disabled = false; }
         });
     }
 }
@@ -495,24 +477,26 @@ function initCookieBanner() {
     const acceptBtn = document.getElementById('cookieAccept');
     const declineBtn = document.getElementById('cookieDecline');
 
-    if (!banner) return;
+    if (!banner || !acceptBtn || !declineBtn) return;
 
     // Migrate legacy 'declined' → 'rejected' and restore disable flag
-    const _existing = localStorage.getItem('ai_cookies');
+    let _existing = null;
+    try { _existing = localStorage.getItem('ai_cookies'); } catch (_) {}
     if (_existing === 'declined') {
-        localStorage.setItem('ai_cookies', 'rejected');
+        try { localStorage.setItem('ai_cookies', 'rejected'); } catch (_) {}
         window['ga-disable-G-B5627RD3TF'] = true;
         if (typeof gtag === 'function') {
             gtag('consent', 'update', { analytics_storage: 'denied' });
         }
     }
-    if (localStorage.getItem('ai_cookies')) {
+    if (_existing === 'accepted' || _existing === 'rejected' || _existing === 'declined') {
         banner.classList.add('hidden');
         return;
     }
 
     acceptBtn.addEventListener('click', () => {
-        localStorage.setItem('ai_cookies', 'accepted');
+        try { localStorage.setItem('ai_cookies', 'accepted'); } catch (_) {}
+        window['ga-disable-G-B5627RD3TF'] = false;
         banner.classList.add('hidden');
         if (typeof gtag === 'function') {
             gtag('consent', 'update', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
@@ -520,7 +504,7 @@ function initCookieBanner() {
     });
 
     declineBtn.addEventListener('click', () => {
-        localStorage.setItem('ai_cookies', 'rejected');
+        try { localStorage.setItem('ai_cookies', 'rejected'); } catch (_) {}
         banner.classList.add('hidden');
         window['ga-disable-G-B5627RD3TF'] = true;
         if (typeof gtag === 'function') {

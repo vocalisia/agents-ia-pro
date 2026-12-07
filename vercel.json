@@ -46,7 +46,8 @@
       ],
       "destination": "https://agents-ai.pro/:path*",
       "permanent": true
-    },    {
+    },
+    {
       "source": "/blog/ia-agentique-donnees-personnelles-pme",
       "destination": "/blog/agent-ia-rgpd-ai-act-pme-2026",
       "statusCode": 301
@@ -220,54 +221,6 @@
   "routes": [
     {
       "src": "/agent",
-      "dest": "/api/legacy-redirect?source=agent"
-    },
-    {
-      "src": "/(en|de|nl|es|it|pt)/agent",
-      "dest": "/api/legacy-redirect?source=agent"
-    },
-    {
-      "src": "/categories",
-      "has": [
-        {
-          "type": "query",
-          "key": "cat"
-        }
-      ],
-      "dest": "/api/legacy-redirect?source=categories"
-    },
-    {
-      "src": "/(en|de|nl|es|it|pt)/categories",
-      "has": [
-        {
-          "type": "query",
-          "key": "cat"
-        }
-      ],
-      "dest": "/api/legacy-redirect?source=categories"
-    },
-    {
-      "src": "/(vocalis-pro|agent-design|agent-chatbot|agent-seo|agent-rh|agent-email|agent-finance|agent-commercial|agent-support|agent-marketing|agent-dev|agent-juridique|contact)",
-      "has": [
-        {
-          "type": "query",
-          "key": "id"
-        }
-      ],
-      "dest": "/api/legacy-redirect?source=target&target=$1"
-    },
-    {
-      "src": "/(vocalis-pro|agent-design|agent-chatbot|agent-seo|agent-rh|agent-email|agent-finance|agent-commercial|agent-support|agent-marketing|agent-dev|agent-juridique|contact)",
-      "has": [
-        {
-          "type": "query",
-          "key": "cat"
-        }
-      ],
-      "dest": "/api/legacy-redirect?source=target&target=$1"
-    },
-    {
-      "src": "/agent",
       "has": [
         {
           "type": "query",
@@ -275,10 +228,7 @@
           "value": "vocalis"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/vocalis-pro?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fvocalis-pro"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/agent",
@@ -289,10 +239,7 @@
           "value": "vocalis"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/vocalis-pro?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fvocalis-pro"
     },
     {
       "src": "/agent",
@@ -303,10 +250,7 @@
           "value": "design-ai"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-design?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-design"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/agent",
@@ -317,10 +261,7 @@
           "value": "design-ai"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-design?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-design"
     },
     {
       "src": "/agent",
@@ -331,10 +272,7 @@
           "value": "chatbot-pro"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-chatbot?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-chatbot"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/agent",
@@ -345,10 +283,7 @@
           "value": "chatbot-pro"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-chatbot?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-chatbot"
     },
     {
       "src": "/agent",
@@ -359,10 +294,7 @@
           "value": "seo-master"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-seo?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-seo"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/agent",
@@ -373,10 +305,7 @@
           "value": "seo-master"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-seo?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-seo"
     },
     {
       "src": "/agent",
@@ -387,10 +316,7 @@
           "value": "recruteur-ia"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-rh?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-rh"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/agent",
@@ -401,10 +327,7 @@
           "value": "recruteur-ia"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-rh?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-rh"
     },
     {
       "src": "/agent",
@@ -415,10 +338,7 @@
           "value": "email-genius"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-email?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-email"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/agent",
@@ -429,10 +349,7 @@
           "value": "email-genius"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-email?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-email"
     },
     {
       "src": "/agent",
@@ -443,10 +360,7 @@
           "value": "compta-bot"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-finance?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-finance"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/agent",
@@ -457,24 +371,15 @@
           "value": "compta-bot"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-finance?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-finance"
     },
     {
       "src": "/agent",
-      "status": 301,
-      "headers": {
-        "Location": "/agent-chatbot"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-chatbot"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/agent",
-      "status": 301,
-      "headers": {
-        "Location": "/agent-chatbot"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-chatbot"
     },
     {
       "src": "/categories",
@@ -485,10 +390,7 @@
           "value": "vocal"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/vocalis-pro?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fvocalis-pro"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/categories",
@@ -499,10 +401,7 @@
           "value": "vocal"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/vocalis-pro?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fvocalis-pro"
     },
     {
       "src": "/categories",
@@ -513,10 +412,7 @@
           "value": "vente"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-commercial?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-commercial"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/categories",
@@ -527,10 +423,7 @@
           "value": "vente"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-commercial?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-commercial"
     },
     {
       "src": "/categories",
@@ -541,10 +434,7 @@
           "value": "support"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-support?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-support"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/categories",
@@ -555,10 +445,7 @@
           "value": "support"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-support?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-support"
     },
     {
       "src": "/categories",
@@ -569,10 +456,7 @@
           "value": "marketing"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-marketing?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-marketing"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/categories",
@@ -583,10 +467,7 @@
           "value": "marketing"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-marketing?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-marketing"
     },
     {
       "src": "/categories",
@@ -597,10 +478,7 @@
           "value": "email"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-email?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-email"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/categories",
@@ -611,10 +489,7 @@
           "value": "email"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-email?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-email"
     },
     {
       "src": "/categories",
@@ -625,10 +500,7 @@
           "value": "seo"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-seo?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-seo"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/categories",
@@ -639,10 +511,7 @@
           "value": "seo"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-seo?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-seo"
     },
     {
       "src": "/categories",
@@ -653,10 +522,7 @@
           "value": "rh"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-rh?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-rh"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/categories",
@@ -667,10 +533,7 @@
           "value": "rh"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-rh?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-rh"
     },
     {
       "src": "/categories",
@@ -681,10 +544,7 @@
           "value": "finance"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-finance?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-finance"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/categories",
@@ -695,10 +555,7 @@
           "value": "finance"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-finance?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-finance"
     },
     {
       "src": "/categories",
@@ -709,10 +566,7 @@
           "value": "dev"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-dev?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-dev"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/categories",
@@ -723,10 +577,7 @@
           "value": "dev"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-dev?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-dev"
     },
     {
       "src": "/categories",
@@ -737,10 +588,7 @@
           "value": "design"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-design?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-design"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/categories",
@@ -751,10 +599,7 @@
           "value": "design"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-design?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-design"
     },
     {
       "src": "/categories",
@@ -765,10 +610,7 @@
           "value": "juridique"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-juridique?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-juridique"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/categories",
@@ -779,10 +621,7 @@
           "value": "juridique"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-juridique?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-juridique"
     },
     {
       "src": "/categories",
@@ -793,10 +632,7 @@
           "value": "custom"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/contact?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fcontact"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/categories",
@@ -807,17 +643,11 @@
           "value": "custom"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/contact?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fcontact"
     },
     {
       "src": "/(en|de|nl|es|it|pt)/categories",
-      "status": 301,
-      "headers": {
-        "Location": "/categories?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fcategories"
     },
     {
       "src": "/vocalis-pro",
@@ -827,10 +657,7 @@
           "key": "id"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/vocalis-pro?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fvocalis-pro"
     },
     {
       "src": "/vocalis-pro",
@@ -840,10 +667,7 @@
           "key": "cat"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/vocalis-pro?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fvocalis-pro"
     },
     {
       "src": "/agent-design",
@@ -853,10 +677,7 @@
           "key": "id"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-design?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-design"
     },
     {
       "src": "/agent-design",
@@ -866,10 +687,7 @@
           "key": "cat"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-design?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-design"
     },
     {
       "src": "/agent-chatbot",
@@ -879,10 +697,7 @@
           "key": "id"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-chatbot?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-chatbot"
     },
     {
       "src": "/agent-chatbot",
@@ -892,10 +707,7 @@
           "key": "cat"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-chatbot?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-chatbot"
     },
     {
       "src": "/agent-seo",
@@ -905,10 +717,7 @@
           "key": "id"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-seo?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-seo"
     },
     {
       "src": "/agent-seo",
@@ -918,10 +727,7 @@
           "key": "cat"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-seo?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-seo"
     },
     {
       "src": "/agent-rh",
@@ -931,10 +737,7 @@
           "key": "id"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-rh?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-rh"
     },
     {
       "src": "/agent-rh",
@@ -944,10 +747,7 @@
           "key": "cat"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-rh?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-rh"
     },
     {
       "src": "/agent-email",
@@ -957,10 +757,7 @@
           "key": "id"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-email?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-email"
     },
     {
       "src": "/agent-email",
@@ -970,10 +767,7 @@
           "key": "cat"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-email?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-email"
     },
     {
       "src": "/agent-finance",
@@ -983,10 +777,7 @@
           "key": "id"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-finance?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-finance"
     },
     {
       "src": "/agent-finance",
@@ -996,10 +787,7 @@
           "key": "cat"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-finance?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-finance"
     },
     {
       "src": "/agent-commercial",
@@ -1009,10 +797,7 @@
           "key": "id"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-commercial?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-commercial"
     },
     {
       "src": "/agent-commercial",
@@ -1022,10 +807,7 @@
           "key": "cat"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-commercial?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-commercial"
     },
     {
       "src": "/agent-support",
@@ -1035,10 +817,7 @@
           "key": "id"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-support?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-support"
     },
     {
       "src": "/agent-support",
@@ -1048,10 +827,7 @@
           "key": "cat"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-support?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-support"
     },
     {
       "src": "/agent-marketing",
@@ -1061,10 +837,7 @@
           "key": "id"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-marketing?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-marketing"
     },
     {
       "src": "/agent-marketing",
@@ -1074,10 +847,7 @@
           "key": "cat"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-marketing?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-marketing"
     },
     {
       "src": "/agent-dev",
@@ -1087,10 +857,7 @@
           "key": "id"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-dev?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-dev"
     },
     {
       "src": "/agent-dev",
@@ -1100,10 +867,7 @@
           "key": "cat"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-dev?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-dev"
     },
     {
       "src": "/agent-juridique",
@@ -1113,10 +877,7 @@
           "key": "id"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-juridique?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-juridique"
     },
     {
       "src": "/agent-juridique",
@@ -1126,10 +887,7 @@
           "key": "cat"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/agent-juridique?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fagent-juridique"
     },
     {
       "src": "/contact",
@@ -1139,10 +897,7 @@
           "key": "id"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/contact?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fcontact"
     },
     {
       "src": "/contact",
@@ -1152,10 +907,7 @@
           "key": "cat"
         }
       ],
-      "status": 301,
-      "headers": {
-        "Location": "/contact?"
-      }
+      "dest": "/api/legacy-redirect?target=%2Fcontact"
     }
   ]
 }
